@@ -1,0 +1,21 @@
+Chess Openings media credits
+
+The twelve transparent chess-piece images are the Wikipedia set distributed
+with chessboard.js 1.0.0. The PNGs are reproduced without modification.
+Original chess pieces by Cburnett, licensed under CC BY-SA 3.0.
+https://commons.wikimedia.org/wiki/Category:SVG_chess_pieces
+https://creativecommons.org/licenses/by-sa/3.0/
+https://chessboardjs.com/
+The chessboard.js distribution notice is in pieces/chessboardjs-LICENSE.txt.
+
+Jimmy's media and its source notes live in coach-voice/jimmy and coach-voice/README.md.
+His four fallback portraits and recordings come from ChessAndrew. The fallback good-eye.mp3 contains
+"Good eye. I was counting something else." It is an MP3 conversion of
+jimmy-think-found-capture-03-audio.wav.
+The three fallback check, castling, and capture cues use the matching
+jimmy-think-their-*-03 recordings from ChessAndrew.
+
+The Chess Openings icon depicting a pawn crossing a doorway was drawn for this project.
+
+The on-screen pixel pieces, Andrew Pixel typeface, and game layout come from
+ChessAndrew. The Wikipedia pieces above are used in the printable diagrams.

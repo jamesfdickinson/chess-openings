@@ -1,0 +1,26 @@
+{
+  "id": "./",
+  "name": "Chess Openings",
+  "short_name": "Openings",
+  "description": "Your chess opening practice studio",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#251d30",
+  "theme_color": "#251d30",
+  "icons": [
+    {
+      "src": "media/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "media/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
+

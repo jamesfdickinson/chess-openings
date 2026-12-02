@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#251d30" />
+    <meta
+      name="description"
+      content="Practice chess openings, play their counters, and test your recognition."
+    />
+    <link rel="icon" href="./media/icon-32.png" type="image/png" sizes="32x32" />
+    <link rel="apple-touch-icon" href="./media/icon-192.png" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="stylesheet" href="/theme/andrew.css" />
+    <title>Chess Openings</title>
+  </head>
+  <body>
+    <svg class="theme-filters" width="0" height="0" aria-hidden="true">
+      <defs>
+        <!-- Tint the studio backdrop while preserving Jimmy's skin and clothing. -->
+        <filter id="coach-backdrop" color-interpolation-filters="sRGB">
+          <feColorMatrix in="SourceGraphic" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  -10 10 0 0 -.42" />
+          <feComposite in2="SourceAlpha" operator="in" result="backdrop" />
+          <feFlood flood-color="#281c35" />
+          <feComposite in2="backdrop" operator="in" />
+          <feComposite in2="SourceGraphic" operator="over" />
+        </filter>
+      </defs>
+    </svg>
+    <div id="app" class="board-layout">
+      <header class="topbar">
+        <button class="brand" data-act="nav:practice">Chess Openings</button>
+        <div class="header-actions">
+          <button
+            class="tool"
+            id="voice-tool"
+            data-act="mute"
+            aria-label="Mute Jimmy"
+            title="Mute Jimmy"
+          ></button>
+          <button
+            class="tool"
+            id="menu-tool"
+            data-act="nav:menu"
+            aria-label="Open menu"
+            title="Open menu"
+          >
+            <span class="menu-icon"></span>
+          </button>
+        </div>
+      </header>
+      <main id="screen" class="game-main"></main>
+    </div>
+    <dialog id="modal"></dialog>
+    <noscript>Enable JavaScript to play Chess Openings.</noscript>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

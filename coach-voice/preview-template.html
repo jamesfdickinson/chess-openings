@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Coach voice preview</title>
+<style>
+  * { box-sizing: border-box }
+  body { margin: 0; background: #f3f0e5; color: #193e32; font: 1rem/1.5 "Segoe UI", sans-serif }
+  main { width: min(34rem, 100%); margin: 2rem auto; padding: 0 1rem }
+  h1 { font: bold 2rem Georgia, serif; margin: 0 0 1rem }
+  #portrait { width: min(100%, 19rem); aspect-ratio: 1; background-color: #032c1c; margin: auto; border-radius: .5rem }
+  blockquote { font: 1.25rem/1.4 Georgia, serif; margin: 1rem 0; min-height: 3.5em }
+  label, h2 { font-size: 1rem; font-weight: 650 }
+  select, button { font: inherit; color: inherit; padding: .5rem .7rem; border: 1px solid #829387; border-radius: .4rem; background: #fffdf7 }
+  select, audio { width: 100%; margin: .35rem 0 .6rem }
+  button { cursor: pointer; margin: 0 .3rem .4rem 0 }
+  #play { background: #154936; color: white }
+  h2 { margin: .8rem 0 .3rem }
+  #error { color: #9a2719 }
+</style>
+<main>
+  <h1></h1>
+  <div id="portrait" role="img"></div>
+  <blockquote id="caption" aria-live="polite"></blockquote>
+  <label for="phrase">Phrase</label><select id="phrase"></select>
+  <label for="emotion">Speaking expression</label><select id="emotion"><option value="">Phrase default</option></select>
+  <button id="play">Play phrase</button><button id="stop">Stop</button>
+  <audio controls preload="metadata" aria-label="Phrase audio"></audio>
+  <h2>Silent gestures</h2><div id="gestures"></div>
+  <p id="error" role="alert"></p>
+</main>
+<script type="application/json" id="pack">/* INLINE_PACK */</script>
+<script type="module">
+/* INLINE_PLAYER */
+const pack = JSON.parse(document.querySelector('#pack').textContent);
+const el = id => document.getElementById(id);
+document.title = pack.name + ' · Voice preview';
+document.querySelector('h1').textContent = pack.name;
+el('portrait').setAttribute('aria-label', pack.name);
+const audio = document.querySelector('audio');
+const coach = createCoachPlayer(el('portrait'), audio, pack, location.href);
+const groups = new Map();
+for (const clip of pack.clips) {
+  const name = clip.group || 'Phrases';
+  if (!groups.has(name)) {
+    const group = document.createElement('optgroup');
+    group.label = name;
+    el('phrase').append(group);
+    groups.set(name, group);
+  }
+  groups.get(name).append(new Option(clip.text, clip.id));
+}
+const selectPhrase = () => {
+  el('error').textContent = '';
+  const clip = coach.select(el('phrase').value);
+  coach.setEmotion(el('emotion').value);
+  el('caption').textContent = clip.text;
+};
+el('phrase').onchange = selectPhrase;
+for (const pose of Object.keys(pack.artwork.poses))
+  el('emotion').append(new Option(pose[0].toUpperCase() + pose.slice(1), pose));
+el('emotion').onchange = () => coach.setEmotion(el('emotion').value);
+el('play').onclick = async () => {
+  selectPhrase();
+  try { await audio.play(); }
+  catch (error) { if (error.name !== 'AbortError') el('error').textContent = error.message; }
+};
+el('stop').onclick = () => { coach.stop(); el('caption').textContent = ''; };
+for (const name of Object.keys(pack.artwork.gestures || {})) {
+  const button = document.createElement('button');
+  button.textContent = name[0].toUpperCase() + name.slice(1);
+  button.onclick = () => { coach.gesture(name); el('caption').textContent = ''; };
+  el('gestures').append(button);
+}
+selectPhrase();
+</script>
+</html>

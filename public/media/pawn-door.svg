@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Chess Openings — pawn crossing a doorway</title>
+  <rect width="64" height="64" fill="#352a42"/>
+
+  <!-- A lavender jamb and an open door viewed from the front. -->
+  <path fill="#191322" d="M16 12h29v35H16z"/>
+  <path fill="#b39bc5" d="M15 11h31v36h-3V14H18v33h-3z"/>
+  <path fill="#896b9e" d="m10 18 10-6v34l-10 6z"/>
+  <path fill="#c9b3d7" d="m10 18 2-1v34l-2 1z"/>
+  <path fill="#f1cc76" d="M14 32h2v3h-2z"/>
+  <path fill="#665373" d="M20 45h23l9 7H27z"/>
+
+  <!-- The pawn overlaps the threshold and projects beyond the right jamb. -->
+  <g stroke="#251d30" stroke-width="2" stroke-linejoin="round" paint-order="stroke fill">
+    <path fill="#fff2cc" d="M36 25a5.5 5.5 0 1 1 7 5.3V32h3v3h-3c0 5 1.5 8 5 11l1 2H32l1-2c3.5-3 5-6 5-11h-3v-3h3v-1.7a5.5 5.5 0 0 1-2-5.3z"/>
+    <path fill="#f1cc76" d="M33 47h15l3 3v3H30v-3z"/>
+  </g>
+</svg>

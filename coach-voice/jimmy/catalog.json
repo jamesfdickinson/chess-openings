@@ -1,0 +1,2565 @@
+{
+  "name": "Coach Jimmy",
+  "voiceId": "jimmy-long-reference-v2",
+  "artwork": {
+    "sheet": "portrait.webp",
+    "rows": 10,
+    "rest": "calm",
+    "poses": {
+      "pleased": 0,
+      "thoughtful": 1,
+      "concerned": 2,
+      "calm": 3
+    },
+    "gestures": {
+      "anticipation": {
+        "row": 4,
+        "frames": [
+          0,
+          1,
+          2,
+          2,
+          1,
+          2
+        ],
+        "step": 0.4
+      },
+      "concern": {
+        "row": 5,
+        "frames": [
+          0,
+          1,
+          2,
+          2,
+          1,
+          2
+        ],
+        "step": 0.4
+      },
+      "celebrate": {
+        "row": 6,
+        "frames": [
+          0,
+          1,
+          2,
+          1,
+          2
+        ],
+        "step": 0.35
+      },
+      "nod": {
+        "row": 8,
+        "frames": [
+          0,
+          1,
+          0,
+          2,
+          0,
+          1,
+          0
+        ],
+        "step": 0.3
+      },
+      "headshake": {
+        "row": 9,
+        "frames": [
+          1,
+          0,
+          1,
+          2,
+          1
+        ],
+        "step": 0.3
+      }
+    }
+  },
+  "phrases": [
+    {
+      "id": "good-eye",
+      "group": "At the board",
+      "pose": "pleased",
+      "text": "Good eye."
+    },
+    {
+      "id": "their-check-03",
+      "group": "At the board",
+      "pose": "concerned",
+      "text": "Block, move, or take?"
+    },
+    {
+      "id": "their-castle-03",
+      "group": "At the board",
+      "pose": "calm",
+      "text": "King tucked away. Look at the rook."
+    },
+    {
+      "id": "their-take-03",
+      "group": "At the board",
+      "pose": "thoughtful",
+      "text": "Hmm. Can you take back?"
+    },
+    {
+      "id": "nicely-played",
+      "group": "At the board",
+      "pose": "pleased",
+      "text": "Nicely played."
+    },
+    {
+      "id": "i-like-that-one",
+      "group": "At the board",
+      "pose": "pleased",
+      "text": "I like that one."
+    },
+    {
+      "id": "mate-in-one",
+      "group": "At the board",
+      "pose": "concerned",
+      "text": "Careful. They have mate in one."
+    },
+    {
+      "id": "watch-their-setup",
+      "group": "At the board",
+      "pose": "thoughtful",
+      "text": "Watch their setup. We’ll look for your counter."
+    },
+    {
+      "id": "spot-the-opening",
+      "group": "At the board",
+      "pose": "thoughtful",
+      "text": "Let’s see if you can spot their opening."
+    },
+    {
+      "id": "pieces-working-together",
+      "group": "At the board",
+      "pose": "calm",
+      "text": "Let’s play. Get your pieces working together."
+    },
+    {
+      "id": "opening-in-place",
+      "group": "At the board",
+      "pose": "calm",
+      "text": "Let’s get your opening in place."
+    },
+    {
+      "id": "play-on",
+      "group": "At the board",
+      "pose": "pleased",
+      "text": "You’ve got it. Play on!"
+    },
+    {
+      "id": "keep-playing",
+      "group": "At the board",
+      "pose": "pleased",
+      "text": "That’s the line. Keep playing."
+    },
+    {
+      "id": "carry-on",
+      "group": "At the board",
+      "pose": "pleased",
+      "text": "Nicely played. Carry on!"
+    },
+    {
+      "id": "thats-game",
+      "group": "At the board",
+      "pose": "pleased",
+      "text": "You’ve got the line. That’s game!"
+    },
+    {
+      "id": "correct",
+      "group": "At the board",
+      "pose": "pleased",
+      "text": "Correct!"
+    },
+    {
+      "id": "not-quite",
+      "group": "At the board",
+      "pose": "concerned",
+      "text": "Not quite."
+    },
+    {
+      "id": "intro-italian",
+      "group": "Opening introductions",
+      "pose": "calm",
+      "text": "Let’s play the Italian Game."
+    },
+    {
+      "id": "recognize-italian",
+      "group": "Opening recognition",
+      "pose": "thoughtful",
+      "text": "That’s the Italian Game. The bishop on c4 looks straight at f7.",
+      "spoken": "That’s the Italian Game. The bishop on see four looks straight at eff seven."
+    },
+    {
+      "id": "intro-london",
+      "group": "Opening introductions",
+      "pose": "calm",
+      "text": "Let’s play the London System."
+    },
+    {
+      "id": "recognize-london",
+      "group": "Opening recognition",
+      "pose": "thoughtful",
+      "text": "That’s the London System. The d-pawn goes to d4 and the dark bishop comes straight to f4.",
+      "spoken": "That’s the London System. The dee pawn goes to dee four and the dark bishop comes straight to eff four."
+    },
+    {
+      "id": "intro-caro",
+      "group": "Opening introductions",
+      "pose": "calm",
+      "text": "Let’s play the Caro-Kann Defense."
+    },
+    {
+      "id": "recognize-caro",
+      "group": "Opening recognition",
+      "pose": "thoughtful",
+      "text": "That’s the Caro-Kann Defense. Black answers e4 with c6 to prepare d5.",
+      "spoken": "That’s the Caro-Kann Defense. Black answers ee four with see six to prepare dee five."
+    },
+    {
+      "id": "intro-sicilian",
+      "group": "Opening introductions",
+      "pose": "calm",
+      "text": "Let’s play the Sicilian Defense."
+    },
+    {
+      "id": "recognize-sicilian",
+      "group": "Opening recognition",
+      "pose": "thoughtful",
+      "text": "That’s the Sicilian Defense. Black meets e4 with c5, attacking d4 from the side.",
+      "spoken": "That’s the Sicilian Defense. Black meets ee four with see five, attacking dee four from the side."
+    },
+    {
+      "id": "intro-fried-liver",
+      "group": "Opening introductions",
+      "pose": "calm",
+      "text": "Let’s play the Fried Liver Attack.",
+      "spoken": "Let’s play the fry'd liver attack."
+    },
+    {
+      "id": "recognize-fried-liver",
+      "group": "Opening recognition",
+      "pose": "thoughtful",
+      "text": "That’s the Fried Liver Attack. White’s knight dives onto f7 after Black takes on d5.",
+      "spoken": "That’s the fry'd liver attack. White’s knight dives onto eff seven after Black takes on dee five."
+    },
+    {
+      "id": "intro-colle",
+      "group": "Opening introductions",
+      "pose": "calm",
+      "text": "Let’s play the Colle–Zukertort System.",
+      "spoken": "Let’s play the Colle Zukertort System."
+    },
+    {
+      "id": "recognize-colle",
+      "group": "Opening recognition",
+      "pose": "thoughtful",
+      "text": "That’s the Colle–Zukertort System. White has Bd3 and b3. The other bishop is headed for b2.",
+      "spoken": "That’s the Colle Zukertort System. White has bishop to dee three and bee three. The other bishop is headed for bee two."
+    },
+    {
+      "id": "intro-scotch",
+      "group": "Opening introductions",
+      "pose": "calm",
+      "text": "Let’s play the Scotch Game."
+    },
+    {
+      "id": "recognize-scotch",
+      "group": "Opening recognition",
+      "pose": "thoughtful",
+      "text": "That’s the Scotch Game. After both king pawns advance, White breaks with d4 on move three.",
+      "spoken": "That’s the Scotch Game. After both king pawns advance, White breaks with dee four on move three."
+    },
+    {
+      "id": "intro-queens-gambit",
+      "group": "Opening introductions",
+      "pose": "calm",
+      "text": "Let’s play the Queen’s Gambit."
+    },
+    {
+      "id": "recognize-queens-gambit",
+      "group": "Opening recognition",
+      "pose": "thoughtful",
+      "text": "That’s the Queen’s Gambit. White offers the c4 pawn to pull Black’s d5 pawn aside.",
+      "spoken": "That’s the Queen’s Gambit. White offers the see four pawn to pull Black’s dee five pawn aside."
+    },
+    {
+      "id": "intro-ruy-lopez",
+      "group": "Opening introductions",
+      "pose": "calm",
+      "text": "Let’s play the Ruy López."
+    },
+    {
+      "id": "recognize-ruy-lopez",
+      "group": "Opening recognition",
+      "pose": "thoughtful",
+      "text": "That’s the Ruy López. The bishop goes to b5 and challenges the knight guarding e5.",
+      "spoken": "That’s the Ruy López. The bishop goes to bee five and challenges the knight guarding ee five."
+    },
+    {
+      "id": "intro-english",
+      "group": "Opening introductions",
+      "pose": "calm",
+      "text": "Let’s play the English Opening."
+    },
+    {
+      "id": "recognize-english",
+      "group": "Opening recognition",
+      "pose": "thoughtful",
+      "text": "That’s the English Opening. White opens with c4, controlling d5 from the flank.",
+      "spoken": "That’s the English Opening. White opens with see four, controlling dee five from the flank."
+    },
+    {
+      "id": "intro-vienna",
+      "group": "Opening introductions",
+      "pose": "calm",
+      "text": "Let’s play the Vienna Game."
+    },
+    {
+      "id": "recognize-vienna",
+      "group": "Opening recognition",
+      "pose": "thoughtful",
+      "text": "That’s the Vienna Game. After e4 and e5, White develops the queen’s knight to c3 first.",
+      "spoken": "That’s the Vienna Game. After ee four and ee five, White develops the queen’s knight to see three first."
+    },
+    {
+      "id": "intro-french",
+      "group": "Opening introductions",
+      "pose": "calm",
+      "text": "Let’s play the French Defense."
+    },
+    {
+      "id": "recognize-french",
+      "group": "Opening recognition",
+      "pose": "thoughtful",
+      "text": "That’s the French Defense. Black plays e6, then uses that pawn to support d5.",
+      "spoken": "That’s the French Defense. Black plays ee six, then uses that pawn to support dee five."
+    },
+    {
+      "id": "intro-scandinavian",
+      "group": "Opening introductions",
+      "pose": "calm",
+      "text": "Let’s play the Scandinavian Defense."
+    },
+    {
+      "id": "recognize-scandinavian",
+      "group": "Opening recognition",
+      "pose": "thoughtful",
+      "text": "That’s the Scandinavian Defense. Black’s first move d5 immediately challenges White’s e4 pawn.",
+      "spoken": "That’s the Scandinavian Defense. Black’s first move dee five immediately challenges White’s ee four pawn."
+    },
+    {
+      "id": "intro-kings-indian",
+      "group": "Opening introductions",
+      "pose": "calm",
+      "text": "Let’s play the King’s Indian Defense."
+    },
+    {
+      "id": "recognize-kings-indian",
+      "group": "Opening recognition",
+      "pose": "thoughtful",
+      "text": "That’s the King’s Indian Defense. Black’s g7 bishop faces White’s broad c4, d4 and e4 center.",
+      "spoken": "That’s the King’s Indian Defense. Black’s gee seven bishop faces White’s broad see four, dee four and ee four center."
+    },
+    {
+      "id": "intro-slav",
+      "group": "Opening introductions",
+      "pose": "calm",
+      "text": "Let’s play the Slav Defense."
+    },
+    {
+      "id": "recognize-slav",
+      "group": "Opening recognition",
+      "pose": "thoughtful",
+      "text": "That’s the Slav Defense. Against the Queen’s Gambit, Black supports d5 with c6.",
+      "spoken": "That’s the Slav Defense. Against the Queen’s Gambit, Black supports dee five with see six.",
+      "seed": 63
+    },
+    {
+      "id": "intro-pirc",
+      "group": "Opening introductions",
+      "pose": "calm",
+      "text": "Let’s play the Pirc Defense.",
+      "spoken": "Let’s play the Peerts defense."
+    },
+    {
+      "id": "recognize-pirc",
+      "group": "Opening recognition",
+      "pose": "thoughtful",
+      "text": "That’s the Pirc Defense. Black plays d6, Nf6 and g6 against White’s e4–d4 center.",
+      "spoken": "That’s the Peerts defense. Black plays dee six, knight to eff six and gee six against White’s ee four, dee four center."
+    },
+    {
+      "id": "intro-kings-gambit",
+      "group": "Opening introductions",
+      "pose": "calm",
+      "text": "Let’s play the King’s Gambit."
+    },
+    {
+      "id": "recognize-kings-gambit",
+      "group": "Opening recognition",
+      "pose": "thoughtful",
+      "text": "That’s the King’s Gambit. White offers the f-pawn with f4 right after e4 and e5.",
+      "spoken": "That’s the King’s Gambit. White offers the eff pawn with eff four right after ee four and ee five."
+    },
+    {
+      "id": "intro-catalan",
+      "group": "Opening introductions",
+      "pose": "calm",
+      "text": "Let’s play the Catalan Opening."
+    },
+    {
+      "id": "recognize-catalan",
+      "group": "Opening recognition",
+      "pose": "thoughtful",
+      "text": "That’s the Catalan Opening. Look for White’s c4–d4 pawns paired with the bishop on g2.",
+      "spoken": "That’s the Catalan Opening. Look for White’s see four dee four pawns paired with the bishop on gee two."
+    },
+    {
+      "id": "intro-petrov",
+      "group": "Opening introductions",
+      "pose": "calm",
+      "text": "Let’s play the Petrov’s Defense."
+    },
+    {
+      "id": "recognize-petrov",
+      "group": "Opening recognition",
+      "pose": "thoughtful",
+      "text": "That’s the Petrov’s Defense. After Nf3 attacks e5, Black replies Nf6 to attack e4.",
+      "spoken": "That’s the Petrov’s Defense. After knight to eff three attacks ee five, Black replies knight to eff six to attack ee four."
+    },
+    {
+      "id": "intro-dutch",
+      "group": "Opening introductions",
+      "pose": "calm",
+      "text": "Let’s play the Dutch Defense."
+    },
+    {
+      "id": "recognize-dutch",
+      "group": "Opening recognition",
+      "pose": "thoughtful",
+      "text": "That’s the Dutch Defense. Black meets d4 with f5 to control e4.",
+      "spoken": "That’s the Dutch Defense. Black meets dee four with eff five to control ee four."
+    },
+    {
+      "id": "guide-italian",
+      "group": "Guided moves",
+      "pose": "thoughtful",
+      "text": "From c4 your bishop attacks f7, the pawn only the king protects.",
+      "spoken": "From see four your bishop attacks eff seven, the pawn only the king protects."
+    },
+    {
+      "id": "guide-london",
+      "group": "Guided moves",
+      "pose": "thoughtful",
+      "text": "On f4 your bishop stays active when you play e3 and close its way out.",
+      "spoken": "On eff four your bishop stays active when you play ee three and close its way out."
+    },
+    {
+      "id": "guide-caro",
+      "group": "Guided moves",
+      "pose": "thoughtful",
+      "text": "Your pawn on c6 will back up d5, so you can challenge White’s center.",
+      "spoken": "Your pawn on see six will back up dee five, so you can challenge White’s center."
+    },
+    {
+      "id": "guide-sicilian",
+      "group": "Guided moves",
+      "pose": "thoughtful",
+      "text": "Attack d4 from the flank and keep both central pawns available.",
+      "spoken": "Attack dee four from the flank and keep both central pawns available."
+    },
+    {
+      "id": "guide-fried-liver",
+      "group": "Guided moves",
+      "pose": "thoughtful",
+      "text": "The bishop and knight now both attack f7.",
+      "spoken": "The bishop and knight now both attack eff seven."
+    },
+    {
+      "id": "guide-colle",
+      "group": "Guided moves",
+      "pose": "thoughtful",
+      "text": "Give the c1 bishop an active square on b2.",
+      "spoken": "Give the see one bishop an active square on bee two."
+    },
+    {
+      "id": "guide-scotch",
+      "group": "Guided moves",
+      "pose": "thoughtful",
+      "text": "Recapture in the middle and develop an active knight."
+    },
+    {
+      "id": "guide-queens-gambit",
+      "group": "Guided moves",
+      "pose": "thoughtful",
+      "text": "Offer the c-pawn to loosen Black’s grip on d5.",
+      "spoken": "Offer the C pawn to loosen Black’s grip on dee five."
+    },
+    {
+      "id": "guide-ruy-lopez",
+      "group": "Guided moves",
+      "pose": "thoughtful",
+      "text": "Challenge the knight that guards e5.",
+      "spoken": "Challenge the knight that guards ee five."
+    },
+    {
+      "id": "guide-english",
+      "group": "Guided moves",
+      "pose": "thoughtful",
+      "text": "Control d5 without committing a central pawn.",
+      "spoken": "Control dee five without committing a central pawn."
+    },
+    {
+      "id": "guide-vienna",
+      "group": "Guided moves",
+      "pose": "thoughtful",
+      "text": "Support e4 without blocking the f-pawn.",
+      "spoken": "Support ee four without blocking the F pawn."
+    },
+    {
+      "id": "guide-french",
+      "group": "Guided moves",
+      "pose": "thoughtful",
+      "text": "Prepare a supported pawn advance to d5.",
+      "spoken": "Prepare a supported pawn advance to dee five."
+    },
+    {
+      "id": "guide-scandinavian",
+      "group": "Guided moves",
+      "pose": "thoughtful",
+      "text": "Challenge the e4 pawn immediately.",
+      "spoken": "Challenge the ee four pawn immediately."
+    },
+    {
+      "id": "guide-kings-indian",
+      "group": "Guided moves",
+      "pose": "thoughtful",
+      "text": "From g7 your bishop can put pressure on the center as the long diagonal opens.",
+      "spoken": "From gee seven your bishop can put pressure on the center as the long diagonal opens."
+    },
+    {
+      "id": "guide-slav",
+      "group": "Guided moves",
+      "pose": "thoughtful",
+      "text": "Support d5 while keeping the c8 bishop free.",
+      "spoken": "Support dee five while keeping the see eight bishop free."
+    },
+    {
+      "id": "guide-pirc",
+      "group": "Guided moves",
+      "pose": "thoughtful",
+      "text": "Prepare the bishop on g7 to challenge White’s center.",
+      "spoken": "Prepare the bishop on gee seven to challenge White’s center."
+    },
+    {
+      "id": "guide-kings-gambit",
+      "group": "Guided moves",
+      "pose": "thoughtful",
+      "text": "Offer a pawn to loosen Black’s e5 stronghold.",
+      "spoken": "Offer a pawn to loosen Black’s ee five stronghold."
+    },
+    {
+      "id": "guide-catalan",
+      "group": "Guided moves",
+      "pose": "thoughtful",
+      "text": "Set up long-range pressure toward the queenside."
+    },
+    {
+      "id": "guide-petrov",
+      "group": "Guided moves",
+      "pose": "thoughtful",
+      "text": "Develop the kingside knight and take aim at e4.",
+      "spoken": "Develop the kingside knight and take aim at ee four."
+    },
+    {
+      "id": "guide-dutch",
+      "group": "Guided moves",
+      "pose": "thoughtful",
+      "text": "Claim e4 with the f-pawn, leaving the kingside diagonal exposed.",
+      "spoken": "Claim ee four with the F pawn, leaving the kingside diagonal exposed."
+    },
+    {
+      "id": "guide-king-pawn",
+      "group": "Guided moves",
+      "pose": "thoughtful",
+      "text": "Claim the center and open the f1 bishop’s diagonal.",
+      "spoken": "Claim the center and open the eff one bishop’s diagonal."
+    },
+    {
+      "id": "guide-queen-pawn",
+      "group": "Guided moves",
+      "pose": "thoughtful",
+      "text": "Occupy the center and control e5.",
+      "spoken": "Occupy the center and control ee five."
+    },
+    {
+      "id": "guide-king-knight",
+      "group": "Guided moves",
+      "pose": "thoughtful",
+      "text": "Bring the knight toward the center and clear the route to castle."
+    },
+    {
+      "id": "plan-italian",
+      "group": "Opening plans",
+      "pose": "calm",
+      "text": "Aim the bishop at f7 and build a center that lets the rest of your pieces join in.",
+      "spoken": "Aim the bishop at eff seven and build a center that lets the rest of your pieces join in."
+    },
+    {
+      "id": "plan-london",
+      "group": "Opening plans",
+      "pose": "calm",
+      "text": "Develop the dark-squared bishop before closing its diagonal with e3.",
+      "spoken": "Develop the dark-squared bishop before closing its diagonal with ee three."
+    },
+    {
+      "id": "plan-caro",
+      "group": "Opening plans",
+      "pose": "calm",
+      "text": "Support …d5 with the c-pawn and develop the light-squared bishop before playing …e6.",
+      "spoken": "Support dee five with the C pawn and develop the light-squared bishop before playing ee six."
+    },
+    {
+      "id": "plan-sicilian",
+      "group": "Opening plans",
+      "pose": "calm",
+      "text": "Contest d4 with the c-pawn and create an open c-file when White plays d4.",
+      "spoken": "Contest dee four with the C pawn and create an open C file when White plays dee four."
+    },
+    {
+      "id": "plan-fried-liver",
+      "group": "Opening plans",
+      "pose": "calm",
+      "text": "Draw the king to f7 with a knight sacrifice and use the exposed king to gain time.",
+      "spoken": "Draw the king to eff seven with a knight sacrifice and use the exposed king to gain time."
+    },
+    {
+      "id": "plan-colle",
+      "group": "Opening plans",
+      "pose": "calm",
+      "text": "Build a d4–e3 center and develop both bishops toward the kingside from d3 and b2.",
+      "spoken": "Build a dee four and ee three center and develop both bishops toward the kingside from dee three and bee two."
+    },
+    {
+      "id": "plan-scotch",
+      "group": "Opening plans",
+      "pose": "calm",
+      "text": "Open the center with d4 and bring a knight to the middle of the board.",
+      "spoken": "Open the center with dee four and bring a knight to the middle of the board."
+    },
+    {
+      "id": "plan-queens-gambit",
+      "group": "Opening plans",
+      "pose": "calm",
+      "text": "Offer the c-pawn to draw the d5 pawn out of the center.",
+      "spoken": "Offer the C pawn to draw the dee five pawn out of the center."
+    },
+    {
+      "id": "plan-ruy-lopez",
+      "group": "Opening plans",
+      "pose": "calm",
+      "text": "Develop the bishop to b5 and challenge the knight that supports e5.",
+      "spoken": "Develop the bishop to bee five and challenge the knight that supports ee five."
+    },
+    {
+      "id": "plan-english",
+      "group": "Opening plans",
+      "pose": "calm",
+      "text": "Control d5 with a flank pawn while leaving the choice of central structure open.",
+      "spoken": "Control dee five with a flank pawn while leaving the choice of central structure open."
+    },
+    {
+      "id": "plan-vienna",
+      "group": "Opening plans",
+      "pose": "calm",
+      "text": "Develop the queen’s knight to support e4 while leaving the f-pawn free.",
+      "spoken": "Develop the queen’s knight to support ee four while leaving the F pawn free."
+    },
+    {
+      "id": "plan-french",
+      "group": "Opening plans",
+      "pose": "calm",
+      "text": "Support …d5 with …e6, then pressure the base of White’s pawn chain.",
+      "spoken": "Support dee five with ee six, then pressure the base of White’s pawn chain."
+    },
+    {
+      "id": "plan-scandinavian",
+      "group": "Opening plans",
+      "pose": "calm",
+      "text": "Challenge the e4 pawn on the first move, then find a safe post for the queen.",
+      "spoken": "Challenge the ee four pawn on the first move, then find a safe post for the queen."
+    },
+    {
+      "id": "plan-kings-indian",
+      "group": "Opening plans",
+      "pose": "calm",
+      "text": "Develop the g7 bishop, castle, and strike at the broad white center with …e5 or …c5.",
+      "spoken": "Develop the gee seven bishop, castle, and strike at the broad white center with ee five or see five."
+    },
+    {
+      "id": "plan-slav",
+      "group": "Opening plans",
+      "pose": "calm",
+      "text": "Support d5 with the c-pawn while keeping the light-squared bishop free.",
+      "spoken": "Support dee five with the C pawn while keeping the light-squared bishop free."
+    },
+    {
+      "id": "plan-pirc",
+      "group": "Opening plans",
+      "pose": "calm",
+      "text": "Invite White to occupy the center, then challenge it with pieces and a well-timed pawn break."
+    },
+    {
+      "id": "plan-kings-gambit",
+      "group": "Opening plans",
+      "pose": "calm",
+      "text": "Offer the f-pawn for central space, fast development and an open f-file.",
+      "spoken": "Offer the F pawn for central space, fast development and an open F file."
+    },
+    {
+      "id": "plan-catalan",
+      "group": "Opening plans",
+      "pose": "calm",
+      "text": "Combine a d4–c4 center with pressure along the g2 bishop’s long diagonal.",
+      "spoken": "Combine a dee four and see four center with pressure along the gee two bishop’s long diagonal."
+    },
+    {
+      "id": "plan-petrov",
+      "group": "Opening plans",
+      "pose": "calm",
+      "text": "Meet the attack on e5 with a counterattack on White’s e4 pawn.",
+      "spoken": "Meet the attack on ee five with a counterattack on White’s ee four pawn."
+    },
+    {
+      "id": "plan-dutch",
+      "group": "Opening plans",
+      "pose": "calm",
+      "text": "Use the f-pawn to contest e4 and build active play on the kingside.",
+      "spoken": "Use the F pawn to contest ee four and build active play on the kingside."
+    },
+    {
+      "id": "strength-italian",
+      "group": "Opening strengths",
+      "pose": "calm",
+      "text": "Your bishop can put early pressure on f7.",
+      "spoken": "Your bishop can put early pressure on eff seven."
+    },
+    {
+      "id": "strength-london",
+      "group": "Opening strengths",
+      "pose": "calm",
+      "text": "Your bishop stays active outside the pawn chain while your pawns hold the center."
+    },
+    {
+      "id": "strength-caro",
+      "group": "Opening strengths",
+      "pose": "calm",
+      "text": "Your c-pawn supports d5, so you can challenge White’s center while you develop.",
+      "spoken": "Your c-pawn supports dee five, so you can challenge White’s center while you develop."
+    },
+    {
+      "id": "strength-sicilian",
+      "group": "Opening strengths",
+      "pose": "calm",
+      "text": "Your c-pawn challenges d4 from the flank.",
+      "spoken": "Your see pawn challenges dee four from the flank."
+    },
+    {
+      "id": "strength-fried-liver",
+      "group": "Opening strengths",
+      "pose": "calm",
+      "text": "Their king has to watch f7. Bring another piece into the attack before chasing it with your queen alone.",
+      "spoken": "Their king has to watch eff seven. Bring another piece into the attack before chasing it with your queen alone."
+    },
+    {
+      "id": "strength-fried-liver-sacrifice",
+      "group": "Opening strengths",
+      "pose": "calm",
+      "text": "Check from f3, then bring a fresh attacker to the pinned d5 knight.",
+      "spoken": "Check from eff three, then bring a fresh attacker to the pinned dee five knight."
+    },
+    {
+      "id": "strength-fried-liver-sidestep",
+      "group": "Opening strengths",
+      "pose": "calm",
+      "text": "Use the bishop check before trading on c6 and retreating the attacked bishop.",
+      "spoken": "Use the bishop check before trading on see six and retreating the attacked bishop."
+    },
+    {
+      "id": "strength-colle",
+      "group": "Opening strengths",
+      "pose": "calm",
+      "text": "Look for a chance to push e4. Opening the center gives your bishops more room.",
+      "spoken": "Look for a chance to push ee four. Opening the center gives your bishops more room."
+    },
+    {
+      "id": "strength-colle-knight",
+      "group": "Opening strengths",
+      "pose": "calm",
+      "text": "Castle in time to complete the b2–d3 bishop pair.",
+      "spoken": "Castle in time to complete the bee two and dee three bishop pair."
+    },
+    {
+      "id": "strength-colle-bishop",
+      "group": "Opening strengths",
+      "pose": "calm",
+      "text": "Develop on b2 while both sides prepare their queenside bishops.",
+      "spoken": "Develop on bee two while both sides prepare their queenside bishops."
+    },
+    {
+      "id": "strength-scotch",
+      "group": "Opening strengths",
+      "pose": "calm",
+      "text": "Your early d4 challenges their hold on the center.",
+      "spoken": "Your early dee four challenges their hold on the center."
+    },
+    {
+      "id": "strength-scotch-classical",
+      "group": "Opening strengths",
+      "pose": "calm",
+      "text": "Protect the knight on d4 with the bishop and reinforce it with c3.",
+      "spoken": "Protect the knight on dee four with the bishop and reinforce it with see three."
+    },
+    {
+      "id": "strength-scotch-schmidt",
+      "group": "Opening strengths",
+      "pose": "calm",
+      "text": "Change Black’s pawn structure and gain space with tempo against the f6 knight.",
+      "spoken": "Change Black’s pawn structure and gain space with tempo against the eff six knight."
+    },
+    {
+      "id": "strength-queens-gambit",
+      "group": "Opening strengths",
+      "pose": "calm",
+      "text": "Offering your c-pawn challenges Black’s grip on d5.",
+      "spoken": "Offering your see pawn challenges Black’s grip on dee five."
+    },
+    {
+      "id": "strength-ruy-lopez",
+      "group": "Opening strengths",
+      "pose": "calm",
+      "text": "From b5, your bishop can challenge the knight that guards e5.",
+      "spoken": "From bee five, your bishop can challenge the knight that guards ee five."
+    },
+    {
+      "id": "strength-ruy-lopez-morphy",
+      "group": "Opening strengths",
+      "pose": "calm",
+      "text": "Preserve the bishop and bring the rook behind the e-pawn.",
+      "spoken": "Preserve the bishop and bring the rook behind the ee pawn."
+    },
+    {
+      "id": "strength-english",
+      "group": "Opening strengths",
+      "pose": "calm",
+      "text": "Your c-pawn can control d5 from the flank.",
+      "spoken": "Your see pawn can control dee five from the flank."
+    },
+    {
+      "id": "strength-vienna",
+      "group": "Opening strengths",
+      "pose": "calm",
+      "text": "With e4 defended, you have time to develop your bishop and get ready to castle.",
+      "spoken": "With ee four defended, you have time to develop your bishop and get ready to castle."
+    },
+    {
+      "id": "strength-french",
+      "group": "Opening strengths",
+      "pose": "calm",
+      "text": "If White pushes past your d-pawn, look for pressure on d4.",
+      "spoken": "If White pushes past your d-pawn, look for pressure on dee four."
+    },
+    {
+      "id": "strength-scandinavian",
+      "group": "Opening strengths",
+      "pose": "calm",
+      "text": "The early pawn trade helps clear the center. Get your knights and bishops into play quickly."
+    },
+    {
+      "id": "strength-kings-indian",
+      "group": "Opening strengths",
+      "pose": "calm",
+      "text": "You can challenge their center with e5.",
+      "spoken": "You can challenge their center with ee five."
+    },
+    {
+      "id": "strength-kings-indian-classical",
+      "group": "Opening strengths",
+      "pose": "calm",
+      "text": "Complete kingside development and attack the d4 pawn with …e5.",
+      "spoken": "Complete kingside development and attack the dee four pawn with ee five."
+    },
+    {
+      "id": "strength-kings-indian-saemisch",
+      "group": "Opening strengths",
+      "pose": "calm",
+      "text": "White has strengthened e4. Strike at d4 with the c-pawn instead.",
+      "spoken": "White has strengthened ee four. Strike at dee four with the see pawn instead."
+    },
+    {
+      "id": "strength-kings-indian-four-pawns",
+      "group": "Opening strengths",
+      "pose": "calm",
+      "text": "Attack the center from the flank before White has finished developing."
+    },
+    {
+      "id": "strength-slav",
+      "group": "Opening strengths",
+      "pose": "calm",
+      "text": "Your c-pawn supports d5, so your other pieces can develop behind a solid center.",
+      "spoken": "Your c-pawn supports dee five, so your other pieces can develop behind a solid center."
+    },
+    {
+      "id": "strength-pirc",
+      "group": "Opening strengths",
+      "pose": "calm",
+      "text": "From g7, your bishop can put pressure on d4.",
+      "spoken": "From gee seven, your bishop can put pressure on dee four."
+    },
+    {
+      "id": "strength-kings-gambit",
+      "group": "Opening strengths",
+      "pose": "calm",
+      "text": "If Black takes your f-pawn, look for a chance to claim the center with d4.",
+      "spoken": "If Black takes your f-pawn, look for a chance to claim the center with dee four."
+    },
+    {
+      "id": "strength-catalan",
+      "group": "Opening strengths",
+      "pose": "calm",
+      "text": "From g2, your bishop can put pressure on the queenside.",
+      "spoken": "From gee two, your bishop can put pressure on the queenside."
+    },
+    {
+      "id": "strength-catalan-open",
+      "group": "Opening strengths",
+      "pose": "calm",
+      "text": "Finish kingside development and prepare to recover the c4 pawn with the queen.",
+      "spoken": "Finish kingside development and prepare to recover the see four pawn with the queen."
+    },
+    {
+      "id": "strength-catalan-closed",
+      "group": "Opening strengths",
+      "pose": "calm",
+      "text": "Keep the tension and coordinate the queen with the g2 bishop.",
+      "spoken": "Keep the tension and coordinate the queen with the gee two bishop."
+    },
+    {
+      "id": "strength-petrov",
+      "group": "Opening strengths",
+      "pose": "calm",
+      "text": "Once the central pawns trade, quick development can help you contest the open files."
+    },
+    {
+      "id": "strength-dutch",
+      "group": "Opening strengths",
+      "pose": "calm",
+      "text": "Playing f5 challenges White for control of e4.",
+      "spoken": "Playing eff five challenges White for control of ee four."
+    },
+    {
+      "id": "reminder-italian-1",
+      "group": "Guided reminders",
+      "pose": "calm",
+      "text": "In the Italian, watch f7. A bishop on c4 lines up with that pawn.",
+      "spoken": "In the Italian, watch eff seven. A bishop on see four lines up with that pawn."
+    },
+    {
+      "id": "reminder-italian-2",
+      "group": "Guided reminders",
+      "pose": "calm",
+      "text": "The Italian often turns on d4. A pawn on c3 can support that push.",
+      "spoken": "The Italian often turns on dee four. A pawn on see three can support that push."
+    },
+    {
+      "id": "counter-reminder-italian",
+      "group": "Guided reminders",
+      "pose": "calm",
+      "text": "Watch your f7 pawn. A knight on g5 could join their bishop’s attack.",
+      "spoken": "Watch your eff seven pawn. A knight on gee five could join their bishop’s attack."
+    },
+    {
+      "id": "reminder-london-1",
+      "group": "Guided reminders",
+      "pose": "calm",
+      "text": "Remember the London bishop. It gets outside the pawn chain early."
+    },
+    {
+      "id": "reminder-london-2",
+      "group": "Guided reminders",
+      "pose": "calm",
+      "text": "The pawn on d4 is the base of the London setup. A black pawn on c5 can challenge it.",
+      "spoken": "The pawn on dee four is the base of the London setup. A black pawn on see five can challenge it."
+    },
+    {
+      "id": "counter-reminder-london",
+      "group": "Guided reminders",
+      "pose": "calm",
+      "text": "Look for a chance to challenge their d4 pawn with c5.",
+      "spoken": "Look for a chance to challenge their dee four pawn with see five."
+    },
+    {
+      "id": "reminder-caro-1",
+      "group": "Guided reminders",
+      "pose": "calm",
+      "text": "In the Caro-Kann, the c-pawn helps Black challenge the center.",
+      "spoken": "In the Caro-Kann, the see pawn helps Black challenge the center."
+    },
+    {
+      "id": "reminder-caro-2",
+      "group": "Guided reminders",
+      "pose": "calm",
+      "text": "Watch the light-squared bishop. The Caro-Kann can give it a way out before Black plays e6.",
+      "spoken": "Watch the light-squared bishop. The Caro-Kann can give it a way out before Black plays ee six."
+    },
+    {
+      "id": "counter-reminder-caro",
+      "group": "Guided reminders",
+      "pose": "calm",
+      "text": "If you advance to e5, your pawn takes f6 away from their knight.",
+      "spoken": "If you advance to ee five, your pawn takes eff six away from their knight."
+    },
+    {
+      "id": "reminder-sicilian-1",
+      "group": "Guided reminders",
+      "pose": "calm",
+      "text": "In the Sicilian, White’s e-pawn and Black’s c-pawn both influence the center.",
+      "spoken": "In the Sicilian, White’s ee pawn and Black’s see pawn both influence the center."
+    },
+    {
+      "id": "reminder-sicilian-2",
+      "group": "Guided reminders",
+      "pose": "calm",
+      "text": "Keep an eye on the c-file. It can open for Black’s rook after a trade on d4.",
+      "spoken": "Keep an eye on the see file. It can open for Black’s rook after a trade on dee four."
+    },
+    {
+      "id": "counter-reminder-sicilian",
+      "group": "Guided reminders",
+      "pose": "calm",
+      "text": "If you want two pawns in the center, c3 can prepare d4.",
+      "spoken": "If you want two pawns in the center, see three can prepare dee four."
+    },
+    {
+      "id": "reminder-fried-liver-1",
+      "group": "Guided reminders",
+      "pose": "calm",
+      "text": "Watch f7. White’s bishop and knight can team up against that one pawn.",
+      "spoken": "Watch eff seven. White’s bishop and knight can team up against that one pawn."
+    },
+    {
+      "id": "reminder-fried-liver-2",
+      "group": "Guided reminders",
+      "pose": "calm",
+      "text": "The idea behind the sacrifice is time. An exposed king has to answer checks."
+    },
+    {
+      "id": "counter-reminder-fried-liver",
+      "group": "Guided reminders",
+      "pose": "calm",
+      "text": "Count their attackers before you recapture on d5. Your f7 pawn can be the real target.",
+      "spoken": "Count their attackers before you recapture on dee five. Your eff seven pawn can be the real target."
+    },
+    {
+      "id": "reminder-colle-1",
+      "group": "Guided reminders",
+      "pose": "calm",
+      "text": "Picture the two Colle bishops on d3 and b2, both looking toward the kingside.",
+      "spoken": "Picture the two Colle bishops on dee three and bee two, both looking toward the kingside."
+    },
+    {
+      "id": "reminder-colle-2",
+      "group": "Guided reminders",
+      "pose": "calm",
+      "text": "The Colle starts quietly. A well-timed e4 push can open the center for White’s pieces.",
+      "spoken": "The Colle starts quietly. A well-timed ee four push can open the center for White’s pieces."
+    },
+    {
+      "id": "counter-reminder-colle",
+      "group": "Guided reminders",
+      "pose": "calm",
+      "text": "Watch your h7 pawn when their bishop lands on d3.",
+      "spoken": "Watch your aitch seven pawn when their bishop lands on dee three."
+    },
+    {
+      "id": "reminder-scotch-1",
+      "group": "Guided reminders",
+      "pose": "calm",
+      "text": "Remember the Scotch pawn break. White plays d4 early to open the center.",
+      "spoken": "Remember the Scotch pawn break. White plays dee four early to open the center."
+    },
+    {
+      "id": "reminder-scotch-2",
+      "group": "Guided reminders",
+      "pose": "calm",
+      "text": "In the Scotch, d4 can become a home for White’s knight after the pawns trade.",
+      "spoken": "In the Scotch, dee four can become a home for White’s knight after the pawns trade."
+    },
+    {
+      "id": "counter-reminder-scotch",
+      "group": "Guided reminders",
+      "pose": "calm",
+      "text": "If their knight lands on d4, look for a developing move that attacks it.",
+      "spoken": "If their knight lands on dee four, look for a developing move that attacks it."
+    },
+    {
+      "id": "reminder-queens-gambit-1",
+      "group": "Guided reminders",
+      "pose": "calm",
+      "text": "In the Queen’s Gambit, White offers a wing pawn for a central pawn."
+    },
+    {
+      "id": "reminder-queens-gambit-2",
+      "group": "Guided reminders",
+      "pose": "calm",
+      "text": "Watch Black’s d-pawn. Holding d5 and capturing on c4 lead to different plans.",
+      "spoken": "Watch Black’s dee pawn. Holding dee five and capturing on see four lead to different plans."
+    },
+    {
+      "id": "counter-reminder-queens-gambit",
+      "group": "Guided reminders",
+      "pose": "calm",
+      "text": "You can support d5 with e6 and keep a pawn in the center.",
+      "spoken": "You can support dee five with ee six and keep a pawn in the center."
+    },
+    {
+      "id": "reminder-ruy-lopez-1",
+      "group": "Guided reminders",
+      "pose": "calm",
+      "text": "The Spanish bishop on b5 puts a question to the knight that guards e5.",
+      "spoken": "The Spanish bishop on bee five puts a question to the knight that guards ee five."
+    },
+    {
+      "id": "reminder-ruy-lopez-2",
+      "group": "Guided reminders",
+      "pose": "calm",
+      "text": "In the Ruy López, the bishop can retreat and still leave White ready to castle."
+    },
+    {
+      "id": "counter-reminder-ruy-lopez",
+      "group": "Guided reminders",
+      "pose": "calm",
+      "text": "Before moving your c6 knight, check who will guard e5.",
+      "spoken": "Before moving your see six knight, check who will guard ee five."
+    },
+    {
+      "id": "reminder-english-1",
+      "group": "Guided reminders",
+      "pose": "calm",
+      "text": "In the English, White uses a flank pawn to influence d5.",
+      "spoken": "In the English, White uses a flank pawn to influence dee five."
+    },
+    {
+      "id": "reminder-english-2",
+      "group": "Guided reminders",
+      "pose": "calm",
+      "text": "Watch the central pawns. Starting with c4 lets White decide later how to use them.",
+      "spoken": "Watch the central pawns. Starting with see four lets White decide later how to use them."
+    },
+    {
+      "id": "counter-reminder-english",
+      "group": "Guided reminders",
+      "pose": "calm",
+      "text": "Count their attacks on d5 before you push a pawn there.",
+      "spoken": "Count their attacks on dee five before you push a pawn there."
+    },
+    {
+      "id": "reminder-vienna-1",
+      "group": "Guided reminders",
+      "pose": "calm",
+      "text": "In the Vienna, White develops the queen’s knight early to support e4.",
+      "spoken": "In the Vienna, White develops the queen’s knight early to support ee four."
+    },
+    {
+      "id": "reminder-vienna-2",
+      "group": "Guided reminders",
+      "pose": "calm",
+      "text": "The Vienna leaves the f-pawn free. A later f4 push can challenge Black’s center.",
+      "spoken": "The Vienna leaves the eff pawn free. A later eff four push can challenge Black’s center."
+    },
+    {
+      "id": "counter-reminder-vienna",
+      "group": "Guided reminders",
+      "pose": "calm",
+      "text": "Watch for their f4 push against your e5 pawn.",
+      "spoken": "Watch for their eff four push against your ee five pawn."
+    },
+    {
+      "id": "reminder-french-1",
+      "group": "Guided reminders",
+      "pose": "calm",
+      "text": "In the French, Black’s e-pawn supports the d-pawn’s challenge to the center.",
+      "spoken": "In the French, Black’s ee pawn supports the dee pawn’s challenge to the center."
+    },
+    {
+      "id": "reminder-french-2",
+      "group": "Guided reminders",
+      "pose": "calm",
+      "text": "When White builds a pawn chain in the French, Black can attack its base with c5.",
+      "spoken": "When White builds a pawn chain in the French, Black can attack its base with see five."
+    },
+    {
+      "id": "counter-reminder-french",
+      "group": "Guided reminders",
+      "pose": "calm",
+      "text": "If you advance to e5, make sure your d4 pawn has support.",
+      "spoken": "If you advance to ee five, make sure your dee four pawn has support."
+    },
+    {
+      "id": "reminder-scandinavian-1",
+      "group": "Guided reminders",
+      "pose": "calm",
+      "text": "The Scandinavian challenges White’s e-pawn on the very first move.",
+      "spoken": "The Scandinavian challenges White’s ee pawn on the very first move."
+    },
+    {
+      "id": "reminder-scandinavian-2",
+      "group": "Guided reminders",
+      "pose": "calm",
+      "text": "When Black’s queen recaptures on d5, White can develop a knight and attack it at the same time.",
+      "spoken": "When Black’s queen recaptures on dee five, White can develop a knight and attack it at the same time."
+    },
+    {
+      "id": "counter-reminder-scandinavian",
+      "group": "Guided reminders",
+      "pose": "calm",
+      "text": "If their queen recaptures on d5, Nc3 can develop with tempo.",
+      "spoken": "If their queen recaptures on dee five, knight to see three can develop with tempo."
+    },
+    {
+      "id": "reminder-kings-indian-1",
+      "group": "Guided reminders",
+      "pose": "calm",
+      "text": "In the King’s Indian, Black lets White take space and looks for a pawn break."
+    },
+    {
+      "id": "reminder-kings-indian-2",
+      "group": "Guided reminders",
+      "pose": "calm",
+      "text": "Watch the long diagonal from g7. Opening the center can give Black’s bishop more reach.",
+      "spoken": "Watch the long diagonal from gee seven. Opening the center can give Black’s bishop more reach."
+    },
+    {
+      "id": "counter-reminder-kings-indian",
+      "group": "Guided reminders",
+      "pose": "calm",
+      "text": "Your central pawns give you space. Watch for an e5 break.",
+      "spoken": "Your central pawns give you space. Watch for an ee five break."
+    },
+    {
+      "id": "reminder-slav-1",
+      "group": "Guided reminders",
+      "pose": "calm",
+      "text": "In the Slav, the c-pawn helps Black hold d5.",
+      "spoken": "In the Slav, the see pawn helps Black hold dee five."
+    },
+    {
+      "id": "reminder-slav-2",
+      "group": "Guided reminders",
+      "pose": "calm",
+      "text": "Watch Black’s light-squared bishop. The Slav leaves its diagonal open early."
+    },
+    {
+      "id": "counter-reminder-slav",
+      "group": "Guided reminders",
+      "pose": "calm",
+      "text": "Exchanging on d5 is one way to ease the central tension.",
+      "spoken": "Exchanging on dee five is one way to ease the central tension."
+    },
+    {
+      "id": "reminder-pirc-1",
+      "group": "Guided reminders",
+      "pose": "calm",
+      "text": "In the Pirc, White takes central space and Black looks for a way to challenge it.",
+      "spoken": "In the Peerts, White takes central space and Black looks for a way to challenge it."
+    },
+    {
+      "id": "reminder-pirc-2",
+      "group": "Guided reminders",
+      "pose": "calm",
+      "text": "The bishop on g7 is part of Black’s plan. A pawn break can open its long diagonal.",
+      "spoken": "The bishop on gee seven is part of Black’s plan. A pawn break can open its long diagonal."
+    },
+    {
+      "id": "counter-reminder-pirc",
+      "group": "Guided reminders",
+      "pose": "calm",
+      "text": "Support your center before their c5 or e5 break.",
+      "spoken": "Support your center before their see five or ee five break."
+    },
+    {
+      "id": "reminder-kings-gambit-1",
+      "group": "Guided reminders",
+      "pose": "calm",
+      "text": "In the King’s Gambit, White offers the f-pawn for time and central space.",
+      "spoken": "In the King’s Gambit, White offers the eff pawn for time and central space."
+    },
+    {
+      "id": "reminder-kings-gambit-2",
+      "group": "Guided reminders",
+      "pose": "calm",
+      "text": "Remember the f-file. An early pawn trade can give White’s rook a route into the attack.",
+      "spoken": "Remember the eff file. An early pawn trade can give White’s rook a route into the attack."
+    },
+    {
+      "id": "counter-reminder-kings-gambit",
+      "group": "Guided reminders",
+      "pose": "calm",
+      "text": "If you take on f4, keep developing while they try to win time.",
+      "spoken": "If you take on eff four, keep developing while they try to win time."
+    },
+    {
+      "id": "reminder-catalan-1",
+      "group": "Guided reminders",
+      "pose": "calm",
+      "text": "In the Catalan, White combines a central pawn presence with a bishop aimed at the queenside."
+    },
+    {
+      "id": "reminder-catalan-2",
+      "group": "Guided reminders",
+      "pose": "calm",
+      "text": "Trace the long diagonal from g2. That diagonal explains much of White’s queenside pressure.",
+      "spoken": "Trace the long diagonal from gee two. That diagonal explains much of White’s queenside pressure."
+    },
+    {
+      "id": "counter-reminder-catalan",
+      "group": "Guided reminders",
+      "pose": "calm",
+      "text": "Watch the long diagonal toward your a8 rook.",
+      "spoken": "Watch the long diagonal toward your ay eight rook."
+    },
+    {
+      "id": "reminder-petrov-1",
+      "group": "Guided reminders",
+      "pose": "calm",
+      "text": "The Petrov is a counterattack. Black answers pressure on e5 with pressure on e4.",
+      "spoken": "The Petrov is a counterattack. Black answers pressure on ee five with pressure on ee four."
+    },
+    {
+      "id": "reminder-petrov-2",
+      "group": "Guided reminders",
+      "pose": "calm",
+      "text": "If the central e-pawns come off, look for room to develop the pieces."
+    },
+    {
+      "id": "counter-reminder-petrov",
+      "group": "Guided reminders",
+      "pose": "calm",
+      "text": "Their knight is eyeing e4. Check that pawn before you grab e5.",
+      "spoken": "Their knight is eyeing ee four. Check that pawn before you grab ee five."
+    },
+    {
+      "id": "reminder-dutch-1",
+      "group": "Guided reminders",
+      "pose": "calm",
+      "text": "In the Dutch, Black uses the f-pawn to fight for e4.",
+      "spoken": "In the Dutch, Black uses the eff pawn to fight for ee four."
+    },
+    {
+      "id": "reminder-dutch-2",
+      "group": "Guided reminders",
+      "pose": "calm",
+      "text": "The Dutch gains kingside space, but moving the f-pawn also opens a diagonal toward Black’s king.",
+      "spoken": "The Dutch gains kingside space, but moving the eff pawn also opens a diagonal toward Black’s king."
+    },
+    {
+      "id": "counter-reminder-dutch",
+      "group": "Guided reminders",
+      "pose": "calm",
+      "text": "Challenge their f5 pawn if you can prepare e4.",
+      "spoken": "Challenge their eff five pawn if you can prepare ee four."
+    },
+    {
+      "id": "playing-italian",
+      "group": "Opening announcements",
+      "pose": "calm",
+      "text": "You played the Italian Game."
+    },
+    {
+      "id": "facing-italian",
+      "group": "Opening announcements",
+      "pose": "calm",
+      "text": "They’re playing the Italian Game."
+    },
+    {
+      "id": "opening-tip-italian-2",
+      "group": "Opening strengths",
+      "pose": "calm",
+      "text": "You can castle early and use c3 to prepare d4.",
+      "spoken": "You can castle early and use see three to prepare dee four."
+    },
+    {
+      "id": "counter-tip-italian-2",
+      "group": "Guided reminders",
+      "pose": "calm",
+      "text": "Watch for c3. They may be preparing d4 to challenge your center.",
+      "spoken": "Watch for see three. They may be preparing dee four to challenge your center."
+    },
+    {
+      "id": "playing-london",
+      "group": "Opening announcements",
+      "pose": "calm",
+      "text": "You played the London System."
+    },
+    {
+      "id": "facing-london",
+      "group": "Opening announcements",
+      "pose": "calm",
+      "text": "They’re playing the London System."
+    },
+    {
+      "id": "opening-tip-london-2",
+      "group": "Opening strengths",
+      "pose": "calm",
+      "text": "Your d4 and e3 pawns can give your pieces a steady center.",
+      "spoken": "Your dee four and ee three pawns can give your pieces a steady center."
+    },
+    {
+      "id": "counter-tip-london-2",
+      "group": "Guided reminders",
+      "pose": "calm",
+      "text": "When their bishop leaves c1, check whether your queen can put pressure on b2.",
+      "spoken": "When their bishop leaves see one, check whether your queen can put pressure on bee two."
+    },
+    {
+      "id": "playing-caro",
+      "group": "Opening announcements",
+      "pose": "calm",
+      "text": "You played the Caro-Kann Defense."
+    },
+    {
+      "id": "facing-caro",
+      "group": "Opening announcements",
+      "pose": "calm",
+      "text": "They’re playing the Caro-Kann Defense."
+    },
+    {
+      "id": "opening-tip-caro-2",
+      "group": "Opening strengths",
+      "pose": "calm",
+      "text": "You can develop your light-squared bishop before closing the center with e6.",
+      "spoken": "You can develop your light-squared bishop before closing the center with ee six."
+    },
+    {
+      "id": "counter-tip-caro-2",
+      "group": "Guided reminders",
+      "pose": "calm",
+      "text": "Watch for their c5 break against the base of your pawn chain.",
+      "spoken": "Watch for their see five break against the base of your pawn chain."
+    },
+    {
+      "id": "playing-sicilian",
+      "group": "Opening announcements",
+      "pose": "calm",
+      "text": "You played the Sicilian Defense."
+    },
+    {
+      "id": "facing-sicilian",
+      "group": "Opening announcements",
+      "pose": "calm",
+      "text": "They’re playing the Sicilian Defense."
+    },
+    {
+      "id": "opening-tip-sicilian-2",
+      "group": "Opening strengths",
+      "pose": "calm",
+      "text": "Trading on d4 can give your rook a half-open c-file.",
+      "spoken": "Trading on dee four can give your rook a half-open see file."
+    },
+    {
+      "id": "counter-tip-sicilian-2",
+      "group": "Guided reminders",
+      "pose": "calm",
+      "text": "After a trade on d4, watch for their rook coming down the c-file.",
+      "spoken": "After a trade on dee four, watch for their rook coming down the see file."
+    },
+    {
+      "id": "playing-fried-liver",
+      "group": "Opening announcements",
+      "pose": "calm",
+      "text": "You played the Fried Liver Attack."
+    },
+    {
+      "id": "facing-fried-liver",
+      "group": "Opening announcements",
+      "pose": "calm",
+      "text": "They’re playing the Fried Liver Attack."
+    },
+    {
+      "id": "opening-tip-fried-liver-2",
+      "group": "Opening strengths",
+      "pose": "calm",
+      "text": "A queen check on f3 can bring another attacker into play with tempo.",
+      "spoken": "A queen check on eff three can bring another attacker into play with tempo."
+    },
+    {
+      "id": "counter-tip-fried-liver-2",
+      "group": "Guided reminders",
+      "pose": "calm",
+      "text": "If your king takes on f7, check what their queen can do from f3.",
+      "spoken": "If your king takes on eff seven, check what their queen can do from eff three."
+    },
+    {
+      "id": "playing-colle",
+      "group": "Opening announcements",
+      "pose": "calm",
+      "text": "You played the Colle–Zukertort System."
+    },
+    {
+      "id": "facing-colle",
+      "group": "Opening announcements",
+      "pose": "calm",
+      "text": "They’re playing the Colle–Zukertort System."
+    },
+    {
+      "id": "opening-tip-colle-2",
+      "group": "Opening strengths",
+      "pose": "calm",
+      "text": "A knight on e5 can help your bishops build an attack on the kingside.",
+      "spoken": "A knight on ee five can help your bishops build an attack on the kingside."
+    },
+    {
+      "id": "counter-tip-colle-2",
+      "group": "Guided reminders",
+      "pose": "calm",
+      "text": "Look for a c5 break before they finish building their center.",
+      "spoken": "Look for a see five break before they finish building their center."
+    },
+    {
+      "id": "playing-scotch",
+      "group": "Opening announcements",
+      "pose": "calm",
+      "text": "You played the Scotch Game."
+    },
+    {
+      "id": "facing-scotch",
+      "group": "Opening announcements",
+      "pose": "calm",
+      "text": "They’re playing the Scotch Game."
+    },
+    {
+      "id": "opening-tip-scotch-2",
+      "group": "Opening strengths",
+      "pose": "calm",
+      "text": "The open center rewards quick development. Bring your bishops into play before Black catches up."
+    },
+    {
+      "id": "counter-tip-scotch-2",
+      "group": "Guided reminders",
+      "pose": "calm",
+      "text": "When the center opens, get your king ready to castle."
+    },
+    {
+      "id": "playing-queens-gambit",
+      "group": "Opening announcements",
+      "pose": "calm",
+      "text": "You played the Queen’s Gambit."
+    },
+    {
+      "id": "facing-queens-gambit",
+      "group": "Opening announcements",
+      "pose": "calm",
+      "text": "They’re playing the Queen’s Gambit."
+    },
+    {
+      "id": "opening-tip-queens-gambit-2",
+      "group": "Opening strengths",
+      "pose": "calm",
+      "text": "If they take on c4, you can build a broad center with e4.",
+      "spoken": "If they take on see four, you can build a broad center with ee four."
+    },
+    {
+      "id": "counter-tip-queens-gambit-2",
+      "group": "Guided reminders",
+      "pose": "calm",
+      "text": "If you capture on c4, watch for them taking space with e4.",
+      "spoken": "If you capture on see four, watch for them taking space with ee four."
+    },
+    {
+      "id": "playing-ruy-lopez",
+      "group": "Opening announcements",
+      "pose": "calm",
+      "text": "You played the Ruy López."
+    },
+    {
+      "id": "facing-ruy-lopez",
+      "group": "Opening announcements",
+      "pose": "calm",
+      "text": "They’re playing the Ruy López."
+    },
+    {
+      "id": "opening-tip-ruy-lopez-2",
+      "group": "Opening strengths",
+      "pose": "calm",
+      "text": "A safe king gives you time to prepare d4 and challenge Black’s center.",
+      "spoken": "A safe king gives you time to prepare dee four and challenge Black’s center."
+    },
+    {
+      "id": "counter-tip-ruy-lopez-2",
+      "group": "Guided reminders",
+      "pose": "calm",
+      "text": "Look for a chance to ask their bishop a question with a6.",
+      "spoken": "Look for a chance to ask their bishop a question with ay six."
+    },
+    {
+      "id": "playing-english",
+      "group": "Opening announcements",
+      "pose": "calm",
+      "text": "You played the English Opening."
+    },
+    {
+      "id": "facing-english",
+      "group": "Opening announcements",
+      "pose": "calm",
+      "text": "They’re playing the English Opening."
+    },
+    {
+      "id": "opening-tip-english-2",
+      "group": "Opening strengths",
+      "pose": "calm",
+      "text": "You can wait to see where Black puts their pawns before choosing a central pawn break."
+    },
+    {
+      "id": "counter-tip-english-2",
+      "group": "Guided reminders",
+      "pose": "calm",
+      "text": "A c5 setup can give you a grip on d4.",
+      "spoken": "A see five setup can give you a grip on dee four."
+    },
+    {
+      "id": "playing-vienna",
+      "group": "Opening announcements",
+      "pose": "calm",
+      "text": "You played the Vienna Game."
+    },
+    {
+      "id": "facing-vienna",
+      "group": "Opening announcements",
+      "pose": "calm",
+      "text": "They’re playing the Vienna Game."
+    },
+    {
+      "id": "opening-tip-vienna-2",
+      "group": "Opening strengths",
+      "pose": "calm",
+      "text": "Developing your queenside knight first leaves you free to push f4.",
+      "spoken": "Developing your queenside knight first leaves you free to push eff four."
+    },
+    {
+      "id": "counter-tip-vienna-2",
+      "group": "Guided reminders",
+      "pose": "calm",
+      "text": "Bringing your knight to f6 can put pressure on e4.",
+      "spoken": "Bringing your knight to eff six can put pressure on ee four."
+    },
+    {
+      "id": "playing-french",
+      "group": "Opening announcements",
+      "pose": "calm",
+      "text": "You played the French Defense."
+    },
+    {
+      "id": "facing-french",
+      "group": "Opening announcements",
+      "pose": "calm",
+      "text": "They’re playing the French Defense."
+    },
+    {
+      "id": "opening-tip-french-2",
+      "group": "Opening strengths",
+      "pose": "calm",
+      "text": "You can use c5 to attack the base of their pawn chain.",
+      "spoken": "You can use see five to attack the base of their pawn chain."
+    },
+    {
+      "id": "counter-tip-french-2",
+      "group": "Guided reminders",
+      "pose": "calm",
+      "text": "Watch for c5. They want to undermine your center.",
+      "spoken": "Watch for see five. They want to undermine your center."
+    },
+    {
+      "id": "playing-scandinavian",
+      "group": "Opening announcements",
+      "pose": "calm",
+      "text": "You played the Scandinavian Defense."
+    },
+    {
+      "id": "facing-scandinavian",
+      "group": "Opening announcements",
+      "pose": "calm",
+      "text": "They’re playing the Scandinavian Defense."
+    },
+    {
+      "id": "opening-tip-scandinavian-2",
+      "group": "Opening strengths",
+      "pose": "calm",
+      "text": "Your light-squared bishop has room to develop before you close its diagonal with e6.",
+      "spoken": "Your light-squared bishop has room to develop before you close its diagonal with ee six."
+    },
+    {
+      "id": "counter-tip-scandinavian-2",
+      "group": "Guided reminders",
+      "pose": "calm",
+      "text": "When their queen retreats, use the time to build your center."
+    },
+    {
+      "id": "playing-kings-indian",
+      "group": "Opening announcements",
+      "pose": "calm",
+      "text": "You played the King’s Indian Defense."
+    },
+    {
+      "id": "facing-kings-indian",
+      "group": "Opening announcements",
+      "pose": "calm",
+      "text": "They’re playing the King’s Indian Defense."
+    },
+    {
+      "id": "opening-tip-kings-indian-2",
+      "group": "Opening strengths",
+      "pose": "calm",
+      "text": "Opening the long diagonal can give your g7 bishop real reach.",
+      "spoken": "Opening the long diagonal can give your gee seven bishop real reach."
+    },
+    {
+      "id": "counter-tip-kings-indian-2",
+      "group": "Guided reminders",
+      "pose": "calm",
+      "text": "Before moving a central pawn, look down their g7 bishop’s diagonal.",
+      "spoken": "Before moving a central pawn, look down their gee seven bishop’s diagonal."
+    },
+    {
+      "id": "playing-slav",
+      "group": "Opening announcements",
+      "pose": "calm",
+      "text": "You played the Slav Defense."
+    },
+    {
+      "id": "facing-slav",
+      "group": "Opening announcements",
+      "pose": "calm",
+      "text": "They’re playing the Slav Defense."
+    },
+    {
+      "id": "opening-tip-slav-2",
+      "group": "Opening strengths",
+      "pose": "calm",
+      "text": "Using c6 gives your light-squared bishop a chance to get out before e6.",
+      "spoken": "Using see six gives your light-squared bishop a chance to get out before ee six."
+    },
+    {
+      "id": "counter-tip-slav-2",
+      "group": "Guided reminders",
+      "pose": "calm",
+      "text": "Keep developing while their c6 pawn supports d5.",
+      "spoken": "Keep developing while their see six pawn supports dee five."
+    },
+    {
+      "id": "playing-pirc",
+      "group": "Opening announcements",
+      "pose": "calm",
+      "text": "You played the Pirc Defense.",
+      "spoken": "You played the Peerts Defense."
+    },
+    {
+      "id": "facing-pirc",
+      "group": "Opening announcements",
+      "pose": "calm",
+      "text": "They’re playing the Pirc Defense.",
+      "spoken": "They’re playing the Peerts Defense."
+    },
+    {
+      "id": "opening-tip-pirc-2",
+      "group": "Opening strengths",
+      "pose": "calm",
+      "text": "You can strike at their pawn center with c5 or e5.",
+      "spoken": "You can strike at their pawn center with see five or ee five."
+    },
+    {
+      "id": "counter-tip-pirc-2",
+      "group": "Guided reminders",
+      "pose": "calm",
+      "text": "If you push f4 for more space, leave time to develop your pieces.",
+      "spoken": "If you push eff four for more space, leave time to develop your pieces."
+    },
+    {
+      "id": "playing-kings-gambit",
+      "group": "Opening announcements",
+      "pose": "calm",
+      "text": "You played the King’s Gambit."
+    },
+    {
+      "id": "facing-kings-gambit",
+      "group": "Opening announcements",
+      "pose": "calm",
+      "text": "They’re playing the King’s Gambit."
+    },
+    {
+      "id": "opening-tip-kings-gambit-2",
+      "group": "Opening strengths",
+      "pose": "calm",
+      "text": "Opening the f-file can give your rook a route into the attack.",
+      "spoken": "Opening the eff file can give your rook a route into the attack."
+    },
+    {
+      "id": "counter-tip-kings-gambit-2",
+      "group": "Guided reminders",
+      "pose": "calm",
+      "text": "With their f-pawn gone, check the diagonal toward their king.",
+      "spoken": "With their eff pawn gone, check the diagonal toward their king."
+    },
+    {
+      "id": "playing-catalan",
+      "group": "Opening announcements",
+      "pose": "calm",
+      "text": "You played the Catalan Opening."
+    },
+    {
+      "id": "facing-catalan",
+      "group": "Opening announcements",
+      "pose": "calm",
+      "text": "They’re playing the Catalan Opening."
+    },
+    {
+      "id": "opening-tip-catalan-2",
+      "group": "Opening strengths",
+      "pose": "calm",
+      "text": "If the center opens, look down the long diagonal for loose pieces on the queenside."
+    },
+    {
+      "id": "counter-tip-catalan-2",
+      "group": "Guided reminders",
+      "pose": "calm",
+      "text": "If you take on c4, check what opens up for their g2 bishop.",
+      "spoken": "If you take on see four, check what opens up for their gee two bishop."
+    },
+    {
+      "id": "playing-petrov",
+      "group": "Opening announcements",
+      "pose": "calm",
+      "text": "You played Petrov’s Defense."
+    },
+    {
+      "id": "facing-petrov",
+      "group": "Opening announcements",
+      "pose": "calm",
+      "text": "They’re playing the Petrov’s Defense."
+    },
+    {
+      "id": "opening-tip-petrov-2",
+      "group": "Opening strengths",
+      "pose": "calm",
+      "text": "Trading the central e-pawns can give you room to develop."
+    },
+    {
+      "id": "counter-tip-petrov-2",
+      "group": "Guided reminders",
+      "pose": "calm",
+      "text": "Once the e-pawns come off, look for a chance to claim the center with d4.",
+      "spoken": "Once the e-pawns come off, look for a chance to claim the center with dee four."
+    },
+    {
+      "id": "playing-dutch",
+      "group": "Opening announcements",
+      "pose": "calm",
+      "text": "You played the Dutch Defense."
+    },
+    {
+      "id": "facing-dutch",
+      "group": "Opening announcements",
+      "pose": "calm",
+      "text": "They’re playing the Dutch Defense."
+    },
+    {
+      "id": "opening-tip-dutch-2",
+      "group": "Opening strengths",
+      "pose": "calm",
+      "text": "Your f5 pawn can support a knight on e4.",
+      "spoken": "Your eff five pawn can support a knight on ee four."
+    },
+    {
+      "id": "counter-tip-dutch-2",
+      "group": "Guided reminders",
+      "pose": "calm",
+      "text": "Check the diagonal toward their king now that their f-pawn has moved.",
+      "spoken": "Check the diagonal toward their king now that their eff pawn has moved."
+    },
+    {
+      "id": "counter-intro-italian",
+      "group": "Opening introductions",
+      "text": "Let’s counter the Italian Game. Try the Two Knights Defense.",
+      "pose": "thoughtful"
+    },
+    {
+      "id": "quiz-italian-2",
+      "group": "Opening recognition",
+      "text": "That’s the Italian Game. Spot White’s knight on f3 and bishop on c4 after e4 and e5.",
+      "pose": "thoughtful",
+      "spoken": "That’s the Italian Game. Spot White’s knight on eff three and bishop on see four after ee four and ee five."
+    },
+    {
+      "id": "quiz-italian-3",
+      "group": "Opening recognition",
+      "text": "That’s the Italian Game. After e4 and e5, White’s light-squared bishop comes out to c4.",
+      "pose": "thoughtful",
+      "spoken": "That’s the Italian Game. After ee four and ee five, White’s light-squared bishop comes out to see four."
+    },
+    {
+      "id": "counter-intro-london",
+      "group": "Opening introductions",
+      "text": "Let’s counter the London System. Challenge their center early with …c5.",
+      "pose": "thoughtful",
+      "spoken": "Let’s counter the London System. Challenge their center early with see five."
+    },
+    {
+      "id": "quiz-london-2",
+      "group": "Opening recognition",
+      "text": "That’s the London System. That early bishop on f4 gets outside White’s future pawn chain.",
+      "pose": "thoughtful",
+      "spoken": "That’s the London System. That early bishop on eff four gets outside White’s future pawn chain."
+    },
+    {
+      "id": "quiz-london-3",
+      "group": "Opening recognition",
+      "text": "That’s the London System. Remember the London pair. Pawn on d4, bishop on f4.",
+      "pose": "thoughtful",
+      "spoken": "That’s the London System. Remember the London pair. Pawn on dee four, bishop on eff four."
+    },
+    {
+      "id": "counter-intro-caro",
+      "group": "Opening introductions",
+      "text": "Let’s counter the Caro-Kann Defense. Try the Advance Variation.",
+      "pose": "thoughtful"
+    },
+    {
+      "id": "quiz-caro-2",
+      "group": "Opening recognition",
+      "text": "That’s the Caro-Kann Defense. Spot the c-pawn on c6, ready to back up the d-pawn.",
+      "pose": "thoughtful",
+      "spoken": "That’s the Caro-Kann Defense. Spot the see pawn on see six, ready to back up the dee pawn."
+    },
+    {
+      "id": "quiz-caro-3",
+      "group": "Opening recognition",
+      "text": "That’s the Caro-Kann Defense. Against e4, Black builds the base of the center with the c-pawn.",
+      "pose": "thoughtful",
+      "spoken": "That’s the Caro-Kann Defense. Against ee four, Black builds the base of the center with the see pawn."
+    },
+    {
+      "id": "counter-intro-sicilian",
+      "group": "Opening introductions",
+      "text": "Let’s counter the Sicilian Defense. Try the Alapin Variation.",
+      "pose": "thoughtful"
+    },
+    {
+      "id": "quiz-sicilian-2",
+      "group": "Opening recognition",
+      "text": "That’s the Sicilian Defense. White pushes the e-pawn two squares and Black does the same with the c-pawn.",
+      "pose": "thoughtful",
+      "spoken": "That’s the Sicilian Defense. White pushes the ee pawn two squares and Black does the same with the see pawn."
+    },
+    {
+      "id": "quiz-sicilian-3",
+      "group": "Opening recognition",
+      "text": "That’s the Sicilian Defense. Black’s c-pawn takes two steps against e4. One step would be the Caro-Kann.",
+      "pose": "thoughtful",
+      "spoken": "That’s the Sicilian Defense. Black’s see pawn takes two steps against ee four. One step would be the Caro-Kann."
+    },
+    {
+      "id": "counter-intro-fried-liver",
+      "group": "Opening introductions",
+      "text": "Let’s counter the Fried Liver Attack. Use …Na5 to sidestep the sacrifice.",
+      "pose": "thoughtful",
+      "spoken": "Let’s counter the Fried Liver Attack. Use knight to ay five to sidestep the sacrifice."
+    },
+    {
+      "id": "quiz-fried-liver-2",
+      "group": "Opening recognition",
+      "text": "That’s the Fried Liver Attack. The knight on f7 forks the queen on d8 and rook on h8.",
+      "pose": "thoughtful",
+      "spoken": "That’s the Fried Liver Attack. The knight on eff seven forks the queen on dee eight and rook on aitch eight."
+    },
+    {
+      "id": "quiz-fried-liver-3",
+      "group": "Opening recognition",
+      "text": "That’s the Fried Liver Attack. That Italian bishop on c4 and knight sacrifice on f7 tell the story.",
+      "pose": "thoughtful",
+      "spoken": "That’s the Fried Liver Attack. That Italian bishop on see four and knight sacrifice on eff seven tell the story."
+    },
+    {
+      "id": "counter-intro-colle",
+      "group": "Opening introductions",
+      "text": "Let’s counter the Colle–Zukertort System. Challenge their d4 pawn with …c5.",
+      "pose": "thoughtful",
+      "spoken": "Let’s counter the Colle–Zukertort System. Challenge their dee four pawn with see five."
+    },
+    {
+      "id": "quiz-colle-2",
+      "group": "Opening recognition",
+      "text": "That’s the Colle–Zukertort System. The d4 and e3 pawns say Colle. The b3 pawn says Zukertort.",
+      "pose": "thoughtful",
+      "spoken": "That’s the Colle–Zukertort System. The dee four and ee three pawns say Colle. The bee three pawn says Zukertort."
+    },
+    {
+      "id": "quiz-colle-3",
+      "group": "Opening recognition",
+      "text": "That’s the Colle–Zukertort System. Spot the bishop on d3 and the open b2 square for its partner.",
+      "pose": "thoughtful",
+      "spoken": "That’s the Colle–Zukertort System. Spot the bishop on dee three and the open bee two square for its partner."
+    },
+    {
+      "id": "counter-intro-scotch",
+      "group": "Opening introductions",
+      "text": "Let’s counter the Scotch Game. Try the Classical Variation.",
+      "pose": "thoughtful"
+    },
+    {
+      "id": "quiz-scotch-2",
+      "group": "Opening recognition",
+      "text": "That’s the Scotch Game. White’s d-pawn challenges e5 while the bishop is still on f1.",
+      "pose": "thoughtful",
+      "spoken": "That’s the Scotch Game. White’s dee pawn challenges ee five while the bishop is still on eff one."
+    },
+    {
+      "id": "quiz-scotch-3",
+      "group": "Opening recognition",
+      "text": "That’s the Scotch Game. Knights on f3 and c6, then d4 opens the Scotch.",
+      "pose": "thoughtful",
+      "spoken": "That’s the Scotch Game. Knights on eff three and see six, then dee four opens the Scotch."
+    },
+    {
+      "id": "counter-intro-queens-gambit",
+      "group": "Opening introductions",
+      "text": "Let’s counter the Queen’s Gambit. Try the Queen’s Gambit Declined.",
+      "pose": "thoughtful"
+    },
+    {
+      "id": "quiz-queens-gambit-2",
+      "group": "Opening recognition",
+      "text": "That’s the Queen’s Gambit. Look for White’s pawns side by side on c4 and d4 against d5.",
+      "pose": "thoughtful",
+      "spoken": "That’s the Queen’s Gambit. Look for White’s pawns side by side on see four and dee four against dee five."
+    },
+    {
+      "id": "quiz-queens-gambit-3",
+      "group": "Opening recognition",
+      "text": "That’s the Queen’s Gambit. Both d-pawns advance, then White adds c4.",
+      "pose": "thoughtful",
+      "spoken": "That’s the Queen’s Gambit. Both d-pawns advance, then White adds see four."
+    },
+    {
+      "id": "counter-intro-ruy-lopez",
+      "group": "Opening introductions",
+      "text": "Let’s counter the Ruy López. Try the Morphy Defense.",
+      "pose": "thoughtful"
+    },
+    {
+      "id": "quiz-ruy-lopez-2",
+      "group": "Opening recognition",
+      "text": "That’s the Ruy López. Spot the Spanish bishop on b5 facing the knight on c6.",
+      "pose": "thoughtful",
+      "spoken": "That’s the Ruy López. Spot the Spanish bishop on bee five facing the knight on see six."
+    },
+    {
+      "id": "quiz-ruy-lopez-3",
+      "group": "Opening recognition",
+      "text": "That’s the Ruy López. After Nf3 and Nc6, Bb5 is the Spanish signature.",
+      "pose": "thoughtful",
+      "spoken": "That’s the Ruy López. After knight to eff three and knight to see six, bishop to bee five is the Spanish signature."
+    },
+    {
+      "id": "counter-intro-english",
+      "group": "Opening introductions",
+      "text": "Let’s counter the English Opening. Try the Symmetrical Variation.",
+      "pose": "thoughtful"
+    },
+    {
+      "id": "quiz-english-2",
+      "group": "Opening recognition",
+      "text": "That’s the English Opening. The c-pawn leads off while both central pawns stay home.",
+      "pose": "thoughtful",
+      "spoken": "That’s the English Opening. The see pawn leads off while both central pawns stay home."
+    },
+    {
+      "id": "quiz-english-3",
+      "group": "Opening recognition",
+      "text": "That’s the English Opening. On move one, White’s c-pawn takes aim at d5.",
+      "pose": "thoughtful",
+      "spoken": "That’s the English Opening. On move one, White’s see pawn takes aim at dee five."
+    },
+    {
+      "id": "counter-intro-vienna",
+      "group": "Opening introductions",
+      "text": "Let’s counter the Vienna Game. Try the Falkbeer Variation.",
+      "pose": "thoughtful"
+    },
+    {
+      "id": "quiz-vienna-2",
+      "group": "Opening recognition",
+      "text": "That’s the Vienna Game. The c3 knight supports e4 while White’s f-pawn is free to advance.",
+      "pose": "thoughtful",
+      "spoken": "That’s the Vienna Game. The see three knight supports ee four while White’s eff pawn is free to advance."
+    },
+    {
+      "id": "quiz-vienna-3",
+      "group": "Opening recognition",
+      "text": "That’s the Vienna Game. With e4 and e5 on the board, White brings the b1 knight out first.",
+      "pose": "thoughtful",
+      "spoken": "That’s the Vienna Game. With ee four and ee five on the board, White brings the bee one knight out first."
+    },
+    {
+      "id": "counter-intro-french",
+      "group": "Opening introductions",
+      "text": "Let’s counter the French Defense. Try the Advance Variation.",
+      "pose": "thoughtful"
+    },
+    {
+      "id": "quiz-french-2",
+      "group": "Opening recognition",
+      "text": "That’s the French Defense. Spot Black’s e6–d5 pawn chain challenging White’s e4 pawn.",
+      "pose": "thoughtful",
+      "spoken": "That’s the French Defense. Spot Black’s ee six–dee five pawn chain challenging White’s ee four pawn."
+    },
+    {
+      "id": "quiz-french-3",
+      "group": "Opening recognition",
+      "text": "That’s the French Defense. Black’s e-pawn takes one step. The d-pawn challenges e4 next.",
+      "pose": "thoughtful",
+      "spoken": "That’s the French Defense. Black’s ee pawn takes one step. The dee pawn challenges ee four next."
+    },
+    {
+      "id": "counter-intro-scandinavian",
+      "group": "Opening introductions",
+      "text": "Let’s counter the Scandinavian Defense. Use Nc3 to attack their queen on d5.",
+      "pose": "thoughtful",
+      "spoken": "Let’s counter the Scandinavian Defense. Use knight to see three to attack their queen on dee five."
+    },
+    {
+      "id": "quiz-scandinavian-2",
+      "group": "Opening recognition",
+      "text": "That’s the Scandinavian Defense. The two center pawns attack each other after just one move each.",
+      "pose": "thoughtful"
+    },
+    {
+      "id": "quiz-scandinavian-3",
+      "group": "Opening recognition",
+      "text": "That’s the Scandinavian Defense. White opens e4 and Black sends the queen’s pawn straight to d5.",
+      "pose": "thoughtful",
+      "spoken": "That’s the Scandinavian Defense. White opens ee four and Black sends the queen’s pawn straight to dee five."
+    },
+    {
+      "id": "counter-intro-kings-indian",
+      "group": "Opening introductions",
+      "text": "Let’s counter the King’s Indian Defense. Try the Classical Variation.",
+      "pose": "thoughtful"
+    },
+    {
+      "id": "quiz-kings-indian-2",
+      "group": "Opening recognition",
+      "text": "That’s the King’s Indian Defense. White claims space with three pawns while Black develops the bishop to g7.",
+      "pose": "thoughtful",
+      "spoken": "That’s the King’s Indian Defense. White claims space with three pawns while Black develops the bishop to gee seven."
+    },
+    {
+      "id": "quiz-kings-indian-3",
+      "group": "Opening recognition",
+      "text": "That’s the King’s Indian Defense. Spot Black’s knight on f6, bishop on g7 and pawn on d6 against c4.",
+      "pose": "thoughtful",
+      "spoken": "That’s the King’s Indian Defense. Spot Black’s knight on eff six, bishop on gee seven and pawn on dee six against see four."
+    },
+    {
+      "id": "counter-intro-slav",
+      "group": "Opening introductions",
+      "text": "Let’s counter the Slav Defense. Try the Exchange Variation.",
+      "pose": "thoughtful"
+    },
+    {
+      "id": "quiz-slav-2",
+      "group": "Opening recognition",
+      "text": "That’s the Slav Defense. The pawn on c6 backs up d5 against White’s c4 pawn.",
+      "pose": "thoughtful",
+      "spoken": "That’s the Slav Defense. The pawn on see six backs up dee five against White’s see four pawn."
+    },
+    {
+      "id": "quiz-slav-3",
+      "group": "Opening recognition",
+      "text": "That’s the Slav Defense. White offers c4. Black defends d5 with a pawn and leaves the c8 bishop free.",
+      "pose": "thoughtful",
+      "spoken": "That’s the Slav Defense. White offers see four. Black defends dee five with a pawn and leaves the see eight bishop free."
+    },
+    {
+      "id": "counter-intro-pirc",
+      "group": "Opening introductions",
+      "text": "Let’s counter the Pirc Defense. Try the Austrian Attack.",
+      "pose": "thoughtful",
+      "spoken": "Let’s counter the Peerts Defense. Try the Austrian Attack."
+    },
+    {
+      "id": "quiz-pirc-2",
+      "group": "Opening recognition",
+      "text": "That’s the Pirc Defense. White’s knight supports e4 from c3 while Black prepares Bg7.",
+      "pose": "thoughtful",
+      "spoken": "That’s the Peerts Defense. White’s knight supports ee four from see three while Black prepares bishop to gee seven."
+    },
+    {
+      "id": "quiz-pirc-3",
+      "group": "Opening recognition",
+      "text": "That’s the Pirc Defense. Notice White’s pawn still on c2 and Black’s kingside fianchetto taking shape.",
+      "pose": "thoughtful",
+      "spoken": "That’s the Peerts Defense. Notice White’s pawn still on see two and Black’s kingside fianchetto taking shape."
+    },
+    {
+      "id": "counter-intro-kings-gambit",
+      "group": "Opening introductions",
+      "text": "Let’s counter the King’s Gambit. Try the King’s Gambit Accepted.",
+      "pose": "thoughtful"
+    },
+    {
+      "id": "quiz-kings-gambit-2",
+      "group": "Opening recognition",
+      "text": "That’s the King’s Gambit. The pawn on f4 tries to lure Black’s e5 pawn away from the center.",
+      "pose": "thoughtful",
+      "spoken": "That’s the King’s Gambit. The pawn on eff four tries to lure Black’s ee five pawn away from the center."
+    },
+    {
+      "id": "quiz-kings-gambit-3",
+      "group": "Opening recognition",
+      "text": "That’s the King’s Gambit. White’s e4 and f4 pawns side by side are the giveaway.",
+      "pose": "thoughtful",
+      "spoken": "That’s the King’s Gambit. White’s ee four and eff four pawns side by side are the giveaway."
+    },
+    {
+      "id": "counter-intro-catalan",
+      "group": "Opening introductions",
+      "text": "Let’s counter the Catalan Opening. Try the Open Catalan.",
+      "pose": "thoughtful"
+    },
+    {
+      "id": "quiz-catalan-2",
+      "group": "Opening recognition",
+      "text": "That’s the Catalan Opening. White combines a Queen’s Gambit center with a kingside fianchetto.",
+      "pose": "thoughtful"
+    },
+    {
+      "id": "quiz-catalan-3",
+      "group": "Opening recognition",
+      "text": "That’s the Catalan Opening. That g2 bishop points toward the queenside behind White’s d4 pawn.",
+      "pose": "thoughtful",
+      "spoken": "That’s the Catalan Opening. That gee two bishop points toward the queenside behind White’s dee four pawn."
+    },
+    {
+      "id": "counter-intro-petrov",
+      "group": "Opening introductions",
+      "text": "Let’s counter the Petrov’s Defense. Try the Classical Attack.",
+      "pose": "thoughtful"
+    },
+    {
+      "id": "quiz-petrov-2",
+      "group": "Opening recognition",
+      "text": "That’s the Petrov’s Defense. Both kingside knights attack the opposing e-pawn.",
+      "pose": "thoughtful",
+      "spoken": "That’s the Petrov’s Defense. Both kingside knights attack the opposing ee pawn."
+    },
+    {
+      "id": "quiz-petrov-3",
+      "group": "Opening recognition",
+      "text": "That’s the Petrov’s Defense. The knights mirror each other on f3 and f6 after e4 and e5.",
+      "pose": "thoughtful",
+      "spoken": "That’s the Petrov’s Defense. The knights mirror each other on eff three and eff six after ee four and ee five."
+    },
+    {
+      "id": "counter-intro-dutch",
+      "group": "Opening introductions",
+      "text": "Let’s counter the Dutch Defense. Try the Staunton Gambit.",
+      "pose": "thoughtful"
+    },
+    {
+      "id": "quiz-dutch-2",
+      "group": "Opening recognition",
+      "text": "That’s the Dutch Defense. Look for Black’s f-pawn two squares forward against d4.",
+      "pose": "thoughtful",
+      "spoken": "That’s the Dutch Defense. Look for Black’s eff pawn two squares forward against dee four."
+    },
+    {
+      "id": "quiz-dutch-3",
+      "group": "Opening recognition",
+      "text": "That’s the Dutch Defense. The pawn on f5 claims e4 before Black develops a piece.",
+      "pose": "thoughtful",
+      "spoken": "That’s the Dutch Defense. The pawn on eff five claims ee four before Black develops a piece."
+    },
+    {
+      "id": "counter-strategy-italian",
+      "group": "Counter plans",
+      "pose": "thoughtful",
+      "text": "When their bishop comes to c4 and eyes f7, a knight on f6 attacks e4. You develop a piece with a threat of your own.",
+      "spoken": "When their bishop comes to see four and eyes eff seven, a knight on eff six attacks ee four. You develop a piece with a threat of your own."
+    },
+    {
+      "id": "counter-strategy-london",
+      "group": "Counter plans",
+      "pose": "thoughtful",
+      "text": "When their bishop is outside the pawn chain and e3 supports d4, c5 attacks the base of that center. A pawn trade there can open the c-file.",
+      "spoken": "When their bishop is outside the pawn chain and ee three supports dee four, see five attacks the base of that center. A pawn trade there can open the see file."
+    },
+    {
+      "id": "counter-strategy-caro",
+      "group": "Counter plans",
+      "pose": "thoughtful",
+      "text": "When Black backs up d5 with c6 and attacks your e4 pawn, advancing to e5 gains space and takes f6 away from their knight.",
+      "spoken": "When Black backs up dee five with see six and attacks your ee four pawn, advancing to ee five gains space and takes eff six away from their knight."
+    },
+    {
+      "id": "counter-strategy-sicilian",
+      "group": "Counter plans",
+      "pose": "thoughtful",
+      "text": "When Black answers e4 with c5, c3 prepares d4. If the pawns trade on d4, your c-pawn can recapture and keep two pawns in the center.",
+      "spoken": "When Black answers ee four with see five, see three prepares dee four. If the pawns trade on dee four, your see pawn can recapture and keep two pawns in the center."
+    },
+    {
+      "id": "counter-strategy-fried-liver",
+      "group": "Counter plans",
+      "pose": "thoughtful",
+      "text": "When their knight threatens f7 and their pawn takes on d5, Na5 attacks the bishop on c4. That pulls one attacker away from f7.",
+      "spoken": "When their knight threatens eff seven and their pawn takes on dee five, knight to ay five attacks the bishop on see four. That pulls one attacker away from eff seven."
+    },
+    {
+      "id": "counter-strategy-colle",
+      "group": "Counter plans",
+      "pose": "thoughtful",
+      "text": "When White builds the d4 and e3 pawn chain and aims a bishop at h7, c5 challenges d4 before their kingside attack gets going.",
+      "spoken": "When White builds the dee four and ee three pawn chain and aims a bishop at aitch seven, see five challenges dee four before their kingside attack gets going."
+    },
+    {
+      "id": "opening-strategy-colle",
+      "group": "Opening strengths",
+      "pose": "thoughtful",
+      "text": "From d3 your bishop points at h7. That gives you a kingside target while your d4 and e3 pawns hold the center.",
+      "spoken": "From dee three your bishop points at aitch seven. That gives you a kingside target while your dee four and ee three pawns hold the center."
+    },
+    {
+      "id": "counter-strategy-scotch",
+      "group": "Counter plans",
+      "pose": "thoughtful",
+      "text": "When their knight recaptures on d4, Bc5 develops your bishop with an attack on that knight. The bishop also looks down the diagonal toward f2.",
+      "spoken": "When their knight recaptures on dee four, bishop to see five develops your bishop with an attack on that knight. The bishop also looks down the diagonal toward eff two."
+    },
+    {
+      "id": "counter-strategy-queens-gambit",
+      "group": "Counter plans",
+      "pose": "thoughtful",
+      "text": "When White offers the c-pawn against d5, e6 supports your d-pawn. If White exchanges on d5, you can recapture and keep a pawn in the center.",
+      "spoken": "When White offers the see pawn against dee five, ee six supports your dee pawn. If White exchanges on dee five, you can recapture and keep a pawn in the center."
+    },
+    {
+      "id": "counter-strategy-ruy-lopez",
+      "group": "Counter plans",
+      "pose": "thoughtful",
+      "text": "When the bishop on b5 attacks your c6 knight, a6 makes the bishop choose. A retreat gains you space, and a trade gives you the bishop pair.",
+      "spoken": "When the bishop on bee five attacks your see six knight, ay six makes the bishop choose. A retreat gains you space, and a trade gives you the bishop pair."
+    },
+    {
+      "id": "counter-strategy-english",
+      "group": "Counter plans",
+      "pose": "thoughtful",
+      "text": "When White starts with c4 to control d5, c5 gives you matching control of d4. That makes it harder for White to build a big pawn center.",
+      "spoken": "When White starts with see four to control dee five, see five gives you matching control of dee four. That makes it harder for White to build a big pawn center."
+    },
+    {
+      "id": "counter-strategy-vienna",
+      "group": "Counter plans",
+      "pose": "thoughtful",
+      "text": "When White defends e4 with the knight on c3, Nf6 puts pressure on e4 and clears a square for castling.",
+      "spoken": "When White defends ee four with the knight on see three, knight to eff six puts pressure on ee four and clears a square for castling."
+    },
+    {
+      "id": "counter-strategy-french",
+      "group": "Counter plans",
+      "pose": "thoughtful",
+      "text": "When the French d-pawn attacks e4, advancing to e5 keeps the pawn chain intact. It gains kingside space and denies the knight its usual f6 square.",
+      "spoken": "When the French dee pawn attacks ee four, advancing to ee five keeps the pawn chain intact. It gains kingside space and denies the knight its usual eff six square."
+    },
+    {
+      "id": "opening-strategy-french",
+      "group": "Opening strengths",
+      "pose": "thoughtful",
+      "text": "Your e6 pawn backs up d5. That lets your d-pawn challenge e4 with a pawn ready to recapture.",
+      "spoken": "Your ee six pawn backs up dee five. That lets your dee pawn challenge ee four with a pawn ready to recapture."
+    },
+    {
+      "id": "counter-strategy-scandinavian",
+      "group": "Counter plans",
+      "pose": "thoughtful",
+      "text": "When the black queen recaptures on d5, Nc3 develops a knight and attacks the queen at the same time. Her retreat gives you time to build your center.",
+      "spoken": "When the black queen recaptures on dee five, knight to see three develops a knight and attacks the queen at the same time. Her retreat gives you time to build your center."
+    },
+    {
+      "id": "opening-strategy-scandinavian",
+      "group": "Opening strengths",
+      "pose": "thoughtful",
+      "text": "Your d-pawn challenges e4 on the first move. White has to decide what to do with the center right away.",
+      "spoken": "Your dee pawn challenges ee four on the first move. White has to decide what to do with the center right away."
+    },
+    {
+      "id": "counter-strategy-kings-indian",
+      "group": "Counter plans",
+      "pose": "thoughtful",
+      "text": "When Black has castled behind the g7 bishop and you have pawns on d4 and e4, Be2 clears the way to castle before Black challenges your center.",
+      "spoken": "When Black has castled behind the gee seven bishop and you have pawns on dee four and ee four, bishop to ee two clears the way to castle before Black challenges your center."
+    },
+    {
+      "id": "counter-strategy-slav",
+      "group": "Counter plans",
+      "pose": "thoughtful",
+      "text": "When Black supports d5 with c6, exchanging on d5 draws the c-pawn onto the d-file. The central tension is gone and your c-file opens for a rook.",
+      "spoken": "When Black supports dee five with see six, exchanging on dee five draws the see pawn onto the dee file. The central tension is gone and your see file opens for a rook."
+    },
+    {
+      "id": "counter-strategy-pirc",
+      "group": "Counter plans",
+      "pose": "thoughtful",
+      "text": "When Black prepares a bishop on g7 and leaves your d4 and e4 pawns in place, f4 builds a three-pawn center and gives you more control of e5.",
+      "spoken": "When Black prepares a bishop on gee seven and leaves your dee four and ee four pawns in place, eff four builds a three-pawn center and gives you more control of ee five."
+    },
+    {
+      "id": "counter-strategy-kings-gambit",
+      "group": "Counter plans",
+      "pose": "thoughtful",
+      "text": "When White offers the f-pawn beside e4, taking on f4 wins a pawn and opens the diagonal toward their king. White gets time to develop in return.",
+      "spoken": "When White offers the eff pawn beside ee four, taking on eff four wins a pawn and opens the diagonal toward their king. White gets time to develop in return."
+    },
+    {
+      "id": "opening-strategy-kings-gambit",
+      "group": "Opening strengths",
+      "pose": "thoughtful",
+      "text": "Your f-pawn offers Black a choice. Taking it draws the e5 pawn away from the center and gives your rook a target on the f-file.",
+      "spoken": "Your eff pawn offers Black a choice. Taking it draws the ee five pawn away from the center and gives your rook a target on the eff file."
+    },
+    {
+      "id": "counter-strategy-catalan",
+      "group": "Counter plans",
+      "pose": "thoughtful",
+      "text": "When White aims the g2 bishop down the long diagonal, taking on c4 wins a pawn. White may spend time getting it back, but your d-pawn has also cleared their bishop’s path.",
+      "spoken": "When White aims the gee two bishop down the long diagonal, taking on see four wins a pawn. White may spend time getting it back, but your dee pawn has also cleared their bishop’s path."
+    },
+    {
+      "id": "counter-strategy-petrov",
+      "group": "Counter plans",
+      "pose": "thoughtful",
+      "text": "Once both e-pawns have been captured and the black knight sits on e4, d4 claims central space and opens the diagonal for your c1 bishop.",
+      "spoken": "Once both e-pawns have been captured and the black knight sits on ee four, dee four claims central space and opens the diagonal for your see one bishop."
+    },
+    {
+      "id": "opening-strategy-petrov",
+      "group": "Opening strengths",
+      "pose": "thoughtful",
+      "text": "Your knight on f6 attacks e4. Both sides now have an e-pawn under attack.",
+      "spoken": "Your knight on eff six attacks ee four. Both sides now have an ee pawn under attack."
+    },
+    {
+      "id": "counter-strategy-dutch",
+      "group": "Counter plans",
+      "pose": "thoughtful",
+      "text": "When Black plays f5 against d4, e4 offers a pawn to draw the f-pawn away. If Black takes, your knight can develop with an attack on the pawn.",
+      "spoken": "When Black plays eff five against dee four, ee four offers a pawn to draw the eff pawn away. If Black takes, your knight can develop with an attack on the pawn."
+    },
+    {
+      "id": "invite-guided-opening",
+      "group": "Opening introductions",
+      "pose": "calm",
+      "text": "Want to learn an opening with me? I’ll guide you through the moves."
+    },
+    {
+      "id": "invite-opening-recall",
+      "group": "Opening introductions",
+      "pose": "calm",
+      "text": "Ready to try your last opening from memory?"
+    },
+    {
+      "id": "intro-queens-gambit-declined",
+      "group": "Opening introductions",
+      "pose": "thoughtful",
+      "text": "Let’s play the Queen’s Gambit Declined."
+    },
+    {
+      "id": "playing-queens-gambit-declined",
+      "group": "Opening announcements",
+      "pose": "thoughtful",
+      "text": "You played the Queen’s Gambit Declined."
+    },
+    {
+      "id": "facing-queens-gambit-declined",
+      "group": "Opening announcements",
+      "pose": "thoughtful",
+      "text": "They’re playing the Queen’s Gambit Declined."
+    },
+    {
+      "id": "counter-intro-queens-gambit-declined",
+      "group": "Opening introductions",
+      "pose": "thoughtful",
+      "text": "Let’s counter the Queen’s Gambit Declined. Try the Exchange Variation."
+    },
+    {
+      "id": "recognize-queens-gambit-declined",
+      "group": "Opening recognition",
+      "pose": "thoughtful",
+      "text": "That’s the Queen’s Gambit Declined. White offers the c-pawn and Black backs up d5 with e6.",
+      "spoken": "That’s the Queen’s Gambit Declined. White offers the c-pawn and Black backs up dee five with ee six."
+    },
+    {
+      "id": "quiz-queens-gambit-declined-2",
+      "group": "Opening recognition",
+      "pose": "thoughtful",
+      "text": "That’s the Queen’s Gambit Declined. Look for Black’s pawns on e6 and d5 facing White’s pawns on c4 and d4.",
+      "spoken": "That’s the Queen’s Gambit Declined. Look for Black’s pawns on ee six and dee five facing White’s pawns on see four and dee four."
+    },
+    {
+      "id": "quiz-queens-gambit-declined-3",
+      "group": "Opening recognition",
+      "pose": "thoughtful",
+      "text": "That’s the Queen’s Gambit Declined. Black leaves the pawn on c4 and opens a diagonal for the f8 bishop.",
+      "spoken": "That’s the Queen’s Gambit Declined. Black leaves the pawn on see four and opens a diagonal for the eff eight bishop."
+    },
+    {
+      "id": "strength-queens-gambit-declined",
+      "group": "Opening strengths",
+      "pose": "thoughtful",
+      "text": "Your e6 pawn guards d5, so you can meet a pawn exchange there by recapturing toward the center.",
+      "spoken": "Your ee six pawn guards dee five, so you can meet a pawn exchange there by recapturing toward the center."
+    },
+    {
+      "id": "opening-tip-queens-gambit-declined-2",
+      "group": "Opening strengths",
+      "pose": "thoughtful",
+      "text": "Moving your e-pawn clears a diagonal for the bishop on f8.",
+      "spoken": "Moving your e-pawn clears a diagonal for the bishop on eff eight."
+    },
+    {
+      "id": "reminder-queens-gambit-declined-1",
+      "group": "Guided reminders",
+      "pose": "thoughtful",
+      "text": "Your light-squared bishop still needs a way out from behind the e6 pawn.",
+      "spoken": "Your light-squared bishop still needs a way out from behind the ee six pawn."
+    },
+    {
+      "id": "counter-reminder-queens-gambit-declined",
+      "group": "Guided reminders",
+      "pose": "thoughtful",
+      "text": "Use the half-open c-file to put pressure on the queenside."
+    },
+    {
+      "id": "counter-strategy-queens-gambit-declined",
+      "group": "Counter plans",
+      "pose": "thoughtful",
+      "text": "When e6 supports d5, exchanging on d5 draws the e-pawn onto the d-file. After that recapture, the half-open c-file gives your rooks a route to pressure c7.",
+      "spoken": "When ee six supports dee five, exchanging on dee five draws the e-pawn onto the d-file. After that recapture, the half-open c-file gives your rooks a route to pressure see seven."
+    },
+    {
+      "id": "plan-queens-gambit-declined",
+      "group": "Opening plans",
+      "pose": "thoughtful",
+      "text": "Hold d5 with the e-pawn and develop the kingside pieces behind it.",
+      "spoken": "Hold dee five with the e-pawn and develop the kingside pieces behind it."
+    }
+  ]
+}
