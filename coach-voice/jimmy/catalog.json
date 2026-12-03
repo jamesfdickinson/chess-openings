@@ -5535,6 +5535,265 @@
       "group": "Auto",
       "pose": "calm",
       "text": "Bonus: a trap in the London."
+    },
+    {
+      "id": "auto-nd4-it-hits-the-b1434a",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Nd4! It hits the queen, and Qh2 is mate."
+    },
+    {
+      "id": "auto-take-the-gambit-pawn-9bf3c4",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Take the gambit pawn."
+    },
+    {
+      "id": "auto-your-queen-eyes-the-8a6500",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Your queen eyes the diagonal down to h2.",
+      "spoken": "Your queen eyes the diagonal down to aitch two."
+    },
+    {
+      "id": "auto-aim-the-knight-at-877ad7",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Aim the knight at h2 too.",
+      "spoken": "Aim the knight at aitch two too."
+    },
+    {
+      "id": "auto-hit-the-queen-if-be5488",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Hit the queen. If Nxd4, Qh2 is mate."
+    },
+    {
+      "id": "auto-checkmate-the-knight-on-e44da7",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Checkmate! The knight on g4 guards h2.",
+      "spoken": "Checkmate! The knight on gee four guards aitch two."
+    },
+    {
+      "id": "auto-bonus-a-trap-in-434027",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Bonus: a trap in the Sicilian."
+    },
+    {
+      "id": "auto-don-t-take-the-1ffb30",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Don’t take the bishop: Qxa8 wins the rook. Play Rb8."
+    },
+    {
+      "id": "auto-retake-now-the-b5-5908a7",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Retake. Now the b5 bishop is attacked.",
+      "spoken": "Retake. Now the bee five bishop is attacked."
+    },
+    {
+      "id": "auto-save-the-rook-first-7b818d",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Save the rook first. The bishop on b5 is still attacked.",
+      "spoken": "Save the rook first. The bishop on bee five is still attacked."
+    },
+    {
+      "id": "auto-bonus-a-trap-in-4f01a9",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Bonus: a trap in the Fried Liver."
+    },
+    {
+      "id": "auto-qxd4-walks-into-noah-cfd7e8",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Qxd4 walks into Noah’s Ark. Play c5, then c4.",
+      "spoken": "Qxd4 walks into Noah’s Ark. Play see five, then see four."
+    },
+    {
+      "id": "auto-kick-the-bishop-back-9a5e7e",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Kick the bishop back to b3.",
+      "spoken": "Kick the bishop back to bee three."
+    },
+    {
+      "id": "auto-trade-on-d4-this-4eb2f7",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Trade on d4. This sets the trap.",
+      "spoken": "Trade on dee four. This sets the trap."
+    },
+    {
+      "id": "auto-hit-the-queen-with-81cd2f",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Hit the queen with the c-pawn.",
+      "spoken": "Hit the queen with the see pawn."
+    },
+    {
+      "id": "auto-chase-the-queen-again-aaa1d2",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Chase the queen again."
+    },
+    {
+      "id": "auto-block-and-keep-hitting-3538be",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Block, and keep hitting the queen."
+    },
+    {
+      "id": "auto-c4-traps-the-bishop-237bba",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "c4 traps the bishop on b3. It has no way out.",
+      "spoken": "see four traps the bishop on bee three. It has no way out."
+    },
+    {
+      "id": "auto-bonus-a-trap-in-80e034",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Bonus: a trap in the Ruy López."
+    },
+    {
+      "id": "auto-qxf7-is-mate-82f0df",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Qxf7 is mate!"
+    },
+    {
+      "id": "auto-threat-qxf7-mate-black-1ba1df",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Threat: Qxf7 mate. Black must guard f7.",
+      "spoken": "Threat: Qxf7 mate. Black must guard eff seven."
+    },
+    {
+      "id": "auto-checkmate-the-bishop-on-a9b600",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Checkmate! The bishop on c4 guards f7.",
+      "spoken": "Checkmate! The bishop on see four guards eff seven."
+    },
+    {
+      "id": "auto-bonus-a-trap-in-26edcf",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Bonus: a trap in the Vienna."
+    },
+    {
+      "id": "auto-not-nxd4-bb5-uncovers-f10d50",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Not Nxd4: Bb5+ uncovers your queen. Play Bd7."
+    },
+    {
+      "id": "auto-trade-pawns-first-6c3075",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Trade pawns first."
+    },
+    {
+      "id": "auto-bd7-stops-bb5-now-9ec25e",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Bd7 stops Bb5+. Now d4 is a real target.",
+      "spoken": "Bd7 stops Bb5+. Now dee four is a real target."
+    },
+    {
+      "id": "auto-bonus-a-trap-in-2fac53",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Bonus: a trap in the French."
+    },
+    {
+      "id": "auto-holding-the-pawn-with-ab3ce2",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Holding the pawn with b5 fails. Play a4.",
+      "spoken": "Holding the pawn with bee five fails. Play ay four."
+    },
+    {
+      "id": "auto-hit-the-b5-pawn-64f1ce",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Hit the b5 pawn.",
+      "spoken": "Hit the bee five pawn."
+    },
+    {
+      "id": "auto-take-after-cxb5-the-f751a0",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Take. After cxb5 the long diagonal opens."
+    },
+    {
+      "id": "auto-qf3-hits-the-rook-cde9d1",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Qf3 hits the rook on a8. Black loses material.",
+      "spoken": "Qf3 hits the rook on ay eight. Black loses material."
+    },
+    {
+      "id": "auto-bonus-a-trap-in-e9a1ed",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Bonus: a trap in the Queen’s Gambit."
+    },
+    {
+      "id": "auto-qxh5-if-the-rook-f3b109",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Qxh5+! If the rook takes, Bg6 is mate."
+    },
+    {
+      "id": "auto-develop-and-hit-the-33c6bc",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Develop and hit the e7 pawn.",
+      "spoken": "Develop and hit the ee seven pawn."
+    },
+    {
+      "id": "auto-keep-the-bishop-on-8b267f",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Keep the bishop on its diagonal."
+    },
+    {
+      "id": "auto-hit-the-f4-pawn-6ee4b2",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Hit the f4 pawn.",
+      "spoken": "Hit the eff four pawn."
+    },
+    {
+      "id": "auto-aim-at-g6-and-b8ccd8",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Aim at g6 and the open king.",
+      "spoken": "Aim at gee six and the open king."
+    },
+    {
+      "id": "auto-give-the-queen-if-80e5e7",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Give the queen. If Rxh5, Bg6 is mate."
+    },
+    {
+      "id": "auto-checkmate-the-king-is-71a334",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Checkmate! The king is boxed in by its own pawns."
+    },
+    {
+      "id": "auto-bonus-a-trap-in-87415a",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Bonus: a trap in the Dutch."
     }
   ]
 }
