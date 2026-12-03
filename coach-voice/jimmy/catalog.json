@@ -4773,6 +4773,768 @@
       "group": "Auto",
       "pose": "calm",
       "text": "Classical Variation vs the King’s Indian,"
+    },
+    {
+      "id": "auto-if-black-takes-on-7b1a3a",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "If Black takes on d4, retake with the c-pawn, then castle.",
+      "spoken": "If Black takes on dee four, retake with the see pawn, then castle."
+    },
+    {
+      "id": "auto-play-c3-and-re1-994b3b",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Play c3 and Re1, then aim for d4.",
+      "spoken": "Play see three and Re1, then aim for dee four."
+    },
+    {
+      "id": "auto-you-own-the-center-c9d632",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "You own the center. Castle next, then develop with Nc3."
+    },
+    {
+      "id": "auto-castle-next-and-keep-d63d11",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Castle next, and keep e5 well defended.",
+      "spoken": "Castle next, and keep ee five well defended."
+    },
+    {
+      "id": "auto-expect-bb5-block-with-0cde91",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Expect Bb5+. Block with c6, then develop quickly.",
+      "spoken": "Expect Bb5+. Block with see six, then develop quickly."
+    },
+    {
+      "id": "auto-develop-with-bd3-and-608ff6",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Develop with Bd3 and Nbd2, then castle."
+    },
+    {
+      "id": "auto-next-ngf3-and-bd3-a1506e",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Next Ngf3 and Bd3, then castle. Keep d4 solid.",
+      "spoken": "Next Ngf3 and Bd3, then castle. Keep dee four solid."
+    },
+    {
+      "id": "auto-play-qb3-to-hit-577e27",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Play Qb3 to hit b7, then develop and castle.",
+      "spoken": "Play Qb3 to hit bee seven, then develop and castle."
+    },
+    {
+      "id": "auto-next-e6-then-bd6-d5e224",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Next e6, then Bd6 to challenge the f4 bishop.",
+      "spoken": "Next ee six, then Bd6 to challenge the eff four bishop."
+    },
+    {
+      "id": "auto-your-queen-hits-b2-4f65ee",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Your queen hits b2. Develop with e6 and keep the pressure.",
+      "spoken": "Your queen hits bee two. Develop with ee six and keep the pressure."
+    },
+    {
+      "id": "auto-next-c5-to-hit-029d83",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Next c5 to hit d4, then Nc6 and Qb6.",
+      "spoken": "Next see five to hit dee four, then Nc6 and Qb6."
+    },
+    {
+      "id": "auto-develop-with-nf6-and-4df53c",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Develop with Nf6 and Bg4, then castle."
+    },
+    {
+      "id": "auto-expect-ng3-drop-the-140433",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Expect Ng3. Drop the bishop to g6, then develop.",
+      "spoken": "Expect Ng3. Drop the bishop to gee six, then develop."
+    },
+    {
+      "id": "auto-castle-then-c3-to-51dbd3",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Castle, then c3 to keep d4 strong.",
+      "spoken": "Castle, then see three to keep dee four strong."
+    },
+    {
+      "id": "auto-develop-fast-and-keep-4ec1d2",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Develop fast and keep the e5 pawn safe.",
+      "spoken": "Develop fast and keep the ee five pawn safe."
+    },
+    {
+      "id": "auto-expect-nc3-then-develop-571d37",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Expect Nc3. Then develop and castle. The c-file is yours.",
+      "spoken": "Expect Nc3. Then develop and castle. The see file is yours."
+    },
+    {
+      "id": "auto-when-white-retakes-on-a6e4b1",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "When White retakes on d4, hit e5 with d6 or Nc6.",
+      "spoken": "When White retakes on dee four, hit ee five with dee six or Nc6."
+    },
+    {
+      "id": "auto-next-d6-and-e6-8bc7df",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Next d6 and e6, then Nge7 and castle.",
+      "spoken": "Next dee six and ee six, then Nge7 and castle."
+    },
+    {
+      "id": "auto-if-black-takes-on-707f26",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "If Black takes on d4, retake with the c-pawn and develop.",
+      "spoken": "If Black takes on dee four, retake with the see pawn and develop."
+    },
+    {
+      "id": "auto-develop-with-nf3-and-3b5b90",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Develop with Nf3 and Be3, then castle."
+    },
+    {
+      "id": "auto-pile-up-on-the-a108a1",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Pile up on the pinned d5 knight, then open lines with d4.",
+      "spoken": "Pile up on the pinned dee five knight, then open lines with dee four."
+    },
+    {
+      "id": "auto-you-re-a-pawn-c9c555",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "You’re a pawn up. Castle soon and expect e4 to chase your knight.",
+      "spoken": "You’re a pawn up. Castle soon and expect ee four to chase your knight."
+    },
+    {
+      "id": "auto-you-re-ahead-in-d1e9f1",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "You’re ahead in development. Use h6 and e4 to chase the g5 knight.",
+      "spoken": "You’re ahead in development. Use aitch six and ee four to chase the gee five knight."
+    },
+    {
+      "id": "auto-material-is-even-develop-258ea1",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Material is even. Develop, castle, and watch f7.",
+      "spoken": "Material is even. Develop, castle, and watch eff seven."
+    },
+    {
+      "id": "auto-next-nbd2-then-aim-f71360",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Next Nbd2, then aim for e4 or Ne5.",
+      "spoken": "Next Nbd2, then aim for ee four or Ne5."
+    },
+    {
+      "id": "auto-next-nbd2-and-ne5-94f05a",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Next Nbd2 and Ne5. Then think about f4.",
+      "spoken": "Next Nbd2 and Ne5. Then think about eff four."
+    },
+    {
+      "id": "auto-castle-next-then-play-50e3b8",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Castle next, then play b6 and Bb7.",
+      "spoken": "Castle next, then play bee six and Bb7."
+    },
+    {
+      "id": "auto-castle-then-play-b6-9b1955",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Castle, then play b6 and Bb7 to fight for e4.",
+      "spoken": "Castle, then play bee six and Bb7 to fight for ee four."
+    },
+    {
+      "id": "auto-develop-with-bc4-or-1f2903",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Develop with Bc4 or Be2, then castle."
+    },
+    {
+      "id": "auto-after-the-knight-moves-28025b",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "After the knight moves, Qe2 and c4 keep the pressure.",
+      "spoken": "After the knight moves, Qe2 and see four keep the pressure."
+    },
+    {
+      "id": "auto-castle-next-then-look-b360be",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Castle next. Then look for d5 to open the center.",
+      "spoken": "Castle next. Then look for dee five to open the center."
+    },
+    {
+      "id": "auto-develop-with-be6-and-da0659",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Develop with Be6 and Ne7, then castle."
+    },
+    {
+      "id": "auto-next-e3-and-nf3-461894",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Next e3 and Nf3, then Bd3 and castle.",
+      "spoken": "Next ee three and Nf3, then Bd3 and castle."
+    },
+    {
+      "id": "auto-castle-then-aim-for-4fd414",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Castle, then aim for e4 to open the center.",
+      "spoken": "Castle, then aim for ee four to open the center."
+    },
+    {
+      "id": "auto-next-e3-then-bd3-8d305e",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Next e3, then Bd3 and castle.",
+      "spoken": "Next ee three, then Bd3 and castle."
+    },
+    {
+      "id": "auto-castle-next-then-nbd7-3e2f8f",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Castle next, then Nbd7 and c6 for a solid center.",
+      "spoken": "Castle next, then Nbd7 and see six for a solid center."
+    },
+    {
+      "id": "auto-next-be7-and-castle-c53822",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Next Be7 and castle, then Nbd7 and Re8."
+    },
+    {
+      "id": "auto-next-bd3-and-qc2-687802",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Next Bd3 and Qc2, then castle."
+    },
+    {
+      "id": "auto-next-e3-and-bd3-2a860c",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Next e3 and Bd3, then castle. Later push b4 and b5.",
+      "spoken": "Next ee three and Bd3, then castle. Later push bee four and bee five."
+    },
+    {
+      "id": "auto-expect-b5-drop-the-90baa2",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Expect b5. Drop the bishop to b3, then c3 and d4.",
+      "spoken": "Expect bee five. Drop the bishop to bee three, then see three and dee four."
+    },
+    {
+      "id": "auto-castle-next-then-build-1e2e3a",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Castle next, then build up for d4.",
+      "spoken": "Castle next, then build up for dee four."
+    },
+    {
+      "id": "auto-castle-next-keep-pressure-042143",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Castle next. Keep pressure on e5 with Re1.",
+      "spoken": "Castle next. Keep pressure on ee five with Re1."
+    },
+    {
+      "id": "auto-next-b5-and-d6-3ed7c4",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Next b5 and d6, then castle.",
+      "spoken": "Next bee five and dee six, then castle."
+    },
+    {
+      "id": "auto-your-bishops-are-strong-625dd3",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Your bishops are strong. Develop with Be6 and Bd6, then castle."
+    },
+    {
+      "id": "auto-next-nf3-and-castle-741021",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Next Nf3 and castle, then a3 and b4.",
+      "spoken": "Next Nf3 and castle, then ay three and bee four."
+    },
+    {
+      "id": "auto-after-nxd5-finish-with-3b1cae",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "After Nxd5, finish with Bg2, Nf3 and castle."
+    },
+    {
+      "id": "auto-this-is-now-a-8f234e",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "This is now a Queen’s Gambit."
+    },
+    {
+      "id": "auto-next-bg5-then-e3-ed3150",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Next Bg5, then e3.",
+      "spoken": "Next Bg5, then ee three."
+    },
+    {
+      "id": "auto-next-e6-and-nge7-c2450a",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Next e6 and Nge7, then castle.",
+      "spoken": "Next ee six and Nge7, then castle."
+    },
+    {
+      "id": "auto-next-g6-or-e6-70fea2",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Next g6 or e6, then castle. Watch out for Nb5.",
+      "spoken": "Next gee six or ee six, then castle. Watch out for Nb5."
+    },
+    {
+      "id": "auto-black-must-guard-f7-38e2e3",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Black must guard f7. Keep pressing with Bb3 and Nb5.",
+      "spoken": "Black must guard eff seven. Keep pressing with Bb3 and Nb5."
+    },
+    {
+      "id": "auto-next-f4-or-nf3-18fb5e",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Next f4 or Nf3, then castle.",
+      "spoken": "Next eff four or Nf3, then castle."
+    },
+    {
+      "id": "auto-develop-fast-with-be7-9bdb86",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Develop fast with Be7 and castle. Your e4 knight is strong.",
+      "spoken": "Develop fast with Be7 and castle. Your ee four knight is strong."
+    },
+    {
+      "id": "auto-next-nc6-then-g6-1a7836",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Next Nc6, then g6 to kick the queen.",
+      "spoken": "Next Nc6, then gee six to kick the queen."
+    },
+    {
+      "id": "auto-next-qb6-to-pile-b4c425",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Next Qb6 to pile on d4, then Bd7.",
+      "spoken": "Next Qb6 to pile on dee four, then Bd7."
+    },
+    {
+      "id": "auto-next-ne7-and-castle-9be025",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Next Ne7 and castle. Mirror White’s setup."
+    },
+    {
+      "id": "auto-next-c5-to-hit-c0d613",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Next c5 to hit d4, then Nc6.",
+      "spoken": "Next see five to hit dee four, then Nc6."
+    },
+    {
+      "id": "auto-next-b4-to-gain-a2461a",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Next b4 to gain space, then Bd3 and castle.",
+      "spoken": "Next bee four to gain space, then Bd3 and castle."
+    },
+    {
+      "id": "auto-castle-next-and-keep-6cce9c",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Castle next, and keep d4 protected.",
+      "spoken": "Castle next, and keep dee four protected."
+    },
+    {
+      "id": "auto-next-bf5-then-c6-756400",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Next Bf5, then c6 and e6.",
+      "spoken": "Next Bf5, then see six and ee six."
+    },
+    {
+      "id": "auto-castle-long-next-to-8cb80e",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Castle long next to pile on d4.",
+      "spoken": "Castle long next to pile on dee four."
+    },
+    {
+      "id": "auto-next-bc4-and-bd2-a15f79",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Next Bc4 and Bd2, then castle."
+    },
+    {
+      "id": "auto-next-bc4-and-castle-47e399",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Next Bc4 and castle. You’re ahead in space."
+    },
+    {
+      "id": "auto-next-bc4-or-be2-8f2a0d",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Next Bc4 or Be2, then castle. Watch for Nb5."
+    },
+    {
+      "id": "auto-if-white-plays-d5-cb14c3",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "If White plays d5, prepare f5 with Ne8 or Nfd7.",
+      "spoken": "If White plays dee five, prepare eff five with Ne8 or Nfd7."
+    },
+    {
+      "id": "auto-if-white-plays-d5-856dcb",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "If White plays d5, play e6 to open lines.",
+      "spoken": "If White plays dee five, play ee six to open lines."
+    },
+    {
+      "id": "auto-if-white-plays-d5-fa234c",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "If White plays d5, play e6 and open the center.",
+      "spoken": "If White plays dee five, play ee six and open the center."
+    },
+    {
+      "id": "auto-the-knight-must-move-61bcbe",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "The knight must move. Then attack on the queenside with c5.",
+      "spoken": "The knight must move. Then attack on the queenside with see five."
+    },
+    {
+      "id": "auto-next-re1-then-decide-44c891",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Next Re1, then decide on the d5 tension.",
+      "spoken": "Next Re1, then decide on the dee five tension."
+    },
+    {
+      "id": "auto-next-bf5-and-e6-d5df8b",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Next Bf5 and e6, then castle.",
+      "spoken": "Next Bf5 and ee six, then castle."
+    },
+    {
+      "id": "auto-next-e6-and-bb4-025080",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Next e6 and Bb4, then castle.",
+      "spoken": "Next ee six and Bb4, then castle."
+    },
+    {
+      "id": "auto-next-nbd7-and-bd6-dc4bba",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Next Nbd7 and Bd6, then castle."
+    },
+    {
+      "id": "auto-next-nf3-and-bd3-e5c324",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Next Nf3 and Bd3, then castle and aim for Rc1."
+    },
+    {
+      "id": "auto-next-qb3-to-hit-45729a",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Next Qb3 to hit b7, then Nf3 and castle.",
+      "spoken": "Next Qb3 to hit bee seven, then Nf3 and castle."
+    },
+    {
+      "id": "auto-next-bd6-or-be7-cc84fd",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Next Bd6 or Be7, then castle."
+    },
+    {
+      "id": "auto-next-nd7-or-nc6-3639f3",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Next Nd7 or Nc6 to challenge e5, then castle.",
+      "spoken": "Next Nd7 or Nc6 to challenge ee five, then castle."
+    },
+    {
+      "id": "auto-castle-next-then-d6-10aa91",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Castle next, then d6. Mirror White’s setup.",
+      "spoken": "Castle next, then dee six. Mirror White’s setup."
+    },
+    {
+      "id": "auto-next-o-o-and-8e6fb4",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Next O-O and c4 to hit the center.",
+      "spoken": "Next O-O and see four to hit the center."
+    },
+    {
+      "id": "auto-castle-next-then-re1-366776",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Castle next, then Re1 to pressure the e4 knight.",
+      "spoken": "Castle next, then Re1 to pressure the ee four knight."
+    },
+    {
+      "id": "auto-castle-next-then-d6-c663a4",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Castle next, then d6 and aim for e5.",
+      "spoken": "Castle next, then dee six and aim for ee five."
+    },
+    {
+      "id": "auto-next-bf5-and-e6-0bd9d4",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Next Bf5 and e6 to hold the extra pawn.",
+      "spoken": "Next Bf5 and ee six to hold the extra pawn."
+    },
+    {
+      "id": "auto-castle-next-then-d6-53f9e0",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Castle next, then d6 and look for Ne4.",
+      "spoken": "Castle next, then dee six and look for Ne4."
+    },
+    {
+      "id": "auto-next-f3-to-win-b58b1f",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Next f3 to win back the e4 pawn.",
+      "spoken": "Next eff three to win back the ee four pawn."
+    },
+    {
+      "id": "auto-after-g6-qxd5-wins-b3ff2b",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "After g6, Qxd5 wins back the pawn.",
+      "spoken": "After gee six, Qxd5 wins back the pawn."
+    },
+    {
+      "id": "auto-don-t-take-e5-c7498a",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Don’t take e5. Qg5 hits g2. Trade knights instead.",
+      "spoken": "Don’t take ee five. Qg5 hits gee two. Trade knights instead."
+    },
+    {
+      "id": "auto-trade-the-knight-nxe5-e53025",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Trade the knight. Nxe5 looks free, but Qg5 wins."
+    },
+    {
+      "id": "auto-castle-black-s-early-999802",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Castle. Black’s early knight jump gained nothing."
+    },
+    {
+      "id": "auto-bonus-a-trap-in-76682a",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Bonus: a trap in the Italian."
+    },
+    {
+      "id": "auto-watch-f7-block-the-21e524",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Watch f7! Block the queen with g6.",
+      "spoken": "Watch eff seven! Block the queen with gee six."
+    },
+    {
+      "id": "auto-develop-and-defend-e5-28a7fd",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Develop and defend e5.",
+      "spoken": "Develop and defend ee five."
+    },
+    {
+      "id": "auto-block-the-queen-nf6-35e5b3",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Block the queen. Nf6 now would allow Qxf7 mate."
+    },
+    {
+      "id": "auto-shield-f7-for-good-f5885a",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Shield f7 for good. Now the early queen gets chased.",
+      "spoken": "Shield eff seven for good. Now the early queen gets chased."
+    },
+    {
+      "id": "auto-careful-ngf6-allows-nd6-752c81",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Careful: Ngf6 allows Nd6 mate. Play Ndf6."
+    },
+    {
+      "id": "auto-prepare-a-knight-on-42b9e5",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Prepare a knight on f6 to challenge e4.",
+      "spoken": "Prepare a knight on eff six to challenge ee four."
+    },
+    {
+      "id": "auto-use-the-d7-knight-b154b3",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Use the d7 knight. After Ngf6, Nd6 would be mate.",
+      "spoken": "Use the dee seven knight. After Ngf6, Nd6 would be mate."
+    },
+    {
+      "id": "auto-bonus-a-trap-in-a8899c",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Bonus: a trap in the Caro-Kann."
+    },
+    {
+      "id": "auto-that-knight-grab-is-055159",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "That knight grab is a trap. Take it: Nxd5!"
+    },
+    {
+      "id": "auto-nbd7-looks-like-it-a976c3",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Nbd7 looks like it drops d5. It sets a trap.",
+      "spoken": "Nbd7 looks like it drops dee five. It sets a trap."
+    },
+    {
+      "id": "auto-retake-now-d5-looks-ecea69",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Retake. Now d5 looks loose.",
+      "spoken": "Retake. Now dee five looks loose."
+    },
+    {
+      "id": "auto-that-s-the-bait-a75317",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "That’s the bait."
+    },
+    {
+      "id": "auto-take-the-knight-your-60ca53",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Take the knight! Your queen hangs, but you hit back."
+    },
+    {
+      "id": "auto-check-first-white-must-765632",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Check first. White must block with the queen."
+    },
+    {
+      "id": "auto-take-the-queen-with-ab4b4b",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Take the queen with check."
+    },
+    {
+      "id": "auto-win-back-your-queen-c2b72a",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Win back your queen. You’re a knight up."
+    },
+    {
+      "id": "auto-bonus-a-trap-in-71ec0b",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Bonus: a trap in the Queen’s Gambit Declined."
+    },
+    {
+      "id": "auto-nc6-is-a-discovered-c9689e",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Nc6+ is a discovered check. It wins the queen."
+    },
+    {
+      "id": "auto-hit-the-e4-knight-ff0c43",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Hit the e4 knight and line up on the black king.",
+      "spoken": "Hit the ee four knight and line up on the black king."
+    },
+    {
+      "id": "auto-discovered-check-your-knight-aeff9a",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Discovered check! Your knight also hits the queen on d8.",
+      "spoken": "Discovered check! Your knight also hits the queen on dee eight."
+    },
+    {
+      "id": "auto-bonus-a-trap-in-8e4030",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Bonus: a trap in the Petrov’s."
+    },
+    {
+      "id": "auto-not-bf4-yet-qb4-6b093d",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Not Bf4 yet: Qb4+ wins b2. Play Nc3.",
+      "spoken": "Not Bf4 yet: Qb4+ wins bee two. Play Nc3."
+    },
+    {
+      "id": "auto-take-the-pawn-black-14c01b",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Take the pawn Black offers."
+    },
+    {
+      "id": "auto-defend-the-pawn-on-49707c",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Defend the pawn on e5.",
+      "spoken": "Defend the pawn on ee five."
+    },
+    {
+      "id": "auto-develop-first-bf4-now-af7faf",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Develop first. Bf4 now walks into Qb4+ and Qxb2."
+    },
+    {
+      "id": "auto-bonus-a-trap-in-1c404c",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Bonus: a trap in the London."
     }
   ]
 }

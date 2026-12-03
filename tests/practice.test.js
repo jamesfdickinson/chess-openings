@@ -195,10 +195,9 @@ test('strict lessons take back an off-line move, show the move after two misses,
   assert.equal(record.lockIn, true);
   assert.equal(record.assisted, true);
   const plies = drill.game.history().length;
-  t.mock.timers.tick(5000);
-  assert.equal(drill.game.history().length, plies, 'Milo waits on a finished line');
-  playOn();
-  assert.equal(drill.playOn, true);
+  t.mock.timers.tick(1000);
+  assert.equal(drill.game.history().length, plies, 'Milo pauses on a finished line');
+  assert.equal(drill.playOn, false, 'the line card stays until you move');
 
   startDrill(lesson, 'opening', { guided: false, strength: 'Intermediate' }, branch.id);
   showMe();

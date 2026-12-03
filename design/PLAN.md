@@ -19,8 +19,9 @@ Agreed 2026-12-02. Prototype: [prototype.html](prototype.html), served by Vite a
 - **Inside an opening:** Jimmy introduces it in one line (when to use it, how many lines), with **Start** / **Read**. Learn line 1 with Jimmy, then play it once **From memory**, and so on for each line. It finishes with a mixed run where Milo picks the line.
 - **Strict lessons, in both Learn and from memory:** a move off the line is taken back with "Not the line. Try again." Accepted move orders still count. After 2 misses, or if you tap **Show me**, Jimmy shows the move, and that run doesn't count as from memory. Milo stays on the line. "Outside the lesson" and "Opponent diverted" results go away.
 - **Learn ends with a quick question** ("Tap the pawn your bishop attacks"), as it does today.
-- **Line complete:** the board stays on screen. The card shows ✓ and the line name, and the opening's dots fill in. Buttons: **Next** (Jimmy's next pick) and **Play on** (keep playing Milo from this position).
-- **Game end** (free game or after **Play on**): the board stays on screen. The result goes in Jimmy's panel, with the openings each side played (each one tappable) and **Next** / **New game**. "No opening identified" goes away.
+- **Line complete:** the board stays on screen. The card shows ✓, the line name, the opening's dots, and Jimmy's one-line plan for what comes next. One button: **From memory** (after learning) or **Next**. No Play on button: Milo replies after a pause, and your next move keeps playing.
+- **Traps (bonus):** a few trap lines per opening, on the opening's page, offered once after finishing that opening, and flagged by Jimmy in free games. They don't count toward the gold ★.
+- **Game end** (free game, or after playing on from a finished line): the board stays on screen. The result goes in Jimmy's panel, with the openings each side played (each one tappable) and **Next** / **New game**. "No opening identified" goes away.
 - **Free game:** names the openings both sides play.
 - **No confirmation dialogs.** Progress saves as you go, and leaving just leaves. The only dialog left is pawn promotion.
 

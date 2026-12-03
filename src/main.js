@@ -17,7 +17,6 @@ import {
   takeBack,
   finishQuestion,
   showMe,
-  playOn,
   markStudyViewed,
   guidedChoices,
   hints,
@@ -213,7 +212,7 @@ function gameBoard(game) {
   const selected = drill?.selected || '';
   const recommendations = drill?.guided ? guidedChoices().slice(0, 1).map((h) => h.step)
     : drill?.showMe ? hints().slice(0, 1).map((h) => h.step) : [];
-  const interactive = Boolean(drill && !drill.done && !drill.gameOver && !lineComplete());
+  const interactive = Boolean(drill && !drill.done && !drill.gameOver);
   const legal = selected && interactive ? game.moves({ square: selected, verbose: true }).map((m) => m.to) : [];
   return boardHtml(game, orientation(), { selected, hints: recommendations, legal, last: drill?.last || quiz?.last || [], interactive });
 }
@@ -291,7 +290,10 @@ function completePanel(d) {
   const extra = '<p class="line-done">' + icon('check', 18) + ' ' + esc(d.branch?.miniName || 'Line complete') + '</p>' +
     (d.branch?.trap ? '' : nearGoal([unit])) + (celebrate ? '<p class="gold-note">★ That’s the ' + esc(d.lesson.name) + ' done, both sides.</p>' : '');
   const first = d.guided ? button('try-it', 'From memory', 'primary', 'knight') : button('next', 'Next', 'primary', 'play');
-  return coachPanel(d.message || planFor(d), first + button('play-on', 'Play on', 'secondary', 'board'), 'approve', extra, true);
+  // After the end question, keep the "Yes!" and show the plan.
+  const plan = planFor(d);
+  const text = d.message && plan ? 'Yes! ' + plan : d.message || plan;
+  return coachPanel(text, first, 'approve', extra, true);
 }
 function endPanel(d) {
   const game = d.game;
@@ -452,7 +454,7 @@ function render(move, boardOnly = false) {
   const portraitSlot = screen.querySelector('.coach-portrait-slot');
   coach.mount(portraitSlot, portraitSlot?.dataset.face);
   if (move && page === 'practice') animateMove(move, orientation());
-  if (page === 'practice' && lineComplete() && !drill.message && spokenPlan !== drill.id) {
+  if (page === 'practice' && lineComplete() && !drill.question && spokenPlan !== drill.id) {
     spokenPlan = drill.id;
     speak(planFor(drill), undefined, true);
   }
@@ -551,7 +553,6 @@ function act(value, event) {
   if (cmd === 'intro-start') return startLesson(intro, branches(intro.lesson, intro.role)[0].id, true);
   if (cmd === 'try-it') return startLesson({ lesson: drill.lesson, role: drill.role }, drill.branch.id, false, true);
   if (cmd === 'retry') return startLesson({ lesson: drill.lesson, role: drill.role }, lesson?.branchId || '', lesson?.guided ?? drill.guided, lesson?.lockIn);
-  if (cmd === 'play-on') return playOn();
   if (cmd === 'show-me') return showMe();
   if (cmd === 'next') { skip = 0; return home(); }
   if (cmd === 'new-game') return newGame();

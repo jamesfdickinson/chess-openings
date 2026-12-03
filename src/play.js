@@ -159,13 +159,14 @@ function updateOpenBoard(move) {
     if (text) session.followUp = { fen: session.game.fen(), text };
   }
   signals.change(move);
-  const waiting = completed && !session.playOn;
-  if (!session.question && !session.gameOver && !waiting && session.game.turn() !== session.player) {
+  // After a finished line Milo carries on after a pause, so the ✓ card has time to land.
+  const justFinished = completed && !session.playOn;
+  if (!session.question && !session.gameOver && session.game.turn() !== session.player) {
     nextTask(() => {
       const book = !completed && freeBookMove(session);
       if (book) updateOpenBoard(session.game.move(book));
       else engineMove(reply => updateOpenBoard(session.game.move(reply)));
-    }, 350);
+    }, justFinished ? 1500 : 350);
   }
 }
 // In a free game, Jimmy warns about a known trap once, right when it's on the board.
@@ -597,7 +598,12 @@ export function playSquare(square, promote) {
   const m = moves.find((item) => !item.promotion || item.promotion === promote);
   if (m) {
     const open = d.role === 'free' || d.versusOpening || d.result === 'complete';
-    if (d.result === 'complete' && !d.versusOpening && d.role !== 'free' && !d.playOn) return;
+    // Your first move after a finished line keeps the game going.
+    if (d.result === 'complete' && !d.versusOpening && d.role !== 'free' && !d.playOn) {
+      d.playOn = true;
+      d.card = '';
+      d.message = '';
+    }
     if (!open) {
       const options = candidates();
       if (options.length && !options.some((p) => p.step.san === m.san)) {

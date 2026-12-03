@@ -76,7 +76,7 @@ function trapSection(lesson, records) {
     const states = trapStates(records, lesson, role);
     const side = seatName(role === 'counter' ? other(lesson.color) : lesson.color);
     return trapLines(lesson, role).map((trap, i) =>
-      '<div class="line-row"><span><b>' + esc(trap.miniName) + '</b><small>' + esc(trap.name) + ' · ' + side + '</small></span>' +
+      '<div class="line-row"><span><b>' + esc(trap.miniName) + '</b><small>' + (trap.name.toLowerCase() === trap.miniName.toLowerCase() ? '' : esc(trap.name) + ' · ') + side + '</small></span>' +
       dots([states[i]]) + button('play-line:' + lesson.id + ':' + role + ':' + trap.id + ':' + (states[i] ? 'memory' : 'guided'), 'Play', 'secondary') +
       '</div>');
   });

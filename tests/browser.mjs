@@ -118,10 +118,12 @@ try {
   await page.getByText('Not the line. Try again.', { exact: true }).waitFor();
   assert.equal(await tape(), 'Starting position');
   assert.equal(await followHints(), 'Your answer');
-  await act('skip-question');
+  // Answer Jimmy's question by tapping the pawn on the board.
+  await page.locator('button[data-square="f7"]').click();
   await page.locator('.line-done').waitFor();
+  assert.match(await speech(), /^Yes! .+/);
   assert.equal(await page.locator('.line-done').innerText(), branches(italian, 'opening')[0].miniName);
-  assert.deepEqual(await buttons(), ['From memory', 'Play on']);
+  assert.deepEqual(await buttons(), ['From memory']);
   assert.match(await page.locator('.coach-card .near-goal').innerText(), /^Italian ◐○○$/);
   assert.ok(await page.locator('#live-board').isVisible());
   report('Learn is strict, ends with the question, and the line card keeps the board');
@@ -134,17 +136,18 @@ try {
   await act('show-me');
   assert.equal(await page.locator('.hint-from').count(), 1);
   assert.equal(await followHints(true), 'Line complete');
-  assert.deepEqual(await buttons(), ['Next', 'Play on']);
+  assert.deepEqual(await buttons(), ['Next']);
   const lockIn = (await records()).filter((r) => r.lockIn && r.result === 'complete');
   assert.equal(lockIn.length, 1);
   assert.equal(lockIn[0].assisted, true);
+  // No Play on button: Milo carries on by himself, and your next move keeps playing.
   const finished = await tape();
-  await page.waitForTimeout(1200);
-  assert.equal(await tape(), finished, 'Milo waits on a finished line');
-  await act('play-on');
   await page.waitForFunction((b) => document.querySelector('.moves').textContent !== b, finished, { timeout: 15000 });
-  assert.equal(await page.locator('[data-act="move-back"]').count(), 1);
-  report('From memory, Show me, and Play on');
+  assert.equal(await page.locator('.line-done').count(), 1, 'the ✓ card stays until you move');
+  await move('a2', 'a3');
+  await page.locator('[data-act="move-back"]').waitFor();
+  assert.deepEqual(await buttons(), ['Next']);
+  report('From memory, Show me, and playing on after a line');
 
   // Next returns to Jimmy's suggestion with progress.
   await act('next');
@@ -168,7 +171,8 @@ try {
   await act('openings-filter:all');
   await rows.nth(0).click();
   assert.equal(await page.locator('h1').textContent(), 'Italian Game');
-  assert.equal(await page.locator('[data-act^="play-line:italian:opening:"]').count(), branches(italian, 'opening').length);
+  assert.equal(await page.locator('[data-act^="play-line:italian:opening:"]:not([data-act*=":trap-"])').count(), branches(italian, 'opening').length);
+  assert.equal(await page.locator('[data-act^="play-line:italian:"][data-act*=":trap-"]').count(), 2, 'two bonus traps');
   assert.equal(await page.locator('.opening-tree .flow-branch').count() > 0, true);
   await page.locator('[data-act^="play-line:italian:opening:"]').nth(1).click();
   await yourMove();
