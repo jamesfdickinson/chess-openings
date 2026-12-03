@@ -8,7 +8,9 @@
     "build": "vite build",
     "preview": "vite preview --host 0.0.0.0 --port 4180",
     "test": "node --test tests/*.test.js",
-    "test:browser": "node tests/browser.mjs"
+    "test:browser": "node tests/browser.mjs",
+    "voice:check": "node coach-voice/coverage.mjs",
+    "voice:build": "node coach-voice/coverage.mjs --add-missing && node --env-file-if-exists=.env coach-voice/build.mjs coach-voice/jimmy/catalog.json coach-voice/jimmy/pack"
   },
   "dependencies": {
     "chess.js": "1.4.0"

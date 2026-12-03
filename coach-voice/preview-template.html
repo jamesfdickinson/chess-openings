@@ -48,7 +48,8 @@ for (const clip of pack.clips) {
     el('phrase').append(group);
     groups.set(name, group);
   }
-  groups.get(name).append(new Option(clip.text, clip.id));
+  const take = clip.id.match(/~(\d+)$/)?.[1];
+  groups.get(name).append(new Option(clip.text + (take ? ' (take ' + take + ')' : ''), clip.id));
 }
 const selectPhrase = () => {
   el('error').textContent = '';

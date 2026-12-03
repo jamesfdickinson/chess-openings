@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { lessons } from '../src/repertoire.js';
 import { branches, lineData } from '../src/training.js';
 import { drill, handlePlay, startDrill, startFreePlay, playSquare, leavePlay, hints, guidedChoices,
-  markStudyViewed, takeBack } from '../src/play.js';
+  markStudyViewed, takeBack, showMe, playOn } from '../src/play.js';
 
 test('all 99 named branches are reachable through normal player moves in both roles', (t) => {
   const memory = new Map();
@@ -159,4 +159,94 @@ test('Play counters can face an opening with no counter lesson and credit an una
   playSquare('h4');
   assert.equal(saved().result, 'complete');
   assert.equal(saved().assisted, true);
+});
+
+test('strict lessons take back an off-line move, show the move after two misses, and Play on continues', t => {
+  t.mock.timers.enable({ apis: ['setTimeout'] });
+  const original = Object.getOwnPropertyDescriptor(globalThis, 'localStorage');
+  const store = { getItem(key) { return this[key] ?? null; }, setItem(key, value) { this[key] = value; } };
+  Object.defineProperty(globalThis, 'localStorage', { configurable: true, value: store });
+  t.after(() => {
+    leavePlay();
+    if (original) Object.defineProperty(globalThis, 'localStorage', original);
+    else delete globalThis.localStorage;
+  });
+  const said = [];
+  handlePlay({ change() {}, stopVoice() {}, voice: (text) => said.push(text), tick() {} });
+  const lesson = lessons.find(item => item.id === 'italian');
+  const branch = branches(lesson, 'opening').find(item => item.id === 'piano');
+  startDrill(lesson, 'opening', { guided: false, lockIn: true, strength: 'Intermediate' }, branch.id);
+  assert.equal(drill.lockIn, true);
+  playSquare('a2'); playSquare('a3');
+  assert.equal(drill.game.history().length, 0, 'the off-line move is taken back');
+  assert.equal(drill.message, 'Not the line. Try again.');
+  assert.equal(drill.assisted, false);
+  playSquare('a2'); playSquare('a3');
+  assert.equal(drill.showMe, true);
+  assert.equal(drill.assisted, true, 'two misses mean the run is not from memory');
+  assert.equal(hints()[0].step.san, 'e4');
+  for (const step of lineData(branch.moves)) {
+    if (step.color === drill.player) { playSquare(step.from); playSquare(step.to); }
+    else t.mock.timers.tick(350);
+    assert.equal(drill.game.history().at(-1), step.san);
+  }
+  assert.equal(drill.result, 'complete');
+  const record = Object.keys(store).filter(k => k.includes(':drill:')).map(k => JSON.parse(store[k])).find(r => r.id === drill.id);
+  assert.equal(record.lockIn, true);
+  assert.equal(record.assisted, true);
+  const plies = drill.game.history().length;
+  t.mock.timers.tick(5000);
+  assert.equal(drill.game.history().length, plies, 'Milo waits on a finished line');
+  playOn();
+  assert.equal(drill.playOn, true);
+
+  startDrill(lesson, 'opening', { guided: false, strength: 'Intermediate' }, branch.id);
+  showMe();
+  assert.equal(drill.showMe, true);
+  assert.equal(drill.assisted, true);
+  assert.equal(hints()[0].step.san, 'e4');
+});
+
+test('a trap line: Milo plays the mistake, you punish it, and it never counts toward the opening', async t => {
+  t.mock.timers.enable({ apis: ['setTimeout'] });
+  const original = Object.getOwnPropertyDescriptor(globalThis, 'localStorage');
+  const store = { getItem(key) { return this[key] ?? null; }, setItem(key, value) { this[key] = value; } };
+  Object.defineProperty(globalThis, 'localStorage', { configurable: true, value: store });
+  t.after(() => {
+    leavePlay();
+    if (original) Object.defineProperty(globalThis, 'localStorage', original);
+    else delete globalThis.localStorage;
+  });
+  const { trapLines } = await import('../src/traps.js');
+  const { lineStates, trapStates } = await import('../src/path.js');
+  handlePlay({ change() {}, stopVoice() {}, voice() {}, tick() {} });
+  const lesson = lessons.find(item => item.id === 'queens-gambit-declined');
+  const trap = trapLines(lesson, 'opening')[0];
+  startDrill(lesson, 'opening', { guided: true, strength: 'Intermediate' }, trap.id);
+  assert.equal(drill.branch, trap);
+  for (const step of lineData(trap.moves)) {
+    if (step.color === drill.player) {
+      assert.equal(guidedChoices()[0].step.san, step.san);
+      playSquare(step.from); playSquare(step.to);
+    } else t.mock.timers.tick(350);
+    assert.equal(drill.game.history().at(-1), step.san);
+  }
+  assert.equal(drill.result, 'complete');
+  assert.ok(!drill.question, 'no end question for a trap');
+  const records = Object.keys(store).filter(k => k.includes(':drill:')).map(k => JSON.parse(store[k]));
+  assert.deepEqual(trapStates(records, lesson, 'opening'), [1]);
+  assert.ok(lineStates(records, lesson, 'opening').every(state => state === 0));
+});
+
+test('Jimmy spots each trap position for the side that should answer it', async () => {
+  const { Chess } = await import('chess.js');
+  const { traps, trapOnBoard } = await import('../src/traps.js');
+  for (const [key, list] of Object.entries(traps))
+    for (const trap of list) {
+      const game = new Chess();
+      for (const san of trap.moves.split(' ').slice(0, trap.at)) game.move(san);
+      const player = game.turn();
+      assert.equal(trapOnBoard(game, player), trap, key);
+      assert.equal(trapOnBoard(game, player === 'w' ? 'b' : 'w'), null, key);
+    }
 });

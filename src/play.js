@@ -1,6 +1,7 @@
 import { Chess } from 'chess.js';
 import { newFreeGame, freeBookMove, freeCoach } from './free-play.js';
 import { continuationPlan, laterOpeningBenefit } from './opening-benefit.js';
+import { trapLines, trapOnBoard } from './traps.js';
 import {
   branches,
   pathsAt,
@@ -75,9 +76,9 @@ function practiceBranch(lesson, role, guided) {
   const prior = history('drill').filter(record => record.lesson === lesson.id && record.role === role);
   if (!guided) {
     const completed = prior.filter(record => record.result === 'complete');
-    const independent = new Set(completed.filter(record => record.assisted === false).map(record => record.branch));
+    const independent = new Set(completed.filter(record => record.assisted === false && !record.lockIn).map(record => record.branch));
     for (const record of completed) {
-      if (record.assisted && !independent.has(record.branch)) {
+      if ((record.assisted || record.lockIn) && !independent.has(record.branch)) {
         const learned = group.find(branch => branch.id === record.branch);
         if (learned) return learned;
       }
@@ -85,9 +86,9 @@ function practiceBranch(lesson, role, guided) {
   }
   return rankBranches(group, prior, exposure(lesson.id, role))[0];
 }
-export function startFreePlay(prefs, opponentLesson = null, mixed = false) {
+export function startFreePlay(prefs, opponentLesson = null, mixed = false, player = undefined) {
   leavePlay();
-  drill = newFreeGame(prefs, opponentLesson ? other(opponentLesson.color) : undefined, opponentLesson);
+  drill = newFreeGame(prefs, opponentLesson ? other(opponentLesson.color) : player, opponentLesson);
   if (opponentLesson) {
     const target = practiceBranch(opponentLesson, 'counter', false);
     if (target) drill.group = [target, ...drill.group.filter(branch => branch !== target)];
@@ -97,7 +98,12 @@ export function startFreePlay(prefs, opponentLesson = null, mixed = false) {
     drill.visits = new Set();
     recordDrill('unfinished');
   }
-  if (!opponentLesson) greetPlayer();
+  if (!opponentLesson && prefs.greeting) {
+    // Jimmy's suggestion replaces the usual greeting.
+    drill.card = prefs.greeting;
+    drill.announce = true;
+    signals.voice(drill.card, undefined, true);
+  } else if (!opponentLesson) greetPlayer();
   updateOpenBoard();
 }
 // Free games and completed drills both continue from the live board.
@@ -129,9 +135,16 @@ function updateOpenBoard(move) {
       session.card = '';
       session.gesture = 'idle';
     }
-    const cue = !completed && freeCoach(session, move);
+    const tip = !completed && trapTip(session);
+    if (tip) {
+      session.card = tip;
+      session.announce = true;
+      session.gesture = 'concern';
+      signals.voice(tip, undefined, true);
+    }
+    const cue = !completed && !tip && freeCoach(session, move);
     if (cue) signals.voice(...cue);
-    if (!session.gameOver && !cue) {
+    if (!session.gameOver && !cue && !tip) {
       const benefit = laterOpeningBenefit(session, move, completed ? session.lesson : session.recognized);
       if (benefit) {
         session.card = benefit;
@@ -146,7 +159,8 @@ function updateOpenBoard(move) {
     if (text) session.followUp = { fen: session.game.fen(), text };
   }
   signals.change(move);
-  if (!session.question && !session.gameOver && session.game.turn() !== session.player) {
+  const waiting = completed && !session.playOn;
+  if (!session.question && !session.gameOver && !waiting && session.game.turn() !== session.player) {
     nextTask(() => {
       const book = !completed && freeBookMove(session);
       if (book) updateOpenBoard(session.game.move(book));
@@ -154,12 +168,22 @@ function updateOpenBoard(move) {
     }, 350);
   }
 }
+// In a free game, Jimmy warns about a known trap once, right when it's on the board.
+function trapTip(session) {
+  if (session.role !== 'free' && !session.versusOpening) return '';
+  const trap = trapOnBoard(session.game, session.player);
+  session.trapTips ??= new Set();
+  if (!trap || session.trapTips.has(trap.id)) return '';
+  session.trapTips.add(trap.id);
+  return trap.tip;
+}
 export function startDrill(lesson, role, prefs, branchId = '', mixed = false) {
   leavePlay();
   const group = branches(lesson, role);
-  const openCounter = role === 'counter' && !branchId && (!prefs.guided || !group.length);
+  const openCounter = role === 'counter' && !branchId && !group.length;
   const target =
-    group.find((b) => b.id === branchId) || practiceBranch(lesson, role, prefs.guided);
+    group.find((b) => b.id === branchId) || trapLines(lesson, role).find((b) => b.id === branchId) ||
+    practiceBranch(lesson, role, prefs.guided);
   drill = {
     id: uid(),
     game: new Chess(),
@@ -172,6 +196,10 @@ export function startDrill(lesson, role, prefs, branchId = '', mixed = false) {
     player: role === 'counter' ? other(lesson.color) : lesson.color,
     guided: prefs.guided,
     assisted: prefs.guided,
+    lockIn: Boolean(prefs.lockIn),
+    misses: 0,
+    showMe: false,
+    playOn: false,
     strength: prefs.strength,
     selected: '',
     last: [],
@@ -365,11 +393,19 @@ function updatePractice(move) {
       }
     }
     const done = completedBranch(d.game, d.fixed ? [d.branch] : d.group, d.branch);
-    if (done || setupGoal(d.game, d.lesson, d.role, d.branch, d.player, d.game.history())) {
+    if (done || (!d.branch?.trap && setupGoal(d.game, d.lesson, d.role, d.branch, d.player, d.game.history()))) {
       d.branch = done || d.branch;
       trackSeen(d.branch);
       d.result = 'complete';
       recordDrill('complete');
+      if (d.branch.trap) {
+        // The trap's lesson is its last move. The line card says why.
+        d.card = '';
+        d.announce = false;
+        d.gesture = 'approve';
+        updateOpenBoard(move);
+        return;
+      }
       if (d.guided && d.role === 'opening') {
         d.question = positionQuestion(d, move);
         d.card = d.question.prompt;
@@ -474,14 +510,24 @@ function opponent(key) {
   }
   engineMove((move) => updatePractice(d.game.move(move)));
 }
-export function revealHint() {
-  if (!drill || drill.versusOpening || drill.done || drill.result === 'complete') return;
-  drill.assisted = true;
-  drill.guided = true;
-  explainStrategy(drill, null, candidates());
+export function showMe() {
+  const d = drill;
+  if (!d || d.versusOpening || d.done || d.result === 'complete' || d.guided) return;
+  d.showMe = true;
+  d.assisted = true;
+  d.message = '';
   recordDrill('unfinished');
   signals.change();
-  if (drill.game.turn() === drill.player && !candidates().length) adviseOutsideLine();
+  if (d.game.turn() === d.player && !candidates().length) adviseOutsideLine();
+}
+export function playOn() {
+  const d = drill;
+  if (!d || d.result !== 'complete' || d.playOn) return;
+  d.playOn = true;
+  d.card = '';
+  d.message = '';
+  d.announce = false;
+  updateOpenBoard();
 }
 export function markStudyViewed() {
   if (!drill || drill.role === 'free') return;
@@ -550,8 +596,28 @@ export function playSquare(square, promote) {
   if (moves.length > 1 && !promote) return moves;
   const m = moves.find((item) => !item.promotion || item.promotion === promote);
   if (m) {
+    const open = d.role === 'free' || d.versusOpening || d.result === 'complete';
+    if (d.result === 'complete' && !d.versusOpening && d.role !== 'free' && !d.playOn) return;
+    if (!open) {
+      const options = candidates();
+      if (options.length && !options.some((p) => p.step.san === m.san)) {
+        d.selected = '';
+        d.misses++;
+        if (d.misses >= 2 && !d.guided && !d.showMe) {
+          d.showMe = true;
+          d.assisted = true;
+          recordDrill('unfinished');
+          d.message = 'Here it is. Play the highlighted move.';
+        } else d.message = 'Not the line. Try again.';
+        signals.voice(d.message, undefined, true);
+        signals.change();
+        return;
+      }
+      d.misses = 0;
+      d.showMe = false;
+    }
     rememberPlayerTurn(d);
-    if (d.role === 'free' || d.versusOpening || d.result === 'complete') {
+    if (open) {
       if (d.result === 'complete' && !d.versusOpening) {
         d.announce = false;
         d.gesture = 'idle';
@@ -575,6 +641,7 @@ function recordDrill(result) {
     branch: observed ? d.branch.id : null,
     assisted: d.assisted,
     guided: Boolean(d.guided),
+    lockIn: Boolean(d.lockIn),
     result,
     plies: d.game.history().length,
   });

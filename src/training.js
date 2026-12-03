@@ -93,25 +93,36 @@ export function rankBranches(group, records, seen) {
   ranked.sort((a, b) => a.count - b.count || Number(a.completed) - Number(b.completed));
   return ranked.map((item) => item.branch);
 }
+const sharedStart = (a, b) => {
+  let i = 0;
+  while (i < a.length && i < b.length && a[i] === b[i]) i++;
+  return i;
+};
+// Quiz rounds favor the openings you know. Wrong answers are look-alikes that share the first moves.
 export function roundDeck(enabled) {
   const active = shuffled(practiceLessons.filter((item) => enabled.includes(item.id)));
   const extras = shuffled(practiceLessons.filter((item) => !enabled.includes(item.id)));
+  const family = (id) =>
+    ['italian', 'fried-liver'].includes(id)
+      ? 'italian'
+      : ['queens-gambit', 'queens-gambit-declined', 'slav', 'catalan'].includes(id)
+        ? 'queen-pawn'
+        : id;
   return shuffled([...active, ...extras].slice(0, 7)).map((lesson) => {
-    const family = (id) =>
-      ['italian', 'fried-liver'].includes(id)
-        ? 'italian'
-        : ['queens-gambit', 'queens-gambit-declined', 'slav', 'catalan'].includes(id)
-          ? 'queen-pawn'
-          : id;
-    const suitable = practiceLessons.filter((item) => family(item.id) !== family(lesson.id));
-    const distractors = [
-      ...shuffled(suitable.filter((item) => enabled.includes(item.id))),
-      ...shuffled(suitable.filter((item) => !enabled.includes(item.id))),
-    ].slice(0, 3);
-    const identify = lineData(lesson.identify);
+    const moves = lineData(lesson.identify).map((step) => step.san);
+    const distractors = shuffled(practiceLessons.filter((item) => family(item.id) !== family(lesson.id)))
+      .map((item) => {
+        const other = lineData(item.identify).map((step) => step.san);
+        return { item, shared: sharedStart(moves, other), prefix: sharedStart(moves, other) === other.length };
+      })
+      // An opening whose moves all appear at the start of this one would also be a right answer.
+      .filter((entry) => !entry.prefix)
+      .sort((a, b) => b.shared - a.shared)
+      .slice(0, 3)
+      .map((entry) => entry.item);
     return {
       id: lesson.id,
-      moves: identify.map((step) => step.san),
+      moves,
       options: shuffled([lesson, ...distractors]).map((item) => item.id),
     };
   });
@@ -121,7 +132,8 @@ export function moveReason(lesson, branch, step, line) {
     .slice(0, line.indexOf(step) + 1)
     .map((item) => item.san)
     .join(' ');
-  const note = lesson.notes?.[prefix] || lesson.notes?.[step.san];
+  // Trap lines carry their own notes, matched by the whole move list only.
+  const note = branch.trap ? branch.notes?.[prefix] : lesson.notes?.[prefix] || lesson.notes?.[step.san];
   if (note) return note;
   if (step === line.at(-1)) return branch.why;
   if (step.san === 'O-O' || step.san === 'O-O-O')

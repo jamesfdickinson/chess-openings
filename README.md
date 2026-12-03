@@ -1,6 +1,6 @@
 # Chess Openings
 
-A browser-local chess trainer built with plain JavaScript, Vite, and chess.js. The practice list pairs 18 openings with their counters and includes 85 named variations, printable move-by-move study sheets, and Coach Jimmy from ChessAndrew.
+A browser-local chess trainer built with plain JavaScript, Vite, and chess.js. The practice list pairs 18 openings with their counters and includes 85 named variations, a learning path with progress for each line, printable move-by-move study sheets, and Coach Jimmy from ChessAndrew.
 
 ## Shared theme
 
@@ -34,28 +34,23 @@ Configure the host to revalidate `index.html`, `sw.js`, and `release.json`. Hash
 
 ## Practice
 
-The app opens in **Free play** against Milo. Before your first move, Jimmy offers up to two openings for your color. Tap **Learn** beside an opening’s name to start a guided lesson, or make a move to keep playing.
+The app opens on the board. Jimmy makes one suggestion, the next step from your progress, with one button that names it and shows its progress, such as **Start Italian ◐○○**. Make a move instead and a free game starts. **↻** shows the other opening in progress when there is one.
 
-In the menu, **Learn** contains opening and counter lessons with Jimmy’s move-by-move explanations. **Play** contains free play and practice from memory. Each practice list starts with up to two suggestions, giving priority to lessons you’ve already started and can still earn stars on. **Quick mode** contains the **Quick recognition** challenge.
+- **The path:** easy openings first, alternating White and Black (Italian, Fried Liver, Caro-Kann, …). Each opening's counter follows once the opening is done. One opening is in progress at first. A second joins after your first line from memory, and that's the limit. Jimmy doesn't suggest the same opening twice in a row. About 1 suggestion in 4 is a quick check on a finished opening you haven't played for 7 days, and after every 3 finished openings he suggests a quiz. The path logic is in [src/path.js](src/path.js).
+- **Inside an opening:** Jimmy introduces it in one line with **Start** / **Read**. Learn each line with Jimmy, who highlights the move and explains it, then play it once more **From memory**, without hints. A guided line ends with a skippable question about the position.
+- **Strict lessons:** a move off the line is taken back with "Not the line. Try again." Accepted move orders still count. After 2 misses, or if you tap **Show me**, Jimmy highlights the move and the run doesn't count as from memory. Milo stays on the line.
+- **Line complete:** the board stays on screen. The card shows ✓ with the line name and the opening's dots. **Next** goes to Jimmy's next pick, and **Play on** keeps playing Milo from the position.
+- **Game end:** the board stays on screen. Jimmy's panel shows the result and the openings each side played, with **Next** / **New game**.
+- **Progress:** each line is ○ new, ◐ learned with Jimmy, or ● done from memory in a later session (the Try-it run right after learning doesn't count). An opening turns gold ★ when it and its counter are both done from memory.
 
-In free play, the top row names Milo’s recognized setup. Tap its name to study what Milo is playing, or **Counter ideas** to look at a possible response. If Milo is playing a named counter, **Your opening plan** opens your side of the study sheet. You can keep playing the position directly. In a lesson, your chosen target carries the **Learning** label until you reach it. Beside the turn indicator, tap the two most recent move numbers for the complete history. **Undo** takes back your move and the computer’s reply.
+The menu is one flat list: **Continue**, **Openings**, **Quiz**, **Free game**, **Settings**.
 
-Each side shows the pieces it has captured and its material balance. A pawn counts for 1 point, a knight or bishop for 3, a rook for 5 and a queen for 9. A positive score means that side is ahead, and 0 means material is even.
+- **Openings** lists every opening with its counter on the row underneath, each with its dots, and an All / White / Black filter. Tap a row to open that opening's page: when to use it, your lines and the counter's lines (each with a **Play** button), the move tree, a move-by-move study sheet, and **Print**.
+- **Quiz** plays seven openings and holds each defining position until you guess. The four choices are look-alikes that share the first moves.
+- **Free game** gives an equal chance of White or Black. Jimmy names the openings both sides play, including by transposition. Undo and Flip appear only in free games and after **Play on**. Points appear after the first capture: a pawn counts 1, a knight or bishop 3, a rook 5, a queen 9.
+- **Settings:** opponent skill, Show Jimmy, Coach voice, and About (version, updates, install, credits).
 
-- Each new free game gives you an equal chance of playing White or Black. White moves first. The computer prefers an enabled opening for its side and draws from the library if none are enabled for that color. Jimmy names a known opening as soon as either side establishes it, including by transposition. He can name a more specific opening as it develops, nod for a book move, or silently look worried about a tactical threat. Free play continues beyond the opening and keeps its results separate from lesson progress.
-
-- Each suggested card shows its difficulty and a small board with a completed example from your side. **Browse all** groups the cards under **Easy**, **Intermediate**, and **Advanced** headings. Tap a card to start or **Details** for its study sheet and mastery stars. **Random** draws from the pool in Settings.
-- Choose **Queen’s Gambit Declined** to practice Black’s defense after **1. d4 d5 2. c4 e6**. Its opening lesson covers White’s bishop pin and central exchange. The Queen’s Gambit counter lesson also teaches the defense.
-- As a guided game develops, Jimmy names the variation beside the explanation for your next move. The study sheet pairs each variation with a memory cue, such as **Mirror bishops** for the London line with **…Bf5**.
-- Each unassisted completion fills one of five stars, tracked separately for opening and counter play. Viewing setup steps during an independent attempt marks it assisted. When practicing a counter from memory, the computer plays the opening and you choose your own replies. Jimmy explains a taught counter after you play it. An unassisted counter line completion, win, or draw earns one star per game.
-- Guided lessons rotate through the lines. In memory practice Milo prefers a recently learned variation that you still have to finish independently. He plays its replies while the position allows, and you choose your own moves. To select a particular line yourself, open **Details** and choose **Learn this variation** or **Play this variation**.
-- Open **Progress** directly from the menu for practice records and recognition history. The **Board** button in the header returns to the current game.
-- Open **Opening flow** from the main menu or a study sheet to explore an opening’s counters. Each branch shows the position and move at its fork. The page opens on the current game’s detected setups and highlights both sides when they match. Viewing the flow during an independent setup attempt counts as a peek.
-- Practice either side, choose guided or independent play, and rotate common branches or choose a specific line. Select a piece, then its destination. Chess.js handles move legality. The local opponent worker plays positions outside the curriculum at the selected strength.
-- Progress records the branch and assistance as soon as the line is complete. Accepted move orders and position-based lesson goals share credit. A guided opening ends with a skippable question about the position. Choose **Try without help** to repeat an assisted line or **Back to list** after an independent finish to see your stars.
-- Free play offers practice with an opening from the game. Recognition results offer a missed opening or another timed run after a perfect score.
-- Quick Recognition plays seven distinct openings, holding each defining position until you guess. Jimmy names the opening and points out one move or feature to remember. The board pauses while you read or listen, with the score clock stopped. If fewer than seven are enabled, the remaining openings are drawn for that run only. Progress includes dated runs, answers, per-round times, and the fastest perfect run.
-- In guided counter practice, Jimmy points out the opponent’s setup and explains why the reply works when it is time to choose it. In opening lessons, he explains the strength when you play the move that creates it. Longer guided lines include follow-up reminders. Selecting a piece quietly narrows the highlights and written explanations to its moves.
+There are no confirmation dialogs. Progress saves as you go. The only dialog is pawn promotion.
 
 The game and offline build select the same coach in [src/coach-profile.js](src/coach-profile.js). The profile points to the phrase pack, silent gestures, and fallback portraits and recordings. New clips in the pack are matched by caption or recording ID. [Coach pack guide](coach-voice/README.md)
 
@@ -64,9 +59,12 @@ The game and offline build select the same coach in [src/coach-profile.js](src/c
 ```sh
 npm test
 npm run test:browser
+npm run voice:check
 ```
 
-The browser suite uses installed Google Chrome via playwright-core. Set `CHROME_CHANNEL=msedge` to use installed Microsoft Edge. It builds two temporary releases, serves them on an isolated loopback port, and checks branch rotation, alternate move orders, hints, printing, mobile/offline recognition, persisted results, and interrupted and successful updates. It uses a fresh browser profile and leaves the running preview alone.
+`voice:check` lists the captions Jimmy can say that have no recorded clip yet. `voice:build` adds them to the catalog and records them on the voice server. See the [coach pack guide](coach-voice/README.md).
+
+The browser suite uses installed Google Chrome via playwright-core. Set `CHROME_CHANNEL=msedge` to use installed Microsoft Edge. It builds two temporary releases, serves them on an isolated loopback port, and walks the board-first start, a strict lesson with From memory, Show me and Play on, the menu, the Openings and opening pages, the quiz, the phone layout, and interrupted and successful updates. It uses a fresh browser profile and leaves the running preview alone.
 
 The curriculum lives in `src/repertoire.js`. Each role has position-based branches with SAN moves, alternate routes, teaching notes, and a completion objective. Legal moves and endpoints are checked by the curriculum tests. Media attribution is in `public/media/credits.txt`.
 

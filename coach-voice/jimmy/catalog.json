@@ -78,103 +78,120 @@
       "id": "good-eye",
       "group": "At the board",
       "pose": "pleased",
-      "text": "Good eye."
+      "text": "Good eye.",
+      "takes": 3
     },
     {
       "id": "their-check-03",
       "group": "At the board",
       "pose": "concerned",
-      "text": "Block, move, or take?"
+      "text": "Block, move, or take?",
+      "takes": 3
     },
     {
       "id": "their-castle-03",
       "group": "At the board",
       "pose": "calm",
-      "text": "King tucked away. Look at the rook."
+      "text": "King tucked away. Look at the rook.",
+      "takes": 3
     },
     {
       "id": "their-take-03",
       "group": "At the board",
       "pose": "thoughtful",
-      "text": "Hmm. Can you take back?"
+      "text": "Hmm. Can you take back?",
+      "takes": 3
     },
     {
       "id": "nicely-played",
       "group": "At the board",
       "pose": "pleased",
-      "text": "Nicely played."
+      "text": "Nicely played.",
+      "takes": 3
     },
     {
       "id": "i-like-that-one",
       "group": "At the board",
       "pose": "pleased",
-      "text": "I like that one."
+      "text": "I like that one.",
+      "takes": 3
     },
     {
       "id": "mate-in-one",
       "group": "At the board",
       "pose": "concerned",
-      "text": "Careful. They have mate in one."
+      "text": "Careful. They have mate in one.",
+      "takes": 3
     },
     {
       "id": "watch-their-setup",
       "group": "At the board",
       "pose": "thoughtful",
-      "text": "Watch their setup. We’ll look for your counter."
+      "text": "Watch their setup. We’ll look for your counter.",
+      "takes": 3
     },
     {
       "id": "spot-the-opening",
       "group": "At the board",
       "pose": "thoughtful",
-      "text": "Let’s see if you can spot their opening."
+      "text": "Let’s see if you can spot their opening.",
+      "takes": 3
     },
     {
       "id": "pieces-working-together",
       "group": "At the board",
       "pose": "calm",
-      "text": "Let’s play. Get your pieces working together."
+      "text": "Let’s play. Get your pieces working together.",
+      "takes": 3
     },
     {
       "id": "opening-in-place",
       "group": "At the board",
       "pose": "calm",
-      "text": "Let’s get your opening in place."
+      "text": "Let’s get your opening in place.",
+      "takes": 3
     },
     {
       "id": "play-on",
       "group": "At the board",
       "pose": "pleased",
-      "text": "You’ve got it. Play on!"
+      "text": "You’ve got it. Play on!",
+      "takes": 3
     },
     {
       "id": "keep-playing",
       "group": "At the board",
       "pose": "pleased",
-      "text": "That’s the line. Keep playing."
+      "text": "That’s the line. Keep playing.",
+      "takes": 3
     },
     {
       "id": "carry-on",
       "group": "At the board",
       "pose": "pleased",
-      "text": "Nicely played. Carry on!"
+      "text": "Nicely played. Carry on!",
+      "takes": 3
     },
     {
       "id": "thats-game",
       "group": "At the board",
       "pose": "pleased",
-      "text": "You’ve got the line. That’s game!"
+      "text": "You’ve got the line. That’s game!",
+      "takes": 3
     },
     {
       "id": "correct",
       "group": "At the board",
       "pose": "pleased",
-      "text": "Correct!"
+      "text": "Correct!",
+      "takes": 3
     },
     {
       "id": "not-quite",
       "group": "At the board",
       "pose": "concerned",
-      "text": "Not quite."
+      "text": "Not quite.",
+      "takes": 3
     },
     {
       "id": "intro-italian",
@@ -2560,6 +2577,2202 @@
       "pose": "thoughtful",
       "text": "Hold d5 with the e-pawn and develop the kingside pieces behind it.",
       "spoken": "Hold dee five with the e-pawn and develop the kingside pieces behind it."
+    },
+    {
+      "id": "piece-lets-play-the",
+      "group": "Pieces",
+      "pose": "calm",
+      "text": "Let’s play the"
+    },
+    {
+      "id": "piece-youre-facing-the",
+      "group": "Pieces",
+      "pose": "calm",
+      "text": "You’re facing the"
+    },
+    {
+      "id": "piece-choose-your-reply",
+      "group": "Pieces",
+      "pose": "calm",
+      "text": "Choose your reply."
+    },
+    {
+      "id": "piece-lets-counter-the",
+      "group": "Pieces",
+      "pose": "calm",
+      "text": "Let’s counter the"
+    },
+    {
+      "id": "piece-try-the",
+      "group": "Pieces",
+      "pose": "calm",
+      "text": "Try the"
+    },
+    {
+      "id": "piece-theyre-playing-the",
+      "group": "Pieces",
+      "pose": "calm",
+      "text": "They’re playing the"
+    },
+    {
+      "id": "piece-you-played-the",
+      "group": "Pieces",
+      "pose": "calm",
+      "text": "You played the"
+    },
+    {
+      "id": "piece-thats-the",
+      "group": "Pieces",
+      "pose": "calm",
+      "text": "That’s the"
+    },
+    {
+      "id": "piece-yes",
+      "group": "Pieces",
+      "pose": "calm",
+      "text": "Yes,"
+    },
+    {
+      "id": "piece-next-up",
+      "group": "Pieces",
+      "pose": "calm",
+      "text": "Next up:"
+    },
+    {
+      "id": "piece-quick-check",
+      "group": "Pieces",
+      "pose": "calm",
+      "text": "Quick check:"
+    },
+    {
+      "id": "piece-from-memory",
+      "group": "Pieces",
+      "pose": "calm",
+      "text": "from memory."
+    },
+    {
+      "id": "piece-done-both-sides",
+      "group": "Pieces",
+      "pose": "calm",
+      "text": "done, both sides."
+    },
+    {
+      "id": "name-italian",
+      "group": "Pieces",
+      "pose": "calm",
+      "text": "Italian Game."
+    },
+    {
+      "id": "name-london",
+      "group": "Pieces",
+      "pose": "calm",
+      "text": "London System."
+    },
+    {
+      "id": "name-caro",
+      "group": "Pieces",
+      "pose": "calm",
+      "text": "Caro-Kann Defense."
+    },
+    {
+      "id": "name-sicilian",
+      "group": "Pieces",
+      "pose": "calm",
+      "text": "Sicilian Defense."
+    },
+    {
+      "id": "name-fried-liver",
+      "group": "Pieces",
+      "pose": "calm",
+      "text": "Fried Liver Attack."
+    },
+    {
+      "id": "name-colle",
+      "group": "Pieces",
+      "pose": "calm",
+      "text": "Colle–Zukertort System."
+    },
+    {
+      "id": "name-scotch",
+      "group": "Pieces",
+      "pose": "calm",
+      "text": "Scotch Game."
+    },
+    {
+      "id": "name-queens-gambit",
+      "group": "Pieces",
+      "pose": "calm",
+      "text": "Queen’s Gambit."
+    },
+    {
+      "id": "name-queens-gambit-declined",
+      "group": "Pieces",
+      "pose": "calm",
+      "text": "Queen’s Gambit Declined."
+    },
+    {
+      "id": "name-ruy-lopez",
+      "group": "Pieces",
+      "pose": "calm",
+      "text": "Ruy López."
+    },
+    {
+      "id": "name-english",
+      "group": "Pieces",
+      "pose": "calm",
+      "text": "English Opening."
+    },
+    {
+      "id": "name-vienna",
+      "group": "Pieces",
+      "pose": "calm",
+      "text": "Vienna Game."
+    },
+    {
+      "id": "name-french",
+      "group": "Pieces",
+      "pose": "calm",
+      "text": "French Defense."
+    },
+    {
+      "id": "name-scandinavian",
+      "group": "Pieces",
+      "pose": "calm",
+      "text": "Scandinavian Defense."
+    },
+    {
+      "id": "name-kings-indian",
+      "group": "Pieces",
+      "pose": "calm",
+      "text": "King’s Indian Defense."
+    },
+    {
+      "id": "name-slav",
+      "group": "Pieces",
+      "pose": "calm",
+      "text": "Slav Defense."
+    },
+    {
+      "id": "name-pirc",
+      "group": "Pieces",
+      "pose": "calm",
+      "text": "Pirc Defense."
+    },
+    {
+      "id": "name-kings-gambit",
+      "group": "Pieces",
+      "pose": "calm",
+      "text": "King’s Gambit."
+    },
+    {
+      "id": "name-catalan",
+      "group": "Pieces",
+      "pose": "calm",
+      "text": "Catalan Opening."
+    },
+    {
+      "id": "name-petrov",
+      "group": "Pieces",
+      "pose": "calm",
+      "text": "Petrov’s Defense."
+    },
+    {
+      "id": "name-dutch",
+      "group": "Pieces",
+      "pose": "calm",
+      "text": "Dutch Defense."
+    },
+    {
+      "id": "name-two-knights-defense",
+      "group": "Pieces",
+      "pose": "calm",
+      "text": "Two Knights Defense."
+    },
+    {
+      "id": "name-advance-variation",
+      "group": "Pieces",
+      "pose": "calm",
+      "text": "Advance Variation."
+    },
+    {
+      "id": "name-alapin-variation",
+      "group": "Pieces",
+      "pose": "calm",
+      "text": "Alapin Variation."
+    },
+    {
+      "id": "name-classical-variation",
+      "group": "Pieces",
+      "pose": "calm",
+      "text": "Classical Variation."
+    },
+    {
+      "id": "name-exchange-variation",
+      "group": "Pieces",
+      "pose": "calm",
+      "text": "Exchange Variation."
+    },
+    {
+      "id": "name-morphy-defense",
+      "group": "Pieces",
+      "pose": "calm",
+      "text": "Morphy Defense."
+    },
+    {
+      "id": "name-symmetrical-variation",
+      "group": "Pieces",
+      "pose": "calm",
+      "text": "Symmetrical Variation."
+    },
+    {
+      "id": "name-falkbeer-variation",
+      "group": "Pieces",
+      "pose": "calm",
+      "text": "Falkbeer Variation."
+    },
+    {
+      "id": "name-austrian-attack",
+      "group": "Pieces",
+      "pose": "calm",
+      "text": "Austrian Attack."
+    },
+    {
+      "id": "name-kings-gambit-accepted",
+      "group": "Pieces",
+      "pose": "calm",
+      "text": "King’s Gambit Accepted."
+    },
+    {
+      "id": "name-open-catalan",
+      "group": "Pieces",
+      "pose": "calm",
+      "text": "Open Catalan."
+    },
+    {
+      "id": "name-classical-attack",
+      "group": "Pieces",
+      "pose": "calm",
+      "text": "Classical Attack."
+    },
+    {
+      "id": "name-staunton-gambit",
+      "group": "Pieces",
+      "pose": "calm",
+      "text": "Staunton Gambit."
+    },
+    {
+      "id": "auto-your-knight-has-a-736f87",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Your knight has a central post on d4.",
+      "spoken": "Your knight has a central post on dee four."
+    },
+    {
+      "id": "auto-your-d4-pawn-gives-6a4138",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Your d4 pawn gives you space in the center.",
+      "spoken": "Your dee four pawn gives you space in the center."
+    },
+    {
+      "id": "auto-your-knight-has-a-099663",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Your knight has a central post on e4.",
+      "spoken": "Your knight has a central post on ee four."
+    },
+    {
+      "id": "auto-your-e4-pawn-gives-2d01d1",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Your e4 pawn gives you space in the center.",
+      "spoken": "Your ee four pawn gives you space in the center."
+    },
+    {
+      "id": "auto-your-knight-has-a-f2e356",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Your knight has a central post on d5.",
+      "spoken": "Your knight has a central post on dee five."
+    },
+    {
+      "id": "auto-your-d5-pawn-gives-4d0c7f",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Your d5 pawn gives you space in the center.",
+      "spoken": "Your dee five pawn gives you space in the center."
+    },
+    {
+      "id": "auto-your-knight-has-a-aac294",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Your knight has a central post on e5.",
+      "spoken": "Your knight has a central post on ee five."
+    },
+    {
+      "id": "auto-your-e5-pawn-gives-9d7792",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Your e5 pawn gives you space in the center.",
+      "spoken": "Your ee five pawn gives you space in the center."
+    },
+    {
+      "id": "auto-your-bishop-has-an-539d92",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Your bishop has an eye on f7.",
+      "spoken": "Your bishop has an eye on eff seven."
+    },
+    {
+      "id": "auto-your-bishop-has-an-c9866e",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Your bishop has an eye on f2.",
+      "spoken": "Your bishop has an eye on eff two."
+    },
+    {
+      "id": "auto-tap-the-black-pawn-e10057",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Tap the black pawn your bishop on c4 attacks.",
+      "spoken": "Tap the black pawn your bishop on see four attacks."
+    },
+    {
+      "id": "auto-your-bishop-on-c4-71dd9b",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Your bishop on c4 puts pressure on f7.",
+      "spoken": "Your bishop on see four puts pressure on eff seven."
+    },
+    {
+      "id": "auto-tap-a-piece-or-dd8a61",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Tap a piece or pawn that protects your pawn on e4.",
+      "spoken": "Tap a piece or pawn that protects your pawn on ee four."
+    },
+    {
+      "id": "auto-exactly-that-defender-could-11cb33",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Exactly. That defender could recapture on e4.",
+      "spoken": "Exactly. That defender could recapture on ee four."
+    },
+    {
+      "id": "auto-tap-a-piece-or-b9ef27",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Tap a piece or pawn that protects your pawn on d4.",
+      "spoken": "Tap a piece or pawn that protects your pawn on dee four."
+    },
+    {
+      "id": "auto-exactly-that-defender-could-d0898f",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Exactly. That defender could recapture on d4.",
+      "spoken": "Exactly. That defender could recapture on dee four."
+    },
+    {
+      "id": "auto-tap-a-piece-or-3257b2",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Tap a piece or pawn that protects your pawn on e5.",
+      "spoken": "Tap a piece or pawn that protects your pawn on ee five."
+    },
+    {
+      "id": "auto-exactly-that-defender-could-c3ab9e",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Exactly. That defender could recapture on e5.",
+      "spoken": "Exactly. That defender could recapture on ee five."
+    },
+    {
+      "id": "auto-tap-a-piece-or-d7ba30",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Tap a piece or pawn that protects your pawn on d5.",
+      "spoken": "Tap a piece or pawn that protects your pawn on dee five."
+    },
+    {
+      "id": "auto-exactly-that-defender-could-a1bc6d",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Exactly. That defender could recapture on d5.",
+      "spoken": "Exactly. That defender could recapture on dee five."
+    },
+    {
+      "id": "auto-which-square-did-your-0bfb63",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Which square did your last move land on? Tap it on the board."
+    },
+    {
+      "id": "auto-your-king-on-g1-a74f28",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Your king on g1 still has its three-pawn shield from the opening.",
+      "spoken": "Your king on gee one still has its three-pawn shield from the opening."
+    },
+    {
+      "id": "auto-your-king-on-c1-377a9d",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Your king on c1 still has its three-pawn shield from the opening.",
+      "spoken": "Your king on see one still has its three-pawn shield from the opening."
+    },
+    {
+      "id": "auto-your-opening-still-gives-ade74d",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Your opening still gives you queenside space. Your c-pawn covers b5 and d5.",
+      "spoken": "Your opening still gives you queenside space. Your see pawn covers bee five and dee five."
+    },
+    {
+      "id": "auto-those-two-center-pawns-d82994",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Those two center pawns from your opening still give your pieces room to move."
+    },
+    {
+      "id": "auto-your-opening-center-is-074148",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Your opening center is holding up. The pawn on c3 still backs up d4.",
+      "spoken": "Your opening center is holding up. The pawn on see three still backs up dee four."
+    },
+    {
+      "id": "auto-your-opening-center-is-3ba081",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Your opening center is holding up. The pawn on e3 still backs up d4.",
+      "spoken": "Your opening center is holding up. The pawn on ee three still backs up dee four."
+    },
+    {
+      "id": "auto-your-opening-bishop-still-0520ca",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Your opening bishop still puts pressure on their f7 pawn.",
+      "spoken": "Your opening bishop still puts pressure on their eff seven pawn."
+    },
+    {
+      "id": "auto-your-king-on-g8-00f627",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Your king on g8 still has its three-pawn shield from the opening.",
+      "spoken": "Your king on gee eight still has its three-pawn shield from the opening."
+    },
+    {
+      "id": "auto-your-king-on-c8-34534c",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Your king on c8 still has its three-pawn shield from the opening.",
+      "spoken": "Your king on see eight still has its three-pawn shield from the opening."
+    },
+    {
+      "id": "auto-your-opening-still-gives-c2ba5a",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Your opening still gives you queenside space. Your c-pawn covers b4 and d4.",
+      "spoken": "Your opening still gives you queenside space. Your see pawn covers bee four and dee four."
+    },
+    {
+      "id": "auto-your-opening-center-is-70f49a",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Your opening center is holding up. The pawn on c6 still backs up d5.",
+      "spoken": "Your opening center is holding up. The pawn on see six still backs up dee five."
+    },
+    {
+      "id": "auto-your-opening-center-is-5fed5c",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Your opening center is holding up. The pawn on e6 still backs up d5.",
+      "spoken": "Your opening center is holding up. The pawn on ee six still backs up dee five."
+    },
+    {
+      "id": "auto-your-opening-bishop-still-33583f",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Your opening bishop still puts pressure on their f2 pawn.",
+      "spoken": "Your opening bishop still puts pressure on their eff two pawn."
+    },
+    {
+      "id": "auto-use-c3-to-support-7b8d84",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Use c3 to support d4 and gain a tempo on the c5 bishop.",
+      "spoken": "Use see three to support dee four and gain a tempo on the see five bishop."
+    },
+    {
+      "id": "auto-protect-e4-against-the-d85a7e",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Protect e4 against the knight before castling into safety.",
+      "spoken": "Protect ee four against the knight before castling into safety."
+    },
+    {
+      "id": "auto-a-quiet-bishop-move-f14be1",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "A quiet bishop move gives you time to open the center immediately."
+    },
+    {
+      "id": "auto-develop-toward-f2-then-532044",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Develop toward f2, then support e5 so the c8 bishop can come out.",
+      "spoken": "Develop toward eff two, then support ee five so the see eight bishop can come out."
+    },
+    {
+      "id": "auto-block-the-bishop-with-a4189a",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Block the bishop with …d5, then use the c6 knight to attack the bishop on c4.",
+      "spoken": "Block the bishop with dee five, then use the see six knight to attack the bishop on see four."
+    },
+    {
+      "id": "auto-d4-b3232b",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "d4.",
+      "spoken": "dee four."
+    },
+    {
+      "id": "auto-g1-4ef1c0",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "g1.",
+      "spoken": "gee one."
+    },
+    {
+      "id": "auto-move-the-king-to-784e24",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Move the king to safety and bring the rook closer to the center."
+    },
+    {
+      "id": "auto-recover-the-d4-pawn-bbf034",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Recover the d4 pawn and put the knight in the center.",
+      "spoken": "Recover the dee four pawn and put the knight in the center."
+    },
+    {
+      "id": "auto-finish-the-center-and-6c4f8f",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Finish the center and preserve the active bishop when Black offers a trade."
+    },
+    {
+      "id": "auto-support-d4-with-c3-99a746",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Support d4 with c3, then develop the queen’s knight behind the pawn.",
+      "spoken": "Support dee four with see three, then develop the queen’s knight behind the pawn."
+    },
+    {
+      "id": "auto-challenge-the-d5-pawn-643f77",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Challenge the d5 pawn before Black completes a matching setup.",
+      "spoken": "Challenge the dee five pawn before Black completes a matching setup."
+    },
+    {
+      "id": "auto-increase-pressure-on-d4-c13a11",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Increase pressure on d4 and develop the bishop outside the pawn chain.",
+      "spoken": "Increase pressure on dee four and develop the bishop outside the pawn chain."
+    },
+    {
+      "id": "auto-the-queen-on-b6-a5c123",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "The queen on b6 pressures b2 after White’s bishop has left c1.",
+      "spoken": "The queen on bee six pressures bee two after White’s bishop has left see one."
+    },
+    {
+      "id": "auto-g3-332bee",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "g3.",
+      "spoken": "gee three."
+    },
+    {
+      "id": "auto-keep-the-dark-squared-f3c6bc",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Keep the dark-squared bishop active along the same diagonal."
+    },
+    {
+      "id": "auto-d2-757767",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "d2.",
+      "spoken": "dee two."
+    },
+    {
+      "id": "auto-develop-behind-c3-and-548802",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Develop behind c3 and prepare to support e4.",
+      "spoken": "Develop behind see three and prepare to support ee four."
+    },
+    {
+      "id": "auto-c3-e7004e",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "c3.",
+      "spoken": "see three."
+    },
+    {
+      "id": "auto-develop-the-queen-s-40fc53",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Develop the queen’s knight and increase control of d5.",
+      "spoken": "Develop the queen’s knight and increase control of dee five."
+    },
+    {
+      "id": "auto-bring-the-bishop-outside-12de7f",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Bring the bishop outside the chain before securing d5 with …e6.",
+      "spoken": "Bring the bishop outside the chain before securing dee five with ee six."
+    },
+    {
+      "id": "auto-recapture-toward-the-center-0d67c4",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Recapture toward the center and develop the knight to pressure d4.",
+      "spoken": "Recapture toward the center and develop the knight to pressure dee four."
+    },
+    {
+      "id": "auto-trade-the-central-pawn-ea69e2",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Trade the central pawn and develop the bishop with an attack on the e4 knight.",
+      "spoken": "Trade the central pawn and develop the bishop with an attack on the ee four knight."
+    },
+    {
+      "id": "auto-keep-the-space-on-7334f1",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Keep the space on e5, develop the kingside and get ready to castle.",
+      "spoken": "Keep the space on ee five, develop the kingside and get ready to castle."
+    },
+    {
+      "id": "auto-release-the-tension-then-f29499",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Release the tension, then develop a knight that supports e5.",
+      "spoken": "Release the tension, then develop a knight that supports ee five."
+    },
+    {
+      "id": "auto-e6-ed3b4f",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "e6.",
+      "spoken": "ee six."
+    },
+    {
+      "id": "auto-give-the-d5-square-44c6a1",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Give the d5 square pawn support and open the f8 bishop.",
+      "spoken": "Give the dee five square pawn support and open the eff eight bishop."
+    },
+    {
+      "id": "auto-c6-997b40",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "c6.",
+      "spoken": "see six."
+    },
+    {
+      "id": "auto-develop-the-queen-s-919130",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Develop the queen’s knight and contest d4.",
+      "spoken": "Develop the queen’s knight and contest dee four."
+    },
+    {
+      "id": "auto-f5-ad1520",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "f5.",
+      "spoken": "eff five."
+    },
+    {
+      "id": "auto-develop-the-bishop-with-51dd12",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Develop the bishop with an attack on the knight on e4.",
+      "spoken": "Develop the bishop with an attack on the knight on ee four."
+    },
+    {
+      "id": "auto-exchange-the-c-pawn-47e5a1",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Exchange the c-pawn for a central pawn and develop with pressure on e4.",
+      "spoken": "Exchange the see pawn for a central pawn and develop with pressure on ee four."
+    },
+    {
+      "id": "auto-attack-e4-before-white-1539b1",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Attack e4 before White can build a broad center. Then undermine d4.",
+      "spoken": "Attack ee four before White can build a broad center. Then undermine dee four."
+    },
+    {
+      "id": "auto-match-white-s-fianchetto-7d4a65",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Match White’s fianchetto and build pressure on the long diagonal."
+    },
+    {
+      "id": "auto-gain-a-tempo-against-38f69d",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Gain a tempo against the knight before supporting the advanced pawn with d4.",
+      "spoken": "Gain a tempo against the knight before supporting the advanced pawn with dee four."
+    },
+    {
+      "id": "auto-clear-e4-and-use-8b98d7",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Clear e4 and use the c3 pawn to support a fresh pawn on d4.",
+      "spoken": "Clear ee four and use the see three pawn to support a fresh pawn on dee four."
+    },
+    {
+      "id": "auto-f6-64d63a",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "f6.",
+      "spoken": "eff six."
+    },
+    {
+      "id": "auto-exchange-a-flank-pawn-5474b9",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Exchange a flank pawn for White’s central d-pawn.",
+      "spoken": "Exchange a flank pawn for White’s central dee pawn."
+    },
+    {
+      "id": "auto-g7-a9bbe2",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "g7.",
+      "spoken": "gee seven."
+    },
+    {
+      "id": "auto-give-the-bishop-long-f91cba",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Give the bishop long-range influence over the center."
+    },
+    {
+      "id": "auto-interpose-the-c-pawn-2f5d99",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Interpose the c-pawn and regain the pawn with tempo on the bishop.",
+      "spoken": "Interpose the see pawn and regain the pawn with tempo on the bishop."
+    },
+    {
+      "id": "auto-after-the-bishop-retreats-70a237",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "After the bishop retreats without check, recover the d5 pawn with the f6 knight.",
+      "spoken": "After the bishop retreats without check, recover the dee five pawn with the eff six knight."
+    },
+    {
+      "id": "auto-bring-another-attacker-to-db2674",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Bring another attacker to the knight pinned to the black king."
+    },
+    {
+      "id": "auto-e2-0e8022",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "e2.",
+      "spoken": "ee two."
+    },
+    {
+      "id": "auto-develop-the-bishop-and-b65c8f",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Develop the bishop and clear the way to castle."
+    },
+    {
+      "id": "auto-pressure-d4-with-the-420335",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Pressure d4 with the knight and develop the bishop toward h2.",
+      "spoken": "Pressure dee four with the knight and develop the bishop toward aitch two."
+    },
+    {
+      "id": "auto-exchange-on-d4-to-bf3c08",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Exchange on d4 to open the c-file before developing the bishop.",
+      "spoken": "Exchange on dee four to open the see file before developing the bishop."
+    },
+    {
+      "id": "auto-b2-ef99ef",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "b2.",
+      "spoken": "bee two."
+    },
+    {
+      "id": "auto-place-the-second-bishop-8d173b",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Place the second bishop on the long diagonal toward the king."
+    },
+    {
+      "id": "auto-keep-pressure-on-d4-83721b",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Keep pressure on d4 and move the kingside knight without blocking the queen.",
+      "spoken": "Keep pressure on dee four and move the kingside knight without blocking the queen."
+    },
+    {
+      "id": "auto-threaten-mate-on-f2-cda603",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Threaten mate on f2 first, then recover the knight and open the c8 bishop.",
+      "spoken": "Threaten mate on eff two first, then recover the knight and open the see eight bishop."
+    },
+    {
+      "id": "auto-use-the-c-pawn-78784c",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Use the c-pawn to support d4.",
+      "spoken": "Use the see pawn to support dee four."
+    },
+    {
+      "id": "auto-e5-a2da95",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "e5.",
+      "spoken": "ee five."
+    },
+    {
+      "id": "auto-gain-space-and-make-b45d10",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Gain space and make it harder for Black to use f6.",
+      "spoken": "Gain space and make it harder for Black to use eff six."
+    },
+    {
+      "id": "auto-develop-the-queen-s-628582",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Develop the queen’s knight and pin the f6 knight to the queen.",
+      "spoken": "Develop the queen’s knight and pin the eff six knight to the queen."
+    },
+    {
+      "id": "auto-open-the-bishop-s-c3a311",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Open the bishop’s diagonal to regain the offered c-pawn in development.",
+      "spoken": "Open the bishop’s diagonal to regain the offered see pawn in development."
+    },
+    {
+      "id": "auto-develop-both-knights-and-5f7d2c",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Develop both knights and keep the tension in the center."
+    },
+    {
+      "id": "auto-put-the-bishop-between-7464f0",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Put the bishop between the knight and queen, preparing to castle."
+    },
+    {
+      "id": "auto-support-d5-and-keep-71974c",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Support d5 and keep the c8 bishop free after the e-pawn recaptures.",
+      "spoken": "Support dee five and keep the see eight bishop free after the ee pawn recaptures."
+    },
+    {
+      "id": "auto-g5-d04b21",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "g5.",
+      "spoken": "gee five."
+    },
+    {
+      "id": "auto-pin-the-knight-that-99d6c4",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Pin the knight that helps defend d5.",
+      "spoken": "Pin the knight that helps defend dee five."
+    },
+    {
+      "id": "auto-c4-756360",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "c4.",
+      "spoken": "see four."
+    },
+    {
+      "id": "auto-recover-the-gambit-pawn-1ba851",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Recover the gambit pawn while developing the bishop."
+    },
+    {
+      "id": "auto-support-d4-and-clear-dae2d0",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Support d4 and clear the way for the bishop on f1.",
+      "spoken": "Support dee four and clear the way for the bishop on eff one."
+    },
+    {
+      "id": "auto-put-the-queen-on-86ed44",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Put the queen on the half-open file and aim along the diagonal toward h7.",
+      "spoken": "Put the queen on the half-open file and aim along the diagonal toward aitch seven."
+    },
+    {
+      "id": "auto-e7-cc3132",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "e7.",
+      "spoken": "ee seven."
+    },
+    {
+      "id": "auto-break-the-pin-and-19ba17",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Break the pin and clear the way to castle."
+    },
+    {
+      "id": "auto-support-the-pawn-on-0f1548",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Support the pawn on d5.",
+      "spoken": "Support the pawn on dee five."
+    },
+    {
+      "id": "auto-protect-e4-and-prepare-555458",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Protect e4 and prepare a later d4 break with c3.",
+      "spoken": "Protect ee four and prepare a later dee four break with see three."
+    },
+    {
+      "id": "auto-use-the-space-black-0a1b26",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Use the space Black conceded to establish a central pawn duo."
+    },
+    {
+      "id": "auto-attack-e4-with-the-cd602a",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Attack e4 with the knight and prepare to castle.",
+      "spoken": "Attack ee four with the knight and prepare to castle."
+    },
+    {
+      "id": "auto-open-the-bishop-s-57430c",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Open the bishop’s diagonal and defend the e5 pawn.",
+      "spoken": "Open the bishop’s diagonal and defend the ee five pawn."
+    },
+    {
+      "id": "auto-e1-05c08c",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "e1.",
+      "spoken": "ee one."
+    },
+    {
+      "id": "auto-bring-the-rook-behind-ce26dc",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Bring the rook behind the e4 pawn.",
+      "spoken": "Bring the rook behind the ee four pawn."
+    },
+    {
+      "id": "auto-complete-the-fianchetto-to-125121",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Complete the fianchetto to put another piece behind the fight for d5.",
+      "spoken": "Complete the fianchetto to put another piece behind the fight for dee five."
+    },
+    {
+      "id": "auto-exchange-your-c-pawn-721d8d",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Exchange your c-pawn for Black’s d-pawn when the center opens.",
+      "spoken": "Exchange your see pawn for Black’s dee pawn when the center opens."
+    },
+    {
+      "id": "auto-meet-black-s-d5-ae5172",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Meet Black’s d5 break by occupying d4 and transposing to a queen’s-pawn center.",
+      "spoken": "Meet Black’s dee five break by occupying dee four and transposing to a queen’s-pawn center."
+    },
+    {
+      "id": "auto-match-white-s-pressure-0a2801",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Match White’s pressure with a knight on c6 and a bishop on g7.",
+      "spoken": "Match White’s pressure with a knight on see six and a bishop on gee seven."
+    },
+    {
+      "id": "auto-exchange-on-d4-then-081647",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Exchange on d4, then make the centralized knight move or accept a trade.",
+      "spoken": "Exchange on dee four, then make the centralized knight move or accept a trade."
+    },
+    {
+      "id": "auto-g2-655d80",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "g2.",
+      "spoken": "gee two."
+    },
+    {
+      "id": "auto-put-the-bishop-on-5ebdcd",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Put the bishop on the long diagonal toward the queenside."
+    },
+    {
+      "id": "auto-d5-e93a43",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "d5.",
+      "spoken": "dee five."
+    },
+    {
+      "id": "auto-exchange-a-flank-pawn-703a91",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Exchange a flank pawn for a central pawn."
+    },
+    {
+      "id": "auto-after-the-knight-takes-10998a",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "After the knight takes e4, use the queen and bishop to threaten f7.",
+      "spoken": "After the knight takes ee four, use the queen and bishop to threaten eff seven."
+    },
+    {
+      "id": "auto-establish-the-c4-bishop-a45a20",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Establish the c4 bishop, then secure e4 and open the other bishop.",
+      "spoken": "Establish the see four bishop, then secure ee four and open the other bishop."
+    },
+    {
+      "id": "auto-counter-in-the-center-fea19a",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Counter in the center when White’s f-pawn advances, then reclaim a pawn on e4.",
+      "spoken": "Counter in the center when White’s eff pawn advances, then reclaim a pawn on ee four."
+    },
+    {
+      "id": "auto-bring-the-knight-back-454278",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Bring the knight back to d6 where it defends f7 and attacks the c4 bishop.",
+      "spoken": "Bring the knight back to dee six where it defends eff seven and attacks the see four bishop."
+    },
+    {
+      "id": "auto-h5-7c4566",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "h5.",
+      "spoken": "aitch five."
+    },
+    {
+      "id": "auto-the-queen-joins-the-a35533",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "The queen joins the bishop in attacking f7.",
+      "spoken": "The queen joins the bishop in attacking eff seven."
+    },
+    {
+      "id": "auto-d3-b188d3",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "d3.",
+      "spoken": "dee three."
+    },
+    {
+      "id": "auto-support-e4-and-open-bbd404",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Support e4 and open a diagonal for the bishop on c1.",
+      "spoken": "Support ee four and open a diagonal for the bishop on see one."
+    },
+    {
+      "id": "auto-aim-both-the-c-39e2b2",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Aim both the c-pawn and queen’s knight at d4.",
+      "spoken": "Aim both the see pawn and queen’s knight at dee four."
+    },
+    {
+      "id": "auto-recapture-toward-the-center-fd0adc",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Recapture toward the center and develop the bishop on an active diagonal."
+    },
+    {
+      "id": "auto-challenge-e4-if-white-573ee1",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Challenge e4. If White drives the knight back, prepare to undermine d4 with …c5.",
+      "spoken": "Challenge ee four. If White drives the knight back, prepare to undermine dee four with see five."
+    },
+    {
+      "id": "auto-support-the-pawn-chain-88488c",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Support the pawn chain and prepare queenside expansion with b4.",
+      "spoken": "Support the pawn chain and prepare queenside expansion with bee four."
+    },
+    {
+      "id": "auto-hold-the-center-and-c838af",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Hold the center and clear the way to castle before Black increases pressure."
+    },
+    {
+      "id": "auto-d6-cc5011",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "d6.",
+      "spoken": "dee six."
+    },
+    {
+      "id": "auto-bring-the-bishop-to-c764a7",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Bring the bishop to an active diagonal toward White’s kingside."
+    },
+    {
+      "id": "auto-d7-e03e9d",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "d7.",
+      "spoken": "dee seven."
+    },
+    {
+      "id": "auto-retreat-the-attacked-knight-f58cd7",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Retreat the attacked knight and keep …c5 available.",
+      "spoken": "Retreat the attacked knight and keep see five available."
+    },
+    {
+      "id": "auto-keep-the-queen-active-bd01ae",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Keep the queen active on a5 and develop the kingside knight.",
+      "spoken": "Keep the queen active on ay five and develop the kingside knight."
+    },
+    {
+      "id": "auto-use-the-extra-developing-d02f5a",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Use the extra developing move to bring out the knight and pin the f3 defender.",
+      "spoken": "Use the extra developing move to bring out the knight and pin the eff three defender."
+    },
+    {
+      "id": "auto-use-the-tempo-gained-9406ef",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Use the tempo gained on the queen to occupy d4 and develop.",
+      "spoken": "Use the tempo gained on the queen to occupy dee four and develop."
+    },
+    {
+      "id": "auto-build-a-center-and-544d29",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Build a center and take advantage of the queen’s return to its starting square."
+    },
+    {
+      "id": "auto-build-the-center-and-1c4882",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Build the center and develop while keeping an eye on the queen along the d-file.",
+      "spoken": "Build the center and develop while keeping an eye on the queen along the dee file."
+    },
+    {
+      "id": "auto-g4-45d424",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "g4.",
+      "spoken": "gee four."
+    },
+    {
+      "id": "auto-pin-the-knight-along-4816d7",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Pin the knight along the diagonal to the queen."
+    },
+    {
+      "id": "auto-castle-then-advance-d5-11339f",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Castle, then advance d5 against the knight to close the center and gain space.",
+      "spoken": "Castle, then advance dee five against the knight to close the center and gain space."
+    },
+    {
+      "id": "auto-gain-space-with-d5-ca0dad",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Gain space with d5 and secure the king as Black challenges the pawn chain.",
+      "spoken": "Gain space with dee five and secure the king as Black challenges the pawn chain."
+    },
+    {
+      "id": "auto-take-central-space-and-fceb63",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Take central space and contest d4.",
+      "spoken": "Take central space and contest dee four."
+    },
+    {
+      "id": "auto-c5-ddff8c",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "c5.",
+      "spoken": "see five."
+    },
+    {
+      "id": "auto-attack-d4-from-the-8900e1",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Attack d4 from the flank.",
+      "spoken": "Attack dee four from the flank."
+    },
+    {
+      "id": "auto-in-the-symmetrical-center-5a09ae",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "In the symmetrical center each developing move matters. Press d4 with the queen’s knight.",
+      "spoken": "In the symmetrical center each developing move matters. Press dee four with the queen’s knight."
+    },
+    {
+      "id": "auto-release-the-tension-on-d86b44",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Release the tension on c4 so the bishop can develop outside the chain.",
+      "spoken": "Release the tension on see four so the bishop can develop outside the chain."
+    },
+    {
+      "id": "auto-develop-the-c8-bishop-2f0e6b",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Develop the c8 bishop before committing the e-pawn.",
+      "spoken": "Develop the see eight bishop before committing the ee pawn."
+    },
+    {
+      "id": "auto-finish-developing-the-c1-934b0e",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Finish developing the c1 bishop before strengthening d4 with e3.",
+      "spoken": "Finish developing the see one bishop before strengthening dee four with ee three."
+    },
+    {
+      "id": "auto-reinforce-d4-and-open-3207ef",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Reinforce d4 and open the diagonal for the f1 bishop.",
+      "spoken": "Reinforce dee four and open the diagonal for the eff one bishop."
+    },
+    {
+      "id": "auto-activate-the-light-squared-75d941",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Activate the light-squared bishop before …e6.",
+      "spoken": "Activate the light-squared bishop before ee six."
+    },
+    {
+      "id": "auto-finish-development-before-underm-929427",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Finish development before undermining White’s three-pawn center."
+    },
+    {
+      "id": "auto-castle-and-prepare-to-73843b",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Castle and prepare to contest e5 or c5 once White shows the central plan.",
+      "spoken": "Castle and prepare to contest ee five or see five once White shows the central plan."
+    },
+    {
+      "id": "auto-prepare-queenside-space-with-ed76ea",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Prepare queenside space with …b5 when White lines up queen and bishop.",
+      "spoken": "Prepare queenside space with bee five when White lines up queen and bishop."
+    },
+    {
+      "id": "auto-support-e4-with-the-06e17a",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Support e4 with the bishop and prepare to castle behind the central pawns.",
+      "spoken": "Support ee four with the bishop and prepare to castle behind the central pawns."
+    },
+    {
+      "id": "auto-develop-with-check-before-4d8c2d",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Develop with check before resolving the tension against d4.",
+      "spoken": "Develop with check before resolving the tension against dee four."
+    },
+    {
+      "id": "auto-g8-1c9ed0",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "g8.",
+      "spoken": "gee eight."
+    },
+    {
+      "id": "auto-secure-the-king-and-1e18c2",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Secure the king and bring the rook toward the center."
+    },
+    {
+      "id": "auto-develop-to-stop-qh4-2a563c",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Develop to stop …Qh4+ and challenge the pawn defending f4.",
+      "spoken": "Develop to stop Qh4+ and challenge the pawn defending eff four."
+    },
+    {
+      "id": "auto-prepare-d4-with-tempo-bee780",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Prepare d4 with tempo against the bishop that declined the gambit.",
+      "spoken": "Prepare dee four with tempo against the bishop that declined the gambit."
+    },
+    {
+      "id": "auto-attack-the-advanced-e4-ff5d2f",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Attack the advanced e4 pawn instead of trying to keep every extra pawn.",
+      "spoken": "Attack the advanced ee four pawn instead of trying to keep every extra pawn."
+    },
+    {
+      "id": "auto-return-material-in-the-81b599",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Return material in the center to develop with tempo against d5.",
+      "spoken": "Return material in the center to develop with tempo against dee five."
+    },
+    {
+      "id": "auto-prepare-a-supported-d5-8ebcfe",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Prepare a supported …d5 break against the bishop on c4.",
+      "spoken": "Prepare a supported dee five break against the bishop on see four."
+    },
+    {
+      "id": "auto-h4-1f273f",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "h4.",
+      "spoken": "aitch four."
+    },
+    {
+      "id": "auto-attack-the-pawn-holding-c08e1a",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Attack the pawn holding f4.",
+      "spoken": "Attack the pawn holding eff four."
+    },
+    {
+      "id": "auto-challenge-the-advanced-pawn-841753",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Challenge the advanced pawn on e4.",
+      "spoken": "Challenge the advanced pawn on ee four."
+    },
+    {
+      "id": "auto-use-the-time-white-5032ee",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Use the time White spends recovering the pawn to complete kingside development."
+    },
+    {
+      "id": "auto-interpose-the-knight-and-84de84",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Interpose the knight and prepare …b5 to gain time against the white queen.",
+      "spoken": "Interpose the knight and prepare bee five to gain time against the white queen."
+    },
+    {
+      "id": "auto-c2-e3f3f0",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "c2.",
+      "spoken": "see two."
+    },
+    {
+      "id": "auto-point-the-queen-toward-fa05b6",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Point the queen toward c4 to prepare a recapture.",
+      "spoken": "Point the queen toward see four to prepare a recapture."
+    },
+    {
+      "id": "auto-drive-the-knight-back-3476bf",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Drive the knight back before recapturing e4, then support the advanced knight.",
+      "spoken": "Drive the knight back before recapturing ee four, then support the advanced knight."
+    },
+    {
+      "id": "auto-take-the-e4-pawn-114dd5",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Take the e4 pawn and support the knight before White can dislodge it.",
+      "spoken": "Take the ee four pawn and support the knight before White can dislodge it."
+    },
+    {
+      "id": "auto-transpose-to-the-four-6e2509",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Transpose to the Four Knights and match White’s pressure on the queen’s knight."
+    },
+    {
+      "id": "auto-develop-the-bishop-with-17edf8",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Develop the bishop with pressure on the e4 knight and prepare to castle.",
+      "spoken": "Develop the bishop with pressure on the ee four knight and prepare to castle."
+    },
+    {
+      "id": "auto-attack-the-central-knight-fb25be",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Attack the central knight before Black has supported it with the d-pawn.",
+      "spoken": "Attack the central knight before Black has supported it with the dee pawn."
+    },
+    {
+      "id": "auto-anchor-the-centralized-knight-d0cb3c",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Anchor the centralized knight on e4.",
+      "spoken": "Anchor the centralized knight on ee four."
+    },
+    {
+      "id": "auto-contest-the-center-and-7b35aa",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Contest the center and take control of e4.",
+      "spoken": "Contest the center and take control of ee four."
+    },
+    {
+      "id": "auto-b4-ce2c6f",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "b4.",
+      "spoken": "bee four."
+    },
+    {
+      "id": "auto-develop-the-bishop-with-ae3fb1",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Develop the bishop with pressure against the knight on c3.",
+      "spoken": "Develop the bishop with pressure against the knight on see three."
+    },
+    {
+      "id": "auto-build-the-leningrad-setup-0b2d46",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Build the Leningrad setup with both kingside minor pieces pointed toward the center."
+    },
+    {
+      "id": "auto-hold-e4-with-the-342efc",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Hold e4 with the d-pawn while opening the diagonal for the c8 bishop.",
+      "spoken": "Hold ee four with the dee pawn while opening the diagonal for the see eight bishop."
+    },
+    {
+      "id": "auto-support-the-f5-pawn-82f671",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Support the f5 pawn and develop the bishop for a classical Dutch setup.",
+      "spoken": "Support the eff five pawn and develop the bishop for a classical Dutch setup."
+    },
+    {
+      "id": "auto-challenge-the-knight-that-ee72ff",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Challenge the knight that helps Black hold the extra e4 pawn.",
+      "spoken": "Challenge the knight that helps Black hold the extra ee four pawn."
+    },
+    {
+      "id": "auto-use-the-exposed-diagonal-fa2290",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Use the exposed diagonal to check the king before Black can castle."
+    },
+    {
+      "id": "auto-develop-the-bishop-toward-b5b24b",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Develop the bishop toward the center along the long diagonal."
+    },
+    {
+      "id": "auto-clear-the-way-to-16e542",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Clear the way to castle and keep the bishop close to the king."
+    },
+    {
+      "id": "auto-not-the-line-try-c6d06e",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Not the line. Try again."
+    },
+    {
+      "id": "auto-here-it-is-play-4733b5",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Here it is. Play the highlighted move."
+    },
+    {
+      "id": "auto-from-memory-now-aa5dda",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "From memory now."
+    },
+    {
+      "id": "auto-milo-plays-his-side-93f2e2",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Milo plays his side of the line."
+    },
+    {
+      "id": "auto-i-m-jimmy-want-b0477b",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "I’m Jimmy. Want to learn the Italian? Or just make a move and play."
+    },
+    {
+      "id": "auto-quiz-time-can-you-7b01ab",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Quiz time: can you name these openings?"
+    },
+    {
+      "id": "auto-a-new-opening-the-eeab2f",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "a new opening, the Italian Game."
+    },
+    {
+      "id": "auto-line-1-of-3-927dce",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "line 1 of 3."
+    },
+    {
+      "id": "auto-line-2-of-3-887893",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "line 2 of 3."
+    },
+    {
+      "id": "auto-line-3-of-3-2afde8",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "line 3 of 3."
+    },
+    {
+      "id": "auto-3-lines-to-learn-a38864",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "3 lines to learn."
+    },
+    {
+      "id": "auto-how-to-face-the-4e2f6d",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "how to face the Italian Game."
+    },
+    {
+      "id": "auto-two-knights-defense-vs-60045b",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Two Knights Defense vs the Italian from memory."
+    },
+    {
+      "id": "auto-two-knights-defense-vs-2f4a89",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Two Knights Defense vs the Italian, line 1 of 2."
+    },
+    {
+      "id": "auto-two-knights-defense-vs-90aa8c",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Two Knights Defense vs the Italian, line 2 of 2."
+    },
+    {
+      "id": "auto-two-knights-defense-vs-253af7",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Two Knights Defense vs the Italian."
+    },
+    {
+      "id": "auto-when-their-bishop-comes-ac93da",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "When their bishop comes to c4 and eyes f7, a knight on f6 attacks e4. 2 lines to learn.",
+      "spoken": "When their bishop comes to see four and eyes eff seven, a knight on eff six attacks ee four. 2 lines to learn."
+    },
+    {
+      "id": "auto-a-new-opening-the-764c49",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "a new opening, the Fried Liver Attack."
+    },
+    {
+      "id": "auto-line-1-of-2-2941e0",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "line 1 of 2."
+    },
+    {
+      "id": "auto-line-2-of-2-b69394",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "line 2 of 2."
+    },
+    {
+      "id": "auto-2-lines-to-learn-9ed1ac",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "2 lines to learn."
+    },
+    {
+      "id": "auto-how-to-face-the-6992b2",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "how to face the Fried Liver Attack."
+    },
+    {
+      "id": "auto-polerio-defense-vs-the-5c431c",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Polerio Defense vs the Fried Liver from memory."
+    },
+    {
+      "id": "auto-polerio-defense-vs-the-bb01f7",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Polerio Defense vs the Fried Liver,"
+    },
+    {
+      "id": "auto-use-na5-to-sidestep-2c4fc1",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Use …Na5 to sidestep the sacrifice.",
+      "spoken": "Use Na5 to sidestep the sacrifice."
+    },
+    {
+      "id": "auto-a-new-opening-the-20f9b6",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "a new opening, the Caro-Kann Defense."
+    },
+    {
+      "id": "auto-how-to-face-the-7f0d2b",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "how to face the Caro-Kann Defense."
+    },
+    {
+      "id": "auto-advance-variation-vs-the-e879ff",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Advance Variation vs the Caro-Kann from memory."
+    },
+    {
+      "id": "auto-advance-variation-vs-the-5fe5e5",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Advance Variation vs the Caro-Kann,"
+    },
+    {
+      "id": "auto-a-new-opening-the-b78bca",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "a new opening, the Colle–Zukertort System."
+    },
+    {
+      "id": "auto-how-to-face-the-758795",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "how to face the Colle–Zukertort System."
+    },
+    {
+      "id": "auto-central-c5-vs-the-d6addc",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Central …c5 vs the Colle–Zukertort from memory.",
+      "spoken": "Central see five vs the Colle–Zukertort from memory."
+    },
+    {
+      "id": "auto-central-c5-vs-the-71269d",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Central …c5 vs the Colle–Zukertort,",
+      "spoken": "Central see five vs the Colle–Zukertort,"
+    },
+    {
+      "id": "auto-challenge-their-d4-pawn-696258",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Challenge their d4 pawn with …c5.",
+      "spoken": "Challenge their dee four pawn with see five."
+    },
+    {
+      "id": "auto-a-new-opening-the-3b457b",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "a new opening, the Scandinavian Defense."
+    },
+    {
+      "id": "auto-how-to-face-the-43a5f0",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "how to face the Scandinavian Defense."
+    },
+    {
+      "id": "auto-3-267c23",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "3."
+    },
+    {
+      "id": "auto-nc3-main-line-vs-7bbb9c",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Nc3 Main Line vs the Scandinavian from memory."
+    },
+    {
+      "id": "auto-nc3-main-line-vs-bd0e27",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Nc3 Main Line vs the Scandinavian,"
+    },
+    {
+      "id": "auto-use-nc3-to-attack-3ab2b7",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Use Nc3 to attack their queen on d5.",
+      "spoken": "Use Nc3 to attack their queen on dee five."
+    },
+    {
+      "id": "auto-a-new-opening-the-7f3a39",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "a new opening, the London System."
+    },
+    {
+      "id": "auto-how-to-face-the-6dcd4c",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "how to face the London System."
+    },
+    {
+      "id": "auto-early-c5-vs-the-db036e",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Early …c5 vs the London from memory.",
+      "spoken": "Early see five vs the London from memory."
+    },
+    {
+      "id": "auto-early-c5-vs-the-ba9915",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Early …c5 vs the London,",
+      "spoken": "Early see five vs the London,"
+    },
+    {
+      "id": "auto-challenge-their-center-early-27f105",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Challenge their center early with …c5.",
+      "spoken": "Challenge their center early with see five."
+    },
+    {
+      "id": "auto-a-new-opening-the-fedccd",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "a new opening, the Scotch Game."
+    },
+    {
+      "id": "auto-how-to-face-the-3f7087",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "how to face the Scotch Game."
+    },
+    {
+      "id": "auto-classical-variation-vs-the-4a78e0",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Classical Variation vs the Scotch from memory."
+    },
+    {
+      "id": "auto-classical-variation-vs-the-16da82",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Classical Variation vs the Scotch,"
+    },
+    {
+      "id": "auto-when-their-knight-recaptures-f75e1b",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "When their knight recaptures on d4, Bc5 develops your bishop with an attack on that knight.",
+      "spoken": "When their knight recaptures on dee four, Bc5 develops your bishop with an attack on that knight."
+    },
+    {
+      "id": "auto-a-new-opening-the-048bbf",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "a new opening, the Vienna Game."
+    },
+    {
+      "id": "auto-how-to-face-the-35bf18",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "how to face the Vienna Game."
+    },
+    {
+      "id": "auto-falkbeer-variation-vs-the-910b36",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Falkbeer Variation vs the Vienna from memory."
+    },
+    {
+      "id": "auto-falkbeer-variation-vs-the-a7edda",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Falkbeer Variation vs the Vienna,"
+    },
+    {
+      "id": "auto-a-new-opening-the-8c2fce",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "a new opening, the English Opening."
+    },
+    {
+      "id": "auto-how-to-face-the-d6fe25",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "how to face the English Opening."
+    },
+    {
+      "id": "auto-symmetrical-variation-vs-the-efbe1f",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Symmetrical Variation vs the English from memory."
+    },
+    {
+      "id": "auto-symmetrical-variation-vs-the-585a8b",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Symmetrical Variation vs the English,"
+    },
+    {
+      "id": "auto-when-white-starts-with-d2fd88",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "When White starts with c4 to control d5, c5 gives you matching control of d4.",
+      "spoken": "When White starts with see four to control dee five, see five gives you matching control of dee four."
+    },
+    {
+      "id": "auto-a-new-opening-the-cd7cb0",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "a new opening, the Dutch Defense."
+    },
+    {
+      "id": "auto-how-to-face-the-6cb8f0",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "how to face the Dutch Defense."
+    },
+    {
+      "id": "auto-staunton-gambit-vs-the-f21b2d",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Staunton Gambit vs the Dutch from memory."
+    },
+    {
+      "id": "auto-staunton-gambit-vs-the-10fdb6",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Staunton Gambit vs the Dutch,"
+    },
+    {
+      "id": "auto-when-black-plays-f5-1451ae",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "When Black plays f5 against d4, e4 offers a pawn to draw the f-pawn away.",
+      "spoken": "When Black plays eff five against dee four, ee four offers a pawn to draw the eff pawn away."
+    },
+    {
+      "id": "auto-a-new-opening-the-3547b1",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "a new opening, the Queen’s Gambit."
+    },
+    {
+      "id": "auto-how-to-face-the-54623b",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "how to face the Queen’s Gambit."
+    },
+    {
+      "id": "auto-queen-s-gambit-declined-ed5a55",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Queen’s Gambit Declined vs the Queen’s Gambit from memory."
+    },
+    {
+      "id": "auto-queen-s-gambit-declined-11eb63",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Queen’s Gambit Declined vs the Queen’s Gambit,"
+    },
+    {
+      "id": "auto-when-white-offers-the-b8677e",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "When White offers the c-pawn against d5, e6 supports your d-pawn.",
+      "spoken": "When White offers the see pawn against dee five, ee six supports your dee pawn."
+    },
+    {
+      "id": "auto-a-new-opening-the-9b893e",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "a new opening, the French Defense."
+    },
+    {
+      "id": "auto-how-to-face-the-d6c825",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "how to face the French Defense."
+    },
+    {
+      "id": "auto-advance-variation-vs-the-006c56",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Advance Variation vs the French from memory."
+    },
+    {
+      "id": "auto-advance-variation-vs-the-cb27ee",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Advance Variation vs the French,"
+    },
+    {
+      "id": "auto-when-the-french-d-62b846",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "When the French d-pawn attacks e4, advancing to e5 keeps the pawn chain intact.",
+      "spoken": "When the French dee pawn attacks ee four, advancing to ee five keeps the pawn chain intact."
+    },
+    {
+      "id": "auto-a-new-opening-the-b002ee",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "a new opening, the Ruy López."
+    },
+    {
+      "id": "auto-how-to-face-the-271363",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "how to face the Ruy López."
+    },
+    {
+      "id": "auto-morphy-defense-vs-the-79f021",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Morphy Defense vs the Ruy López from memory."
+    },
+    {
+      "id": "auto-morphy-defense-vs-the-2c5ef8",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Morphy Defense vs the Ruy López,"
+    },
+    {
+      "id": "auto-when-the-bishop-on-f2ba5f",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "When the bishop on b5 attacks your c6 knight, a6 makes the bishop choose.",
+      "spoken": "When the bishop on bee five attacks your see six knight, ay six makes the bishop choose."
+    },
+    {
+      "id": "auto-a-new-opening-the-e27e1a",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "a new opening, the Petrov’s Defense."
+    },
+    {
+      "id": "auto-how-to-face-the-81a638",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "how to face the Petrov’s Defense."
+    },
+    {
+      "id": "auto-classical-attack-vs-the-b3aa30",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Classical Attack vs the Petrov’s from memory."
+    },
+    {
+      "id": "auto-classical-attack-vs-the-ed98f4",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Classical Attack vs the Petrov’s,"
+    },
+    {
+      "id": "auto-the-queen-s-gambit-258e94",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "the Queen’s Gambit Declined."
+    },
+    {
+      "id": "auto-next-up-a-new-1f2668",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Next up: a new opening, the Queen’s Gambit Declined."
+    },
+    {
+      "id": "auto-how-to-face-the-488700",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "how to face the Queen’s Gambit Declined."
+    },
+    {
+      "id": "auto-exchange-variation-vs-the-50520f",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Exchange Variation vs the Queen’s Gambit Declined from memory."
+    },
+    {
+      "id": "auto-exchange-variation-vs-the-e914ef",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Exchange Variation vs the Queen’s Gambit Declined,"
+    },
+    {
+      "id": "auto-when-e6-supports-d5-ec9949",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "When e6 supports d5, exchanging on d5 draws the e-pawn onto the d-file.",
+      "spoken": "When ee six supports dee five, exchanging on dee five draws the ee pawn onto the dee file."
+    },
+    {
+      "id": "auto-a-new-opening-the-df488d",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "a new opening, the Sicilian Defense."
+    },
+    {
+      "id": "auto-how-to-face-the-075705",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "how to face the Sicilian Defense."
+    },
+    {
+      "id": "auto-alapin-variation-vs-the-6d48e1",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Alapin Variation vs the Sicilian from memory."
+    },
+    {
+      "id": "auto-alapin-variation-vs-the-2ccb89",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Alapin Variation vs the Sicilian,"
+    },
+    {
+      "id": "auto-when-black-answers-e4-810f56",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "When Black answers e4 with c5, c3 prepares d4.",
+      "spoken": "When Black answers ee four with see five, see three prepares dee four."
+    },
+    {
+      "id": "auto-a-new-opening-the-6726c7",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "a new opening, the Slav Defense."
+    },
+    {
+      "id": "auto-how-to-face-the-a0152b",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "how to face the Slav Defense."
+    },
+    {
+      "id": "auto-exchange-variation-vs-the-9336b2",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Exchange Variation vs the Slav from memory."
+    },
+    {
+      "id": "auto-exchange-variation-vs-the-be31a7",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Exchange Variation vs the Slav,"
+    },
+    {
+      "id": "auto-when-black-supports-d5-2f802d",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "When Black supports d5 with c6, exchanging on d5 draws the c-pawn onto the d-file.",
+      "spoken": "When Black supports dee five with see six, exchanging on dee five draws the see pawn onto the dee file."
+    },
+    {
+      "id": "auto-a-new-opening-the-4fbcbf",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "a new opening, the King’s Indian Defense."
+    },
+    {
+      "id": "auto-how-to-face-the-7b4641",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "how to face the King’s Indian Defense."
+    },
+    {
+      "id": "auto-classical-variation-vs-the-550cd1",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Classical Variation vs the King’s Indian from memory."
+    },
+    {
+      "id": "auto-classical-variation-vs-the-6906d8",
+      "group": "Auto",
+      "pose": "calm",
+      "text": "Classical Variation vs the King’s Indian,"
     }
   ]
 }

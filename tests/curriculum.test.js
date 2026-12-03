@@ -2,7 +2,6 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { Chess } from 'chess.js';
 import { lessons } from '../src/repertoire.js';
-import { masteryCounts } from '../src/study.js';
 import { defaults, preferences, setPref } from '../src/storage.js';
 import {
   branches,
@@ -18,15 +17,6 @@ import {
   setupGoal,
   variationAt,
 } from '../src/training.js';
-
-test('each list counts up to five unassisted finishes per lesson, including older journey records', () => {
-  const finish = {lesson: 'italian', role: 'opening', result: 'complete', assisted: false};
-  const attempts = [finish, {...finish, journey: {step: 2}}, {...finish, assisted: true},
-    {...finish, result: 'unfinished'}, {...finish, role: 'counter'}, {...finish, lesson: 'london'}];
-  assert.deepEqual([...masteryCounts(attempts, 'opening')], [['italian', 2], ['london', 1]]);
-  assert.deepEqual([...masteryCounts(attempts, 'counter')], [['italian', 1]]);
-  assert.equal(masteryCounts([...attempts, ...attempts, ...attempts], 'opening').get('italian'), 5);
-});
 
 test('every study line is legal, annotated and ends on its learner’s move', () => {
   assert.equal(lessons.length, 21);

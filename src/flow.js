@@ -75,3 +75,13 @@ export function flowPage(matches, selected, game, fallback) {
           esc(lesson.counter) + icon('chevron', 13) + '</button>'
         : node(lesson, 'counter', matches, board)) + '</div></article>').join('') + '</section>';
 }
+
+// The move tree for one opening and its counter, without the page controls.
+export function flowTree(lesson) {
+  return '<article class="flow-family">' + node(lesson, 'opening', [], '') +
+    '<div class="flow-reply"><span class="flow-connector">Counter to ' + esc(lesson.name) + '</span>' +
+    (lesson.counterOpeningId
+      ? '<button class="flow-link" data-act="opening:' + lesson.counterOpeningId + '">' +
+        esc(lesson.counter) + icon('chevron', 13) + '</button>'
+      : node(lesson, 'counter', [], '')) + '</div></article>';
+}
