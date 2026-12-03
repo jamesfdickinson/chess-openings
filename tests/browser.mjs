@@ -12,6 +12,7 @@ const tmp = await mkdtemp(join(tmpdir(), 'chess-openings-test-'));
 const roots = [join(tmp, 'a'), join(tmp, 'b')];
 let live = 0,
   broken = false,
+  requested = [],
   browser,
   server;
 const contentTypes = {
@@ -33,7 +34,9 @@ try {
   }
   server = createServer(async (req, res) => {
     const pathname = new URL(req.url, 'http://localhost').pathname;
-    if (broken && pathname.endsWith('/media/icon-512.png')) {
+    requested.push(pathname);
+    // Break a file that changes between releases, so the worker can't reuse its stored copy.
+    if (broken && pathname.includes('/assets/') && pathname.endsWith('.js')) {
       res.writeHead(200, { 'Content-Type': 'text/html' }).end('<html>Incomplete deployment</html>');
       return;
     }
@@ -203,8 +206,19 @@ try {
     await go();
     assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth), false);
   }
+  // The header shows Install only when the browser offers it, and hides it once used.
+  assert.equal(await page.locator('#install-tool').isVisible(), false);
+  await page.evaluate(() => {
+    const offer = new Event('beforeinstallprompt', { cancelable: true });
+    offer.prompt = async () => {};
+    offer.userChoice = Promise.resolve({ outcome: 'accepted' });
+    window.dispatchEvent(offer);
+  });
+  await page.locator('#install-tool').waitFor();
+  await page.locator('#install-tool').click();
+  await page.locator('#install-tool').waitFor({ state: 'hidden' });
   await page.setViewportSize({ width: 1280, height: 860 });
-  report('phone layout has no sideways scroll');
+  report('phone layout has no sideways scroll, and Install shows only when offered');
 
   // A failed update keeps the old version, then a good one waits for a quiet moment.
   await menu('next');
@@ -213,6 +227,7 @@ try {
   await menu('nav:settings');
   live = 1;
   broken = true;
+  requested = [];
   async function updateOutcome() {
     return page.evaluate(async () => {
       const reg = await navigator.serviceWorker.getRegistration();
@@ -242,6 +257,8 @@ try {
   await page.waitForFunction(async () => Boolean((await navigator.serviceWorker.getRegistration())?.waiting) ||
     (await navigator.serviceWorker.getRegistration()).update().then(() => false), null, { timeout: 20000, polling: 1000 });
   assert.ok((await page.locator('#screen').innerText()).includes('v9.0.0'));
+  // Unchanged files come from the stored release, not the network.
+  assert.ok(!requested.some((path) => path.endsWith('/media/icon-512.png')));
   await menu('next');
   await page.waitForLoadState('load');
   await page.locator('.coach-card').waitFor({ timeout: 12000 });

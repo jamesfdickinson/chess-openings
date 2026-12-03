@@ -28,7 +28,7 @@ npm run preview
 
 Open `http://localhost:4180/` on the computer. Once Settings shows **Ready offline**, disconnect and reload. Installation and service workers on another device require a trusted HTTPS address. The plain HTTP LAN address supports ordinary gameplay. Tailscale is optional.
 
-Deploy the contents of `dist/` together to a static HTTPS host. The build works at the domain root or a subdirectory with a trailing slash. For a release, update the version in package.json and its lockfile, then rebuild. Settings shows the semantic version and a fingerprint that changes with app files or assets. An update downloads into its own cache and switches at a break between drills. Settings and practice history are stored separately, per browser and site address.
+Deploy the contents of `dist/` together to a static HTTPS host. The build works at the domain root or a subdirectory with a trailing slash. For a release, update the version in package.json and its lockfile, then rebuild. Settings shows the semantic version and a fingerprint that changes with app files or assets. Online, the app always opens the newest page from the network; offline, or if the network takes over 4 seconds, it opens the stored release. An update downloads only the files that changed into its own cache, reusing the rest, and switches at a break between drills. When the browser offers to install the app, an Install button appears in the header next to the mute button. Settings and practice history are stored separately, per browser and site address.
 
 Configure the host to revalidate `index.html`, `sw.js`, and `release.json`. Hashed files under `assets/` may use long-lived immutable caching. Publish a complete build atomically where the host supports it. `OPENINGS_VERSION` can override the displayed version when building release candidates.
 
@@ -65,7 +65,7 @@ npm run voice:check
 
 `voice:check` lists the captions Jimmy can say that have no recorded clip yet. `voice:build` adds them to the catalog and records them on the voice server. See the [coach pack guide](coach-voice/README.md).
 
-The browser suite uses installed Google Chrome via playwright-core. Set `CHROME_CHANNEL=msedge` to use installed Microsoft Edge. It builds two temporary releases, serves them on an isolated loopback port, and walks the board-first start, a strict lesson with From memory, Show me and playing on, the menu, the Openings and opening pages, the quiz, the phone layout, and interrupted and successful updates. It uses a fresh browser profile and leaves the running preview alone.
+The browser suite uses installed Google Chrome via playwright-core. Set `CHROME_CHANNEL=msedge` to use installed Microsoft Edge. It builds two temporary releases, serves them on an isolated loopback port, and walks the board-first start, a strict lesson with From memory, Show me and playing on, the menu, the Openings and opening pages, the quiz, the phone layout, the header Install button, and interrupted and successful updates. It uses a fresh browser profile and leaves the running preview alone.
 
 The curriculum lives in `src/repertoire.js`. Each role has position-based branches with SAN moves, alternate routes, teaching notes, and a completion objective. Legal moves and endpoints are checked by the curriculum tests. Media attribution is in `public/media/credits.txt`.
 

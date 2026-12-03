@@ -1053,3 +1053,8 @@ figcaption {
 }
 .start-unit .dots { margin-left: 2px; color: inherit; letter-spacing: 1px; }
 .coach-card .console-actions .other-pick { min-width: 44px; min-height: 40px; padding: 0 10px; font: 26px/1 var(--reading-font); }
+
+/* The theme sets .tool to inline-grid, which would override [hidden]. */
+.tool[hidden] {
+  display: none;
+}

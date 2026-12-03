@@ -21,6 +21,7 @@ const paths = {
     '<path d="M5 20h14l-1-3c-1-2 2-5 0-9-1-2-4-4-7-5l.5 3-3-.5 1 2-5 6 3 2 4-3c1 2-3 4-4 5z"/><path d="M5 21h15M10.2 9h.6"/>',
   clock: '<circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/>',
   sound: '<path d="m3 9 4 0 5-5v16l-5-5H3zM16 8q4 4 0 8m3-11q7 7 0 14"/>',
+  install: '<path d="M12 3v12m-5-5 5 5 5-5M4 17v4h16v-4"/>',
   mute: '<path d="M3 9h4l5-5v16l-5-5H3zM16 9l6 6m0-6-6 6"/>',
   print: '<path d="M7 8V3h10v5M7 17H4V9h16v8h-3M7 14h10v7H7zM16 11h1"/>',
   check: '<path d="m4 12 5 5L20 6"/>',

@@ -1,6 +1,6 @@
 export const version = __APP_VERSION__;
 export const buildId = __BUILD_ID__;
-export const releaseState = { ready: false, next: '', note: '' };
+export const releaseState = { ready: false, next: '', build: '', note: '' };
 let registration,
   busy = () => false,
   updateUI = () => {},
@@ -22,6 +22,8 @@ export function installHelp() {
     ? 'In Safari, choose Share, then Add to Home Screen.'
     : 'Choose Install app or Add to Home Screen from your browser menu when available.';
 }
+// True when the browser offers its install prompt (Chrome, Edge, Android). Safari never does.
+export const canInstall = () => Boolean(installEvent) && !installHelp();
 export async function installApp() {
   const prompt = installEvent;
   if (!prompt) return;
@@ -52,7 +54,8 @@ export async function startPwa(isBusy, notify) {
   if (!import.meta.env.PROD || !('serviceWorker' in navigator) || !window.isSecureContext) return;
   let controlled = Boolean(navigator.serviceWorker.controller);
   navigator.serviceWorker.addEventListener('controllerchange', () => {
-    if (controlled) reloadPending = true;
+    // A page opened online already runs the newest build, so it needs no reload.
+    if (controlled && releaseState.build !== version + ' · ' + buildId) reloadPending = true;
     controlled = true;
     releaseState.ready = true;
     updateUI();
@@ -60,7 +63,8 @@ export async function startPwa(isBusy, notify) {
   });
   navigator.serviceWorker.addEventListener('message', (e) => {
     if (e.data?.type !== 'release') return;
-    releaseState.next = e.data.version + ' · ' + e.data.build;
+    releaseState.build = e.data.version + ' · ' + e.data.build;
+    releaseState.next = releaseState.build === version + ' · ' + buildId ? '' : releaseState.build;
     updateUI();
     safeUpdate();
   });

@@ -4,6 +4,16 @@ const prefix = 'chess-openings-' + new URL(scope).pathname + '-';
 const cacheName = prefix + release.version + '-' + release.build;
 const url = (path) => new URL(path, scope).href;
 const manifest = new Set(release.assets.map(url));
+const sha256 = async (response) =>
+  Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256', await response.clone().arrayBuffer())), (byte) =>
+    byte.toString(16).padStart(2, '0'),
+  ).join('');
+// Reuse a file the last release already stored when its bytes are unchanged.
+// An update then downloads only what changed, not every voice clip again.
+async function stored(location, digest) {
+  const old = await caches.match(location);
+  return old && (await sha256(old)) === digest ? old : null;
+}
 self.addEventListener('install', (event) => {
   event.waitUntil(
     (async () => {
@@ -14,13 +24,11 @@ self.addEventListener('install', (event) => {
         const downloads = await Promise.all(
           release.assets.map(async (path) => {
             const location = url(path);
+            const kept = await stored(location, release.digests[path]);
+            if (kept) return [location, kept];
             const response = await fetch(new Request(location, { cache: 'reload' }));
             if (!response.ok) throw new Error('Incomplete release: ' + path);
-            const digest = await crypto.subtle.digest('SHA-256', await response.clone().arrayBuffer());
-            const hex = Array.from(new Uint8Array(digest), (byte) =>
-              byte.toString(16).padStart(2, '0'),
-            ).join('');
-            if (hex !== release.digests[path]) throw new Error('Release mismatch: ' + path);
+            if ((await sha256(response)) !== release.digests[path]) throw new Error('Release mismatch: ' + path);
             return [location, response];
           }),
         );
@@ -47,6 +55,20 @@ self.addEventListener('activate', (event) => {
     })(),
   );
 });
+// Online, open the newest page from the network. Offline, or on a slow link, use the stored one.
+async function freshPage(request) {
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), 4000);
+  try {
+    const response = await fetch(request.url, { cache: 'no-cache', signal: controller.signal });
+    if (response.ok && (response.headers.get('Content-Type') || '').includes('text/html')) return response;
+  } catch {
+    // Offline or too slow.
+  } finally {
+    clearTimeout(timer);
+  }
+  return null;
+}
 // Media elements can request a byte range even for a fully cached short recording.
 async function audioRange(response, range) {
   const match = /^bytes=(\d*)-(\d*)$/.exec(range);
@@ -73,6 +95,10 @@ self.addEventListener('fetch', (event) => {
     return;
   event.respondWith(
     (async () => {
+      if (navigation) {
+        const page = await freshPage(request);
+        if (page) return page;
+      }
       const cache = await caches.open(cacheName);
       const target = navigation ? url('index.html') : request.url;
       const cached = (await cache.match(target)) || (await caches.match(target));

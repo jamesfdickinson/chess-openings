@@ -39,6 +39,7 @@ Agreed 2026-12-02. Prototype: [prototype.html](prototype.html), served by Vite a
 - **Game page:** a one-line header ("Italian Game · Line 1 of 3 ●●○○○"). The status row shows whose move it is and the recent moves. Undo and Flip appear only in free games, and points only after a capture. Jimmy shows one message and at most one or two buttons.
 - **Quiz** (was Quick recognition): answer choices are look-alikes that share the first moves.
 - **Settings:** Opponent skill, Show Jimmy, Coach voice. About (version, install, credits) at the bottom.
+- **Install and updates:** Install sits in the header by mute, only when the browser offers it. Online opens the newest page; offline uses the stored release. Updates fetch only changed files.
 
 ## Removed
 

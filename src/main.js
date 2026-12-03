@@ -21,7 +21,7 @@ import {
   guidedChoices,
   hints,
 } from './play.js';
-import { version, buildId, startPwa, safeUpdate, releaseState, checkUpdates, installHelp, installApp } from './pwa.js';
+import { version, buildId, startPwa, safeUpdate, releaseState, checkUpdates, installHelp, installApp, canInstall } from './pwa.js';
 import { icon, esc, boardHtml, animateMove, button, choice, timeText, pieceNames, materialRows } from './ui.js';
 import { connectCoach } from '../coach-voice/connect.mjs';
 import coachProfile from './coach-profile.js';
@@ -145,7 +145,10 @@ function tool(action, label, symbol) {
 function syncHeader() {
   const p = preferences(),
     voice = document.querySelector('#voice-tool'),
-    menu = document.querySelector('#menu-tool');
+    menu = document.querySelector('#menu-tool'),
+    install = document.querySelector('#install-tool');
+  install.hidden = !canInstall();
+  if (!install.innerHTML) install.innerHTML = icon('install', 20);
   const voiceLabel = p.mute ? 'Unmute Jimmy' : 'Mute Jimmy';
   voice.title = voiceLabel;
   voice.setAttribute('aria-label', voiceLabel);
@@ -573,7 +576,7 @@ function act(value, event) {
     return guess(b, Number(arg), byId);
   }
   if (cmd === 'nav') return go(arg);
-  if (cmd === 'install') return installApp().then(() => { if (page === 'settings') render(); });
+  if (cmd === 'install') return installApp().then(() => { syncHeader(); if (page === 'settings') render(); });
   if (cmd === 'updates') {
     if (!releaseState.ready && (import.meta.env.DEV || !window.isSecureContext))
       releaseState.note = 'Update checks are available in the production build over HTTPS or localhost.';
@@ -642,6 +645,9 @@ handlePlay({
   voice: speak,
   stopVoice,
 });
+// The install prompt can become available, or go away, at any time.
+window.addEventListener('beforeinstallprompt', () => syncHeader());
+window.addEventListener('appinstalled', () => syncHeader());
 window.addEventListener('storage', () => {
   if (!busy()) render();
 });
