@@ -180,6 +180,16 @@ try {
   await page.locator('[data-act^="play-line:italian:opening:"]').nth(1).click();
   await yourMove();
   assert.match(await head(), /^Italian Game · Line 2 of 3/);
+  await move('e2', 'e4');
+  await yourMove();
+  const position = await page.locator('.moves').textContent();
+  await menu('continue');
+  await yourMove();
+  assert.equal(await page.locator('.moves').textContent(), position);
+  await menu('new-game');
+  await menu('continue');
+  await yourMove();
+  assert.match(await head(), /^Italian Game · Line 2 of 3/);
   report('flat menu, Openings list with counters, and the opening page');
 
   // Free game names openings and offers Undo and Flip.
@@ -202,7 +212,7 @@ try {
 
   // Phone width: everything fits.
   await page.setViewportSize({ width: 375, height: 812 });
-  for (const go of [() => menu('next'), () => menu('nav:openings'), () => act('opening:italian'), () => menu('nav:settings')]) {
+  for (const go of [() => menu('continue'), () => menu('nav:openings'), () => act('opening:italian'), () => menu('nav:settings')]) {
     await go();
     assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth), false);
   }
@@ -221,8 +231,7 @@ try {
   report('phone layout has no sideways scroll, and Install shows only when offered');
 
   // A failed update keeps the old version, then a good one waits for a quiet moment.
-  await menu('next');
-  await act('suggest-start');
+  await menu('continue');
   await yourMove();
   await menu('nav:settings');
   live = 1;
@@ -259,7 +268,7 @@ try {
   assert.ok((await page.locator('#screen').innerText()).includes('v9.0.0'));
   // Unchanged files come from the stored release, not the network.
   assert.ok(!requested.some((path) => path.endsWith('/media/icon-512.png')));
-  await menu('next');
+  await menu('new-game');
   await page.waitForLoadState('load');
   await page.locator('.coach-card').waitFor({ timeout: 12000 });
   await context.setOffline(true);

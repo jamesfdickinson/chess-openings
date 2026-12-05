@@ -645,6 +645,7 @@ function recordDrill(result) {
     lesson: d.lesson.id,
     role: d.role,
     branch: observed ? d.branch.id : null,
+    resumeBranch: d.fixed ? d.branch?.id : '',
     assisted: d.assisted,
     guided: Boolean(d.guided),
     lockIn: Boolean(d.lockIn),

@@ -29,7 +29,7 @@ import { suggestedMove } from './line-plans.js';
 import { trapLines } from './traps.js';
 import { openingsPage, openingPage, selectStudyMove, runTable, dots } from './study.js';
 import { establishedOpenings, detectOpenings } from './opening-positions.js';
-import { suggestions, trapStates, lineStates, openingDone, unitShort, unitTitle, introText } from './path.js';
+import { continueOpening, suggestions, trapStates, lineStates, openingDone, unitShort, unitTitle, introText } from './path.js';
 
 const app = document.querySelector('#app'),
   modal = document.querySelector('#modal');
@@ -168,9 +168,9 @@ function syncHeader() {
 function menuPage() {
   const item = (act, label, sym, note = '') => '<button class="menu-item" data-act="' + act + '">' + icon(sym, 21) +
     '<strong>' + label + '</strong>' + (note ? '<span class="menu-note">' + esc(note) + '</span>' : '') + '</button>';
-  const next = suggestions(records(), history('run'))[0];
+  const unit = intro || (inLesson() ? drill : continueOpening(records()).unit);
   return '<div class="page-title menu-title"><h1>Menu</h1></div><nav class="menu-items" aria-label="Main menu"><div class="menu-group">' +
-    item('next', 'Continue', 'play', next.mode === 'quiz' ? 'Quiz' : unitShort(next.unit)) +
+    item('continue', 'Continue', 'play', unitShort(unit)) +
     item('nav:openings', 'Openings', 'book') + item('quiz', 'Quiz', 'bolt') + item('new-game', 'Free game', 'board') +
     item('nav:settings', 'Settings', 'gear') + '</div></nav>';
 }
@@ -572,6 +572,13 @@ function act(value, event) {
   if (cmd === 'retry') return startLesson({ lesson: drill.lesson, role: drill.role }, lesson?.branchId || '', lesson?.guided ?? drill.guided, lesson?.lockIn);
   if (cmd === 'show-me') return showMe();
   if (cmd === 'next') { skip = 0; return home(); }
+  if (cmd === 'continue') {
+    if (intro || (inLesson() && !drill.done && !lineComplete())) return go('practice');
+    const next = continueOpening(records());
+    if (next.mode !== 'resume') return begin(next);
+    const record = next.record;
+    return startLesson(next.unit, record.resumeBranch ?? record.branch ?? '', record.guided, record.lockIn);
+  }
   if (cmd === 'new-game') return newGame();
   if (cmd === 'quiz') return startQuiz();
   if (cmd === 'play-line') return startLesson({ lesson: byId.get(arg), role: b }, c, d === 'guided');

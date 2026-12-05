@@ -97,6 +97,18 @@ function unitStep(s) {
   return { mode: 'memory' };
 }
 
+export function continueOpening(records) {
+  for (const record of records) {
+    const unit = pathUnits.find(u => u.lesson.id === record.lesson && u.role === record.role);
+    if (!unit) continue;
+    if (record.result !== 'complete') {
+      return { unit, mode: 'resume', record };
+    }
+    return { unit, ...unitStep(unitState(records, unit)) };
+  }
+  return suggestions([])[0];
+}
+
 // What Jimmy says for a suggestion. coach-voice/captions.mjs uses this too.
 export function describe(suggestion, firstVisit) {
   const { mode, unit } = suggestion;
