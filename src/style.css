@@ -71,6 +71,15 @@
   max-width: 620px;
   gap: 6px;
 }
+.app-version {
+  margin-right: auto;
+  min-width: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  color: #c4b5ce;
+  font: 11px/1 system-ui, sans-serif;
+}
+
 .page-layout .topbar {
   position: sticky;
   top: 0;

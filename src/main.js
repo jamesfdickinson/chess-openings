@@ -155,6 +155,7 @@ function syncHeader() {
   voice.setAttribute('aria-pressed', String(p.mute));
   voice.innerHTML = icon(p.mute ? 'mute' : 'sound', 20);
   const brand = document.querySelector('.brand');
+  document.querySelector('.app-version').textContent = 'v' + version;
   const onBoard = page === 'practice' || page === 'menu';
   brand.textContent = onBoard ? 'Chess Openings' : '‹ Board';
   brand.setAttribute('aria-label', onBoard ? 'Chess Openings' : 'Back to board');
