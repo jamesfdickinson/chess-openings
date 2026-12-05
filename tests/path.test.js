@@ -61,14 +61,16 @@ test('a counter joins only after its opening is done', () => {
     .some((u) => u.role === 'counter'));
 });
 
-test('first visit greets; later suggestions name the next line and avoid repeating the last opening', () => {
+test('first visit greets; home stays with the most recently practiced opening', () => {
   const [hello] = suggestions([]);
   assert.equal(hello.mode, 'intro');
   assert.match(hello.text, /I’m Jimmy/);
   const first = branches(byId.get('italian'), 'opening')[0].id;
   const records = [learned('italian', 'opening', first), rec('italian', 'opening', first)];
+  records.push(learned('fried-liver', 'opening', 'sacrifice'));
   const list = suggestions(records);
-  assert.notEqual(list[0].unit.lesson.id, 'italian');
+  assert.equal(list[0].unit.lesson.id, 'fried-liver');
+  assert.equal(list[0].index, 1);
   assert.ok(list.some((s) => s.unit.lesson.id === 'italian' && s.mode === 'learn' && s.index === 1));
 });
 

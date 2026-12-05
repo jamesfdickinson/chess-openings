@@ -130,8 +130,6 @@ export function suggestions(records, runs = [], now = Date.now()) {
   const active = activeUnits(records);
   const latest = [...records].sort((a, b) => (b.date || 0) - (a.date || 0))[0];
   const lastKey = latest && latest.lesson + ':' + latest.role;
-  // Never the same opening twice in a row when there is a choice.
-  if (active.length > 1) active.sort((a, b) => Number(unitKey(a.lesson, a.role) === lastKey) - Number(unitKey(b.lesson, b.role) === lastKey));
   const list = active.map((s) => ({ ...unitStep(s), unit: { lesson: s.lesson, role: s.role } }));
 
   const done = pathUnits.map((unit) => unitState(records, unit)).filter((s) => s.done);
@@ -149,6 +147,11 @@ export function suggestions(records, runs = [], now = Date.now()) {
   if (finishedOpenings.length && finishedOpenings.length % 3 === 0 && !runs.some((run) => run.date > lastFinish))
     list.unshift({ mode: 'quiz', unit: { lesson: finishedOpenings.at(-1), role: 'opening' } });
   if (!list.length) list.push({ mode: 'quiz', unit: { lesson: pathLessons[0], role: 'opening' } });
+
+  // Keep the current opening first while it has work left. Other suggestions stay available.
+  const current = list.findIndex(({ mode, unit }) =>
+    (mode === 'learn' || mode === 'memory') && unitKey(unit.lesson, unit.role) === lastKey);
+  if (current > 0) list.unshift(...list.splice(current, 1));
 
   const firstVisit = records.length === 0;
   return list.map((s) => ({ ...s, text: describe(s, firstVisit) }));
