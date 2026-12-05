@@ -1,9 +1,26 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { byId, branches } from '../src/training.js';
+import { Chess } from 'chess.js';
+import { byId, branches, lineData } from '../src/training.js';
+import { suggestedMove } from '../src/line-plans.js';
 import { pathLessons, pathUnits, lineStates, activeUnits, suggestions, openingDone } from '../src/path.js';
 
 const DAY = 24 * 60 * 60 * 1000;
+test('Fried Liver guidance waits for the reply and follows the live board', () => {
+  const lesson = byId.get('fried-liver');
+  const branch = branches(lesson, 'opening').find(b => b.id === 'sacrifice');
+  const game = new Chess();
+  const session = { lesson, branch, game, role: 'opening', player: 'w' };
+  for (const step of lineData(branch.moves)) game.move(step.san);
+  assert.equal(suggestedMove(session), null);
+  game.move('Nb4');
+  const move = suggestedMove(session);
+  assert.deepEqual([move.from, move.to], ['d2', 'd4']);
+  game.undo();
+  game.move('Nd4');
+  assert.equal(suggestedMove(session), null);
+});
+
 let clock = 1_000_000;
 const rec = (lesson, role, branch, extra = {}) =>
   ({ lesson, role, branch, result: 'complete', assisted: false, lockIn: false, date: (clock += 1000), ...extra });
@@ -76,7 +93,8 @@ test('every practice line has a short what-next plan, and every plan belongs to 
         const key = lesson.id + ':' + role + ':' + branch.id;
         keys.add(key);
         assert.ok(linePlans[key], 'plan for ' + key);
-        assert.ok(linePlans[key].split(/\s+/).length <= 14, 'short plan for ' + key);
+        const [move, purpose] = linePlans[key];
+        assert.ok(move && purpose && purpose.split(/\s+/).length <= 14, 'short plan for ' + key);
       }
   assert.deepEqual(Object.keys(linePlans).filter((key) => !keys.has(key)), []);
 });

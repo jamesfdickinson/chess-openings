@@ -25,7 +25,7 @@ import { version, buildId, startPwa, safeUpdate, releaseState, checkUpdates, ins
 import { icon, esc, boardHtml, animateMove, button, choice, timeText, pieceNames, materialRows } from './ui.js';
 import { connectCoach } from '../coach-voice/connect.mjs';
 import coachProfile from './coach-profile.js';
-import { linePlan } from './line-plans.js';
+import { suggestedMove } from './line-plans.js';
 import { trapLines } from './traps.js';
 import { openingsPage, openingPage, selectStudyMove, runTable, dots } from './study.js';
 import { establishedOpenings, detectOpenings } from './opening-positions.js';
@@ -213,7 +213,9 @@ function coachPanel(text, actions, face = 'idle', extra = '', fixed = false) {
 }
 function gameBoard(game) {
   const selected = drill?.selected || '';
-  const recommendations = drill?.guided ? guidedChoices().slice(0, 1).map((h) => h.step)
+  const continuation = lineComplete() && !drill.question ? suggestedMove(drill) : null;
+  const recommendations = continuation && (!selected || selected === continuation.from) ? [continuation]
+    : drill?.guided ? guidedChoices().slice(0, 1).map((h) => h.step)
     : drill?.showMe ? hints().slice(0, 1).map((h) => h.step) : [];
   const interactive = Boolean(drill && !drill.done && !drill.gameOver);
   const legal = selected && interactive ? game.moves({ square: selected, verbose: true }).map((m) => m.to) : [];
@@ -285,7 +287,18 @@ function introPanel(unit) {
   const l = unit.lesson;
   return coachPanel(introText(unit), button('intro-start', 'Start', 'primary', 'play') + button('opening:' + l.id, 'Read', 'secondary', 'book'), 'idle', '', true);
 }
-const planFor = (d) => linePlan(d.lesson, d.role, d.branch) || (d.branch?.trap ? d.branch.why : '');
+function planFor(d) {
+  const done = 'Lesson complete!';
+  if (d.branch?.trap) return done + ' ' + d.branch.why;
+  if (d.game.turn() !== d.player) return done + ' You can move on or wait for a reply to keep playing.';
+  const move = suggestedMove(d);
+  if (!move) return done + ' You can move on or keep playing from here.';
+  const action = move.san.startsWith('O-O-O') ? 'castle queenside by moving your king'
+    : move.san.startsWith('O-O') ? 'castle kingside by moving your king'
+    : 'move your ' + pieceNames[move.piece];
+  const goal = move.purpose[0].toLowerCase() + move.purpose.slice(1);
+  return done + ' If you keep playing, you could ' + action + ' from ' + move.from + ' to ' + move.to + '. That helps you ' + goal + '.';
+}
 function completePanel(d) {
   const unit = { lesson: d.lesson, role: d.role };
   const all = records();
@@ -457,7 +470,7 @@ function render(move, boardOnly = false) {
   const portraitSlot = screen.querySelector('.coach-portrait-slot');
   coach.mount(portraitSlot, portraitSlot?.dataset.face);
   if (move && page === 'practice') animateMove(move, orientation());
-  if (page === 'practice' && lineComplete() && !drill.question && spokenPlan !== drill.id) {
+  if (page === 'practice' && lineComplete() && !drill.question && drill.game.turn() === drill.player && spokenPlan !== drill.id) {
     spokenPlan = drill.id;
     speak(planFor(drill), undefined, true);
   }
